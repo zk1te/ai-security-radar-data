@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:03:58+08:00",
+  "updated_at": "2026-11-29T10:04:03+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -164,31 +164,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 37185,
-      "title": "Todoist 遭受供应链攻击，AI 代码审查拦截恶意 PR",
-      "original_title": "RT @amix3k: In the recent attack on Todoist, the attacker submitted PRs containing extreme data-exfiltration code.  Our internal AI code re…",
-      "summary": "攻击者向 Todoist 提交包含数据外泄代码的 PR，其内部 AI 代码审查工具成功发现了恶意代码。",
-      "primary_category": "AI for Sec",
-      "sub_category": "code_audit",
-      "score_total": 66.5,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "这是 AI 辅助代码审计拦截真实开源供应链攻击的典型案例。安全团队可借此评估 AI 代码审查在防御恶意 PR 方面的实际落地效果。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2126663764179304932",
-      "reader_url": "https://x.com/HackingLZ/status/2126663764179304932",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-11-28T13:05:27",
-      "first_seen_at": "2026-11-28T14:01:29.571154",
-      "sub_category_label": null
-    },
-    {
       "id": 37307,
       "title": "HN 热议：任务框架如何影响 Claude Code 的行为与安全性",
       "original_title": "HN Hot Discussion: Does Task Framing Change How Claude Code Works? A Preliminary Study",
@@ -210,6 +185,26 @@
       },
       "published_at": "2026-11-28T10:37:40",
       "first_seen_at": "2026-11-29T00:40:35.239295",
+      "sub_category_label": null
+    },
+    {
+      "id": 37248,
+      "title": "Skyvern 浏览器自动化 Agent 架构与防注入设计解析",
+      "original_title": "写 UI 自动化的同学，这个 2.3万 Star 的自动化Agent 让浏览器自己测试！",
+      "summary": "本文详细解析开源浏览器自动化 Agent Skyvern 的架构设计，特别是其防提示注入和元素 ID 寻址机制。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 66.1,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 开发和自动化的同学值得一看。文章不仅拆解了 Skyvern 的执行循环，还点出了一个实用的防提示注入技巧：在 prompt 开头声明安全边界，将网页内容视为不可信数据，这在任何需要解析外部内容的 Agent 场景都适用。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7711658681012174883",
+      "reader_url": "https://juejin.cn/post/7711658681012174883",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-11-25T00:58:16",
+      "first_seen_at": "2026-11-28T20:14:18.176538",
       "sub_category_label": null
     }
   ]
