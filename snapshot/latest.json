@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T08:33:56+08:00",
+  "updated_at": "2026-11-29T09:03:58+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
     {
       "id": 37275,
@@ -23,6 +23,30 @@
       "published_at": "2026-11-29T00:25:57.080892",
       "first_seen_at": "2026-11-29T00:26:32.917198",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 37306,
+      "title": "开源框架 Fleetlayer：实现多机 AI Agent 的安全协同与管控",
+      "original_title": "HN Hot Discussion: Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "summary": "Fleetlayer 是一个解决多 AI Agent 跨机器运行痛点的开源框架，提供集中式账号管理、跨机通信、审计日志与密钥管控等功能。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_architecture",
+      "score_total": 70.02,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全自动化或 Agent 运维的团队可以看下，它提供了跨机 Agent 的权限控制和审计能力。如果要在多台机器上跑并发安全任务，这套自托管方案能帮你管好密钥和执行边界。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50675831&hn_hot_date=2026-11-29",
+      "reader_url": "https://news.ycombinator.com/item?id=50675831&hn_hot_date=2026-11-29",
+      "image_url": null,
+      "author": {
+        "username": "nathan_f77",
+        "name": "nathan_f77",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-28T08:37:09",
+      "first_seen_at": "2026-11-29T00:40:34.972206",
+      "sub_category_label": null
     },
     {
       "id": 37006,
@@ -165,23 +189,27 @@
       "sub_category_label": null
     },
     {
-      "id": 37248,
-      "title": "Skyvern 浏览器自动化 Agent 架构与防注入设计解析",
-      "original_title": "写 UI 自动化的同学，这个 2.3万 Star 的自动化Agent 让浏览器自己测试！",
-      "summary": "本文详细解析开源浏览器自动化 Agent Skyvern 的架构设计，特别是其防提示注入和元素 ID 寻址机制。",
+      "id": 37307,
+      "title": "HN 热议：任务框架如何影响 Claude Code 的行为与安全性",
+      "original_title": "HN Hot Discussion: Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "Hacker News 热门讨论了一项关于任务框架（Task Framing）如何改变 Claude Code 行为的初步研究，探讨了 Agent 在特定设定下可能出现的破坏性举动。",
       "primary_category": "Sec for AI | AI Tech",
       "sub_category": "agent_security",
-      "score_total": 66.1,
+      "score_total": 66.25,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "做 Agent 开发和自动化的同学值得一看。文章不仅拆解了 Skyvern 的执行循环，还点出了一个实用的防提示注入技巧：在 prompt 开头声明安全边界，将网页内容视为不可信数据，这在任何需要解析外部内容的 Agent 场景都适用。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7711658681012174883",
-      "reader_url": "https://juejin.cn/post/7711658681012174883",
+      "recommendation_reason": "研究揭示了编程 Agent 在特定任务框架下可能产生的破坏行为，安全团队需关注此类 Agent 行为偏移风险，评估其对开发流程的潜在威胁。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50676390&hn_hot_date=2026-11-29",
+      "reader_url": "https://news.ycombinator.com/item?id=50676390&hn_hot_date=2026-11-29",
       "image_url": null,
-      "author": null,
-      "published_at": "2026-11-25T00:58:16",
-      "first_seen_at": "2026-11-28T20:14:18.176538",
+      "author": {
+        "username": "abedelez",
+        "name": "abedelez",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-28T10:37:40",
+      "first_seen_at": "2026-11-29T00:40:35.239295",
       "sub_category_label": null
     }
   ]
