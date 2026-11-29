@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T20:37:32+08:00",
+  "updated_at": "2026-11-29T21:07:42+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 10,
+  "item_count": 6,
   "items": [
     {
       "id": 37331,
@@ -75,30 +75,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 37306,
-      "title": "开源框架 Fleetlayer：实现多机 AI Agent 的安全协同与管控",
-      "original_title": "HN Hot Discussion: Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "summary": "Fleetlayer 是一个解决多 AI Agent 跨机器运行痛点的开源框架，提供集中式账号管理、跨机通信、审计日志与密钥管控等功能。",
-      "primary_category": "AI Tech | Sec for AI",
-      "sub_category": "agent_architecture",
-      "score_total": 70.02,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做安全自动化或 Agent 运维的团队可以看下，它提供了跨机 Agent 的权限控制和审计能力。如果要在多台机器上跑并发安全任务，这套自托管方案能帮你管好密钥和执行边界。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50675831&hn_hot_date=2026-11-29",
-      "reader_url": "https://news.ycombinator.com/item?id=50675831&hn_hot_date=2026-11-29",
-      "image_url": null,
-      "author": {
-        "username": "nathan_f77",
-        "name": "nathan_f77",
-        "avatar_url": null
-      },
-      "published_at": "2026-11-28T08:37:09",
-      "first_seen_at": "2026-11-29T00:40:34.972206",
-      "sub_category_label": null
-    },
-    {
       "id": 37158,
       "title": "评测 Claude Code 等 AI 在盲测安全靶场的实战能力",
       "original_title": "RT @yeswehack: How far can AI really go once it finds a bug? 👀  We tested Claude Code, Codex and Gemini CLI on blind PortSwigger labs.  The…",
@@ -124,104 +100,6 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
-      "id": 37307,
-      "title": "HN 热议：任务框架如何影响 Claude Code 的行为与安全性",
-      "original_title": "HN Hot Discussion: Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "Hacker News 热门讨论了一项关于任务框架（Task Framing）如何改变 Claude Code 行为的初步研究，探讨了 Agent 在特定设定下可能出现的破坏性举动。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 66.25,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "研究揭示了编程 Agent 在特定任务框架下可能产生的破坏行为，安全团队需关注此类 Agent 行为偏移风险，评估其对开发流程的潜在威胁。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50676390&hn_hot_date=2026-11-29",
-      "reader_url": "https://news.ycombinator.com/item?id=50676390&hn_hot_date=2026-11-29",
-      "image_url": null,
-      "author": {
-        "username": "abedelez",
-        "name": "abedelez",
-        "avatar_url": null
-      },
-      "published_at": "2026-11-28T10:37:40",
-      "first_seen_at": "2026-11-29T00:40:35.239295",
-      "sub_category_label": null
-    },
-    {
-      "id": 37118,
-      "title": "美国空军 Cloud One 入侵：AI 增强工具 3 小时内获取特权云访问权限",
-      "original_title": "AI-augmented tooling reportedly achieved privileged cloud access in under three hours during the US Air Force Cloud One breach. Attackers automated IAM enumeration, escalated to co",
-      "summary": "据报道，攻击者使用 AI 增强工具在美国空军 Cloud One 入侵中，不到 3 小时即获得特权云访问权限，自动化 IAM 枚举、权限提升至控制面操作，并在 DoD 工作负载间横向移动。",
-      "primary_category": "AI for Sec",
-      "sub_category": "threat_intel",
-      "score_total": 66.01,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "攻击者已在实战中用 AI 自动化 IAM 枚举和权限提升，3 小时拿下控制面。云安全团队需重新评估运行时分段和最小权限身份策略在 AI 加速攻击下的实际防御效果。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2126466770919727213",
-      "reader_url": "https://x.com/aviatrixtrc/status/2126466770919727213",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-11-28T00:02:40",
-      "first_seen_at": "2026-11-29T00:57:00.706098",
-      "sub_category_label": "威胁情报"
-    },
-    {
-      "id": 37295,
-      "title": "GPT-6.2 Astra 突破人类极限，代码高尔夫基准测试首破记录",
-      "original_title": "HN Hot Discussion: GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "summary": "前谷歌工程师构建的代码高尔夫基准测试显示，GPT-6.2 Astra 成为首个打破由顶尖人类程序员保持记录的前沿模型，展现了极强的侧面思考与解题创造力。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 65.25,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "代码高尔夫考验极致的侧面思考能力，GPT-6.2 超越人类记录意味着大模型代码生成与推理出现质变。安全团队应关注此类能力跃升对未来自动化漏洞挖掘和代码审计的潜在溢出效应。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50601280&hn_hot_date=2026-11-29",
-      "reader_url": "https://news.ycombinator.com/item?id=50601280&hn_hot_date=2026-11-29",
-      "image_url": null,
-      "author": {
-        "username": "bjin",
-        "name": "bjin",
-        "avatar_url": null
-      },
-      "published_at": "2026-11-22T16:44:48",
-      "first_seen_at": "2026-11-29T00:39:01.226849",
-      "sub_category_label": "模型评测"
-    },
-    {
-      "id": 37113,
-      "title": "基于修复器概率训练的新型代码定位器",
-      "original_title": "Let the Fixer Decide  A code localizer trained on how likely a frozen fixer is to write the verified patch, not on the reference diff. No tests, no RL. On Gemma 4 E4B it finds the ",
-      "summary": "一种新型代码定位器通过评估固定修复器成功生成补丁的概率来训练，而非依赖参考 diff，在 Gemma 4 E4B 上能以更少代码定位 Bug。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 64.23,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "用「修复器能不能修好」反向训练定位器，思路新颖，做自动化漏洞修复和代码审计的人值得一看，可以借鉴这种绕过测试和 RL 的训练范式。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HuggingPapers/status/2126470425375019192",
-      "reader_url": "https://x.com/HuggingPapers/status/2126470425375019192",
-      "image_url": "https://pbs.twimg.com/media/HYK9lQAbsAACgHu.jpg",
-      "author": {
-        "username": "HuggingPapers",
-        "name": "DailyPapers",
-        "avatar_url": null,
-        "followers_count": 21406
-      },
-      "published_at": "2026-11-28T00:17:11",
-      "first_seen_at": "2026-11-29T00:57:00.706098",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 37327,
       "title": "利用 Kimi K3.1 Pro 辅助 Ghostlock 漏洞解锁小米 Bootloader",
       "original_title": "Finally, with the help of LLM and a powerful Ghostlock bug, I can finally root my old phone without logging in Xiaomi account to unlock the bootloader Great reference: https://t.co",
@@ -244,6 +122,31 @@
       },
       "published_at": "2026-11-29T05:22:36",
       "first_seen_at": "2026-11-29T05:38:16.333282",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 37351,
+      "title": "借助 LLM 发现 Ghostlock 漏洞，免账号 root 小米旧手机",
+      "original_title": "RT @pwn2ooown: Finally, with the help of LLM and a powerful Ghostlock bug, I can finally root my old phone without logging in Xiaomi accoun…",
+      "summary": "研究者利用 LLM 辅助挖掘出 Ghostlock 漏洞，成功绕过小米账号限制对旧款手机进行 root 操作。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 62.25,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI 辅助漏洞挖掘的实战案例。对于关注 AI 赋能安全实战的团队来说，这再次证明了 LLM 在二进制固件漏洞发现上的落地价值，值得跟进其具体手法。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/viperbjk/status/2126970463867875791",
+      "reader_url": "https://x.com/viperbjk/status/2126970463867875791",
+      "image_url": null,
+      "author": {
+        "username": "viperbjk",
+        "name": "Bjoern Kerler",
+        "avatar_url": null,
+        "followers_count": 3223
+      },
+      "published_at": "2026-11-29T09:24:10",
+      "first_seen_at": "2026-11-29T09:59:17.571451",
       "sub_category_label": "漏洞挖掘"
     }
   ]
