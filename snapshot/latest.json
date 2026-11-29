@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T21:07:42+08:00",
+  "updated_at": "2026-11-29T23:09:22+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 8,
   "items": [
     {
       "id": 37331,
@@ -47,6 +47,31 @@
       },
       "published_at": "2026-11-28T03:47:26",
       "first_seen_at": "2026-11-29T04:57:11.160472",
+      "sub_category_label": null
+    },
+    {
+      "id": 37185,
+      "title": "Todoist 遭受供应链攻击，AI 代码审查拦截恶意 PR",
+      "original_title": "RT @amix3k: In the recent attack on Todoist, the attacker submitted PRs containing extreme data-exfiltration code.  Our internal AI code re…",
+      "summary": "攻击者向 Todoist 提交包含数据外泄代码的 PR，其内部 AI 代码审查工具成功发现了恶意代码。",
+      "primary_category": "AI for Sec",
+      "sub_category": "code_audit",
+      "score_total": 71.0,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这是 AI 辅助代码审计拦截真实开源供应链攻击的典型案例。安全团队可借此评估 AI 代码审查在防御恶意 PR 方面的实际落地效果。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2126663764179304932",
+      "reader_url": "https://x.com/HackingLZ/status/2126663764179304932",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-11-28T13:05:27",
+      "first_seen_at": "2026-11-29T14:57:46.330770",
       "sub_category_label": null
     },
     {
@@ -148,6 +173,31 @@
       "published_at": "2026-11-29T09:24:10",
       "first_seen_at": "2026-11-29T09:59:17.571451",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 37376,
+      "title": "HackInBo 演讲：LLM 时代的程序与二进制分析",
+      "original_title": "RT @bsdaemon: Thanks to everyone who attended my @HackInBo  keynote, \"Program Analysis (Binary Analysis) in the Era of LLMs\".  You can find…",
+      "summary": "推文分享了在 HackInBo 会议上关于「LLM 时代的程序分析（二进制分析）」的主题演讲资料，探讨了 LLM 在二进制安全领域的应用。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 60.59,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "二进制安全从业者必看，了解大模型如何介入传统程序分析。虽然推文信息有限，但可顺藤摸瓜找 slides 了解行业最新实践。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/soaphornseuo/status/2127055455096840295",
+      "reader_url": "https://x.com/soaphornseuo/status/2127055455096840295",
+      "image_url": null,
+      "author": {
+        "username": "soaphornseuo",
+        "name": "soaphorn seuo",
+        "avatar_url": null,
+        "followers_count": 2488
+      },
+      "published_at": "2026-11-29T15:01:53",
+      "first_seen_at": "2026-11-29T15:07:10.910060",
+      "sub_category_label": "二进制安全"
     }
   ]
 }
