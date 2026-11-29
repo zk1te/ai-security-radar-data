@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:35:04+08:00",
+  "updated_at": "2026-11-29T15:05:14+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -119,31 +119,6 @@
       "sub_category_label": null
     },
     {
-      "id": 37232,
-      "title": "为 Claude 赋予 85 种漏洞挖掘技能的开源工具",
-      "original_title": "RT @0x3b33: This repo gives Claude 85 bug hunting skills  https://t.co/bD6ZDnpY1j  - 58 web bug hunters (XSS, SQLi, SSRF, IDOR, OAuth, race…",
-      "summary": "该开源仓库为 Claude 提供了 85 种漏洞挖掘技能，涵盖 XSS、SQLi、SSRF 等 58 类 Web 漏洞猎人知识，增强其 Web 安全测试能力。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.78,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "直接展示了如何将大模型武装成 Web 漏洞猎人。做 AI 安全自动化和渗透测试 Agent 的团队可直接参考这套技能结构，快速复用或改进。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/soaphornseuo/status/2126698560649679260",
-      "reader_url": "https://x.com/soaphornseuo/status/2126698560649679260",
-      "image_url": null,
-      "author": {
-        "username": "soaphornseuo",
-        "name": "soaphorn seuo",
-        "avatar_url": null,
-        "followers_count": 2488
-      },
-      "published_at": "2026-11-28T15:23:43",
-      "first_seen_at": "2026-11-28T18:37:08.664277",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 37246,
       "title": "A2UI 1.0 协议发布：用 Catalog 护栏防 Agent 代码注入",
       "original_title": "A2UI 1.0：Agent 画的 UI，6 端都能原生渲染了！",
@@ -205,6 +180,26 @@
       },
       "published_at": "2026-11-28T10:37:40",
       "first_seen_at": "2026-11-29T00:40:35.239295",
+      "sub_category_label": null
+    },
+    {
+      "id": 37248,
+      "title": "Skyvern 浏览器自动化 Agent 架构与防注入设计解析",
+      "original_title": "写 UI 自动化的同学，这个 2.3万 Star 的自动化Agent 让浏览器自己测试！",
+      "summary": "本文详细解析开源浏览器自动化 Agent Skyvern 的架构设计，特别是其防提示注入和元素 ID 寻址机制。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 66.1,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 开发和自动化的同学值得一看。文章不仅拆解了 Skyvern 的执行循环，还点出了一个实用的防提示注入技巧：在 prompt 开头声明安全边界，将网页内容视为不可信数据，这在任何需要解析外部内容的 Agent 场景都适用。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7711658681012174883",
+      "reader_url": "https://juejin.cn/post/7711658681012174883",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-11-25T00:58:16",
+      "first_seen_at": "2026-11-28T20:14:18.176538",
       "sub_category_label": null
     }
   ]
