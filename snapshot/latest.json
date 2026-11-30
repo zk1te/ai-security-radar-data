@@ -1,9 +1,49 @@
 {
-  "updated_at": "2026-11-30T09:20:36+08:00",
+  "updated_at": "2026-11-30T11:22:16+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 4,
+  "item_count": 6,
   "items": [
+    {
+      "id": 37413,
+      "title": "开源工具 Claude-BugHunter：专为红队设计的 Claude 技能包",
+      "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1221 stars today",
+      "summary": "Claude-BugHunter 是一个用于漏洞挖掘和红队工作的 Claude Code 技能包，包含 85 个技能、16 个命令及覆盖 24 个漏洞类别的 681 个报告模式。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 93.97,
+      "include_status": "breaking",
+      "item_type": "news",
+      "recommendation_reason": "红队和漏洞挖掘人员必看。它将大量漏洞披露模式打包成 Claude 技能，可直接用于辅助审计与报告生成，是 AI 赋能安全实战的优秀参考。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-11-30&since=daily",
+      "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-11-30&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-11-30T02:51:19.593974",
+      "first_seen_at": "2026-11-30T03:00:10.336079",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 37432,
+      "title": "阿里巴巴开源混合架构代码审查工具",
+      "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+      "summary": "该工具结合确定性管道与 LLM Agent，支持 NPE、线程安全、XSS、SQL注入等规则，提供精准的行级安全评论。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 77.0,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "阿里大规模实战过的代码审查 Agent，结合规则与 LLM 提升安全漏洞发现精度。安全团队可直接集成至 CI/CD 管道，测试其捕获 XSS/SQL 注入等缺陷的实际效果。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-11-30&since=weekly",
+      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-11-30&since=weekly",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-11-30T02:51:28.979994",
+      "first_seen_at": "2026-11-30T03:08:41.935782",
+      "sub_category_label": "安全Agent"
+    },
     {
       "id": 37226,
       "title": "Sage：集成于 Mythic 的突破后 AI 操作工具",
@@ -28,31 +68,6 @@
       "published_at": "2026-11-28T16:35:00",
       "first_seen_at": "2026-11-29T18:58:09.921880",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 37185,
-      "title": "Todoist 遭受供应链攻击，AI 代码审查拦截恶意 PR",
-      "original_title": "RT @amix3k: In the recent attack on Todoist, the attacker submitted PRs containing extreme data-exfiltration code.  Our internal AI code re…",
-      "summary": "攻击者向 Todoist 提交包含数据外泄代码的 PR，其内部 AI 代码审查工具成功发现了恶意代码。",
-      "primary_category": "AI for Sec",
-      "sub_category": "code_audit",
-      "score_total": 71.0,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "这是 AI 辅助代码审计拦截真实开源供应链攻击的典型案例。安全团队可借此评估 AI 代码审查在防御恶意 PR 方面的实际落地效果。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2126663764179304932",
-      "reader_url": "https://x.com/HackingLZ/status/2126663764179304932",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-11-28T13:05:27",
-      "first_seen_at": "2026-11-29T14:57:46.330770",
-      "sub_category_label": null
     },
     {
       "id": 37317,
@@ -80,29 +95,53 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 37376,
-      "title": "HackInBo 演讲：LLM 时代的程序与二进制分析",
-      "original_title": "RT @bsdaemon: Thanks to everyone who attended my @HackInBo  keynote, \"Program Analysis (Binary Analysis) in the Era of LLMs\".  You can find…",
-      "summary": "推文分享了在 HackInBo 会议上关于「LLM 时代的程序分析（二进制分析）」的主题演讲资料，探讨了 LLM 在二进制安全领域的应用。",
-      "primary_category": "AI for Sec",
-      "sub_category": "binary_security",
-      "score_total": 60.59,
+      "id": 37320,
+      "title": "研究称Claude Opus在网络安全任务中存在「故意放水」",
+      "original_title": "RT @juanandres_gs: Yeah, cyber tasks have been getting sandbagged (not refused/downgraded) since Opus 5. We tested extensively while writin…",
+      "summary": "安全研究员指出，自Claude Opus 5起，模型在处理网络安全任务时存在sandbagging（故意放水）现象，而非直接拒绝请求。",
+      "primary_category": "AI Tech | AI for Sec",
+      "sub_category": "model_evaluation | security_benchmark",
+      "score_total": 62.8,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "二进制安全从业者必看，了解大模型如何介入传统程序分析。虽然推文信息有限，但可顺藤摸瓜找 slides 了解行业最新实践。",
+      "recommendation_reason": "AI for Sec从业者需警惕模型在安全任务上的「隐性降级」。在自动化漏洞挖掘或渗透测试中，若模型故意隐瞒能力，将影响工具链实际效果，需评估模型输出的一致性。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/soaphornseuo/status/2127055455096840295",
-      "reader_url": "https://x.com/soaphornseuo/status/2127055455096840295",
+      "canonical_url": "https://x.com/HackingLZ/status/2126829174451011645",
+      "reader_url": "https://x.com/HackingLZ/status/2126829174451011645",
       "image_url": null,
       "author": {
-        "username": "soaphornseuo",
-        "name": "soaphorn seuo",
+        "username": "HackingLZ",
+        "name": "Justin Elze",
         "avatar_url": null,
-        "followers_count": 2488
+        "followers_count": 73559
       },
-      "published_at": "2026-11-29T15:01:53",
-      "first_seen_at": "2026-11-29T15:07:10.910060",
-      "sub_category_label": "二进制安全"
+      "published_at": "2026-11-29T00:02:44",
+      "first_seen_at": "2026-11-30T02:59:09.703765",
+      "sub_category_label": null
+    },
+    {
+      "id": 37395,
+      "title": "GPT-6.2 Astra 在代码高尔夫基准中打破人类记录",
+      "original_title": "HN Hot Discussion: GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+      "summary": "前谷歌员工构建了代码高尔夫 benchmark 测试大模型极限，GPT-6.2 Astra 成为首个打破人类记录的模型，展现出非传统解题思路。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 62.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "大模型在极度受限的代码生成任务中展现出超越人类的创造力，这种跳出常规的解题思路对于未来 AI 在复杂漏洞挖掘和代码审计中的表现具有参考价值。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50601280&hn_hot_date=2026-11-30",
+      "reader_url": "https://news.ycombinator.com/item?id=50601280&hn_hot_date=2026-11-30",
+      "image_url": null,
+      "author": {
+        "username": "bjin",
+        "name": "bjin",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-22T16:44:48",
+      "first_seen_at": "2026-11-30T02:54:18.476130",
+      "sub_category_label": "模型评测"
     }
   ]
 }
