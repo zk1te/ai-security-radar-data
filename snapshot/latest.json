@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:23:59+08:00",
+  "updated_at": "2026-11-30T21:24:12+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -130,31 +130,6 @@
       "sub_category_label": null
     },
     {
-      "id": 37317,
-      "title": "攻击者用 AI 工具发现 College Board 漏洞并渗透至第三方",
-      "original_title": "Attackers used AI-powered tools to identify a vulnerability in College Board's account signup page, then escalated access to trigger mass password resets before pivoting to a third",
-      "summary": "攻击者利用 AI 工具发现 College Board 注册页漏洞，随后进行提权并横向移动至存有敏感数据的第三方供应商。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.76,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "真实攻击事件印证了 AI 降低漏洞发现门槛的趋势，安全团队应加强第三方集成的运行时隔离，防范此类渗透。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2126827814674485669",
-      "reader_url": "https://x.com/aviatrixtrc/status/2126827814674485669",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-11-28T23:57:20",
-      "first_seen_at": "2026-11-30T00:58:49.682108",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 37351,
       "title": "借助 LLM 发现 Ghostlock 漏洞，免账号 root 小米旧手机",
       "original_title": "RT @pwn2ooown: Finally, with the help of LLM and a powerful Ghostlock bug, I can finally root my old phone without logging in Xiaomi accoun…",
@@ -178,6 +153,26 @@
       "published_at": "2026-11-29T09:24:10",
       "first_seen_at": "2026-11-30T11:00:14.458406",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 37542,
+      "title": "REE：评估自主科研 AI 代理的基准测试",
+      "original_title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "summary": "论文提出 REE 基准，通过 100 个开放式科研问题评估 AI 代理在 12 小时内迭代改进方案的能力。测试显示 Claude Opus 5.5 和 GPT-6.1 Sol 在 80% 以上的情况下超越了专家方案。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 67.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "前沿模型在 12 小时内自主迭代科研方案并超越人类专家，意味着自主漏洞挖掘和安全研究的 Agent 工作流即将迎来质变。安全团队需密切关注这种长周期自主迭代能力对攻防两端的影响。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2611.34646",
+      "reader_url": "https://arxiv.org/pdf/2611.34646",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T10:59:09.763582",
+      "sub_category_label": "模型评测"
     }
   ]
 }
