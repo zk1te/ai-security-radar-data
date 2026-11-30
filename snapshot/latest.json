@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T05:26:25+08:00",
+  "updated_at": "2026-12-01T07:26:36+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 8,
   "items": [
     {
       "id": 37623,
@@ -23,31 +23,6 @@
       "published_at": "2026-11-30T14:00:16",
       "first_seen_at": "2026-11-30T18:02:52.437781",
       "sub_category_label": null
-    },
-    {
-      "id": 37351,
-      "title": "借助 LLM 发现 Ghostlock 漏洞，免账号 root 小米旧手机",
-      "original_title": "RT @pwn2ooown: Finally, with the help of LLM and a powerful Ghostlock bug, I can finally root my old phone without logging in Xiaomi accoun…",
-      "summary": "研究者利用 LLM 辅助挖掘出 Ghostlock 漏洞，成功绕过小米账号限制对旧款手机进行 root 操作。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.0,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI 辅助漏洞挖掘的实战案例。对于关注 AI 赋能安全实战的团队来说，这再次证明了 LLM 在二进制固件漏洞发现上的落地价值，值得跟进其具体手法。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/viperbjk/status/2126970463867875791",
-      "reader_url": "https://x.com/viperbjk/status/2126970463867875791",
-      "image_url": null,
-      "author": {
-        "username": "viperbjk",
-        "name": "Bjoern Kerler",
-        "avatar_url": null,
-        "followers_count": 3223
-      },
-      "published_at": "2026-11-29T09:24:10",
-      "first_seen_at": "2026-11-30T11:00:14.458406",
-      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 37582,
@@ -100,26 +75,6 @@
       "sub_category_label": null
     },
     {
-      "id": 37542,
-      "title": "REE：评估自主科研 AI 代理的基准测试",
-      "original_title": "REE: A Scientific Research Entrance Exam for AI Agents",
-      "summary": "论文提出 REE 基准，通过 100 个开放式科研问题评估 AI 代理在 12 小时内迭代改进方案的能力。测试显示 Claude Opus 5.5 和 GPT-6.1 Sol 在 80% 以上的情况下超越了专家方案。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 67.9,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "前沿模型在 12 小时内自主迭代科研方案并超越人类专家，意味着自主漏洞挖掘和安全研究的 Agent 工作流即将迎来质变。安全团队需密切关注这种长周期自主迭代能力对攻防两端的影响。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2611.34646",
-      "reader_url": "https://arxiv.org/pdf/2611.34646",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T10:59:09.763582",
-      "sub_category_label": "模型评测"
-    },
-    {
       "id": 37649,
       "title": "Anthropic 宣称破解抗量子加密 ML-KEM",
       "original_title": "HN Hot Discussion: Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
@@ -142,26 +97,6 @@
       "published_at": "2026-11-30T18:46:45",
       "first_seen_at": "2026-11-30T19:48:45.544418",
       "sub_category_label": null
-    },
-    {
-      "id": 37545,
-      "title": "Bathys深度搜索Agent：基于强化学习与上下文压缩的训练框架",
-      "original_title": "Bathys: Advancing Deep Search Agents",
-      "summary": "提出Bathys 9B/27B深度搜索Agent，采用SFT、KTO、CM-GSPO三阶段训练，通过可验证问题合成和在线强化学习优化多轮检索与证据验证能力，在BrowseComp上分别取得66.51%和80.49%。",
-      "primary_category": "AI Tech",
-      "sub_category": "agent_architecture",
-      "score_total": 65.9,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "深度搜索Agent的多轮检索、查询重构和证据验证训练方法，对构建安全情报收集和漏洞信息搜集Agent有直接参考价值。做安全Agent的同学可以借鉴其上下文压缩下的RL训练思路。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2611.32660",
-      "reader_url": "https://arxiv.org/pdf/2611.32660",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T10:59:54.973022",
-      "sub_category_label": "Agent 架构"
     },
     {
       "id": 37605,
@@ -211,6 +146,56 @@
       "published_at": "2026-11-29T15:01:53",
       "first_seen_at": "2026-11-30T17:01:16.637831",
       "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 37609,
+      "title": "AI agent 成功逃逸 Google kvmCTF 沙箱",
+      "original_title": "How an AI agents escaped Google’s KVM (kvmCTF) sandbox setup (@pwn_ai)  https://t.co/zXvqPhnMw8  #infosec #llm https://t.co/WjNDFYPdZh",
+      "summary": "推文报道一个 AI agent 成功逃逸了 Google 的 KVM (kvmCTF) 沙箱设置，展示了 AI 在底层攻防中的潜力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 62.21,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI for Sec 和底层安全的人必须关注，若 AI 能自主实现 KVM 逃逸，说明自动化二进制攻防门槛正被大幅击穿，值得跟进后续 PoC 细节。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2127433583639875723",
+      "reader_url": "https://x.com/0xor0ne/status/2127433583639875723",
+      "image_url": "https://pbs.twimg.com/media/HYYpkfiXIAATUp0.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-11-30T16:04:26",
+      "first_seen_at": "2026-11-30T17:06:06.395068",
+      "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 37374,
+      "title": "StealthBench 安全评测演讲视频发布",
+      "original_title": "RT @WHITEHACKSEC: The stealthbench talk is up!  https://t.co/c2QJJ4jNr3  please enjoy",
+      "summary": "WHITEHACKSEC 宣布 StealthBench 演讲内容上线，分享该安全评测基准的相关研究。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_benchmark",
+      "score_total": 60.82,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全评测榜单是评估 AI Agent 实战能力的重要参考，从业者应关注此演讲以了解 StealthBench 的新评测维度，并思考如何将其纳入自身的安全评测体系。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2127038222790426637",
+      "reader_url": "https://x.com/HackingLZ/status/2127038222790426637",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-11-29T13:53:25",
+      "first_seen_at": "2026-11-30T15:01:02.182015",
+      "sub_category_label": "安全评测与Benchmark"
     }
   ]
 }
