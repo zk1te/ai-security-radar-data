@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:32:44+08:00",
+  "updated_at": "2026-12-02T04:03:00+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -110,6 +110,31 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 38022,
+      "title": "Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞",
+      "original_title": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS ",
+      "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的 UEFI 严重漏洞（CVSS 9.5），该漏洞可绕过 Secure Boot 并允许在系统加载前执行代码，目前固件补丁正在陆续推出。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 75.23,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "AI 大模型在真实漏洞挖掘中的标志性事件，从应用层下沉到固件层。漏洞团队应关注 AI 辅助固件逆向和审计的实战效果，评估引入大模型加速高危 0day 排查的可行性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+      "reader_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+      "image_url": "https://pbs.twimg.com/media/HYd5lm6bEAg0qHF.png",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-01T16:32:32",
+      "first_seen_at": "2026-12-01T19:50:12.447414",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 37954,
       "title": "CISA 警告黑客使用 PentAGI 等 AI 工具攻击联邦机构",
       "original_title": "‼️ CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike to Target Federal Agencies  Details: https://t.co/2bgkRp3O1z  CISA says hackers are using AI tools such as ARTEX, ",
@@ -133,31 +158,6 @@
       "published_at": "2026-12-01T12:24:47",
       "first_seen_at": "2026-12-01T14:47:03.787912",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 37991,
-      "title": "ARTEX AI 渗透工具遭反向操控，容器被获取 root 权限",
-      "original_title": "‼️ Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container  Details: https://t.co/NvkpxOYXMO  The ARTEX AI hacking tool turned against itself in contro",
-      "summary": "研究人员通过受测网站引导 ARTEX AI 渗透工具执行恶意代码，成功获取其运行容器的 root 权限，暴露了 AI 安全工具自身的安全风险。",
-      "primary_category": "AI for Sec | Sec for AI",
-      "sub_category": "security_agent",
-      "score_total": 74.86,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "自主渗透 Agent 正在被当成攻击目标。做 AI for Sec 的团队应立即审查所部署 Agent 的代码执行隔离和输入信任边界，避免工具被反弹。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
-      "reader_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
-      "image_url": "https://pbs.twimg.com/media/HYdjNsxaIAA4EB_.jpg",
-      "author": {
-        "username": "The_Cyber_News",
-        "name": "Cyber Security News",
-        "avatar_url": null,
-        "followers_count": 73656
-      },
-      "published_at": "2026-12-01T14:59:26",
-      "first_seen_at": "2026-12-01T18:09:46.271179",
-      "sub_category_label": null
     }
   ]
 }
