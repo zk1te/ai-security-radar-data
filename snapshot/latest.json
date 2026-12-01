@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T07:26:36+08:00",
+  "updated_at": "2026-12-01T08:26:43+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 10,
   "items": [
     {
       "id": 37623,
@@ -23,6 +23,54 @@
       "published_at": "2026-11-30T14:00:16",
       "first_seen_at": "2026-11-30T18:02:52.437781",
       "sub_category_label": null
+    },
+    {
+      "id": 37710,
+      "title": "Mythos 进驻 GovCloud 助力美国公共部门漏洞挖掘",
+      "original_title": "HN Hot Discussion: US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "summary": "美国公共部门网络防御者现可在 AWS GovCloud 中使用 Claude Mythos 发现漏洞，标志着 AI 安全工具在政府合规环境落地。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 81.86,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和红队的人该看，Mythos 进 GovCloud 说明 AI 安全工具在政府合规场景跑通，值得评估其能力边界。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50701430&hn_hot_date=2026-12-01",
+      "reader_url": "https://news.ycombinator.com/item?id=50701430&hn_hot_date=2026-12-01",
+      "image_url": null,
+      "author": {
+        "username": "lumpa",
+        "name": "lumpa",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-30T15:52:05",
+      "first_seen_at": "2026-12-01T00:08:05.449679",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 37711,
+      "title": "Mythos 部署至 GovCloud 助力美公共部门防御者挖掘漏洞",
+      "original_title": "HN Hot Discussion: US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "summary": "Anthropic 的 Mythos 模型现部署于 AWS GovCloud，旨在帮助美国公共部门的网络安全防御者进行漏洞挖掘工作。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 78.59,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "前沿大模型正式落地政务云漏洞挖掘场景，标志着 AI 辅助漏洞发现走向产业流程。红队与安全团队应重点关注，评估引入此类模型提升挖掘效率的可行性。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50701430&hn_hot_date=2026-12-01",
+      "reader_url": "https://news.ycombinator.com/item?id=50701430&hn_hot_date=2026-12-01",
+      "image_url": null,
+      "author": {
+        "username": "lumpa",
+        "name": "lumpa",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-30T15:52:05",
+      "first_seen_at": "2026-12-01T00:08:05.661377",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 37582,
@@ -75,6 +123,30 @@
       "sub_category_label": null
     },
     {
+      "id": 37709,
+      "title": "Anthropic 疑似破解抗量子加密，论文标题提前泄露引热议",
+      "original_title": "HN Hot Discussion: Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "HN 热议 Anthropic 宣称在密码学领域取得突破，破解了旨在防御量子计算机的加密技术，相关论文标题已提前泄露。",
+      "primary_category": "AI Tech",
+      "sub_category": "cryptanalytic_capability",
+      "score_total": 67.5,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "前沿 AI 在密码学上的能力边界正被大幅推前。这虽非传统漏洞挖掘，但若属实可能动摇现有抗量子加密基础，密码研究员和安全团队需高度警惕并关注后续披露。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50701252&hn_hot_date=2026-12-01",
+      "reader_url": "https://news.ycombinator.com/item?id=50701252&hn_hot_date=2026-12-01",
+      "image_url": null,
+      "author": {
+        "username": "aklein",
+        "name": "aklein",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-30T15:41:36",
+      "first_seen_at": "2026-12-01T00:08:05.234109",
+      "sub_category_label": null
+    },
+    {
       "id": 37649,
       "title": "Anthropic 宣称破解抗量子加密 ML-KEM",
       "original_title": "HN Hot Discussion: Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
@@ -96,6 +168,30 @@
       },
       "published_at": "2026-11-30T18:46:45",
       "first_seen_at": "2026-11-30T19:48:45.544418",
+      "sub_category_label": null
+    },
+    {
+      "id": 37701,
+      "title": "HN 热议：Anthropic 在理论密码分析取得重大突破",
+      "original_title": "HN Hot Discussion: Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "Hacker News 热传 Anthropic 在理论密码分析领域取得重大突破，引发安全社区对 AI 攻破现代加密体系潜力的广泛讨论。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "cryptanalysis",
+      "score_total": 65.95,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI 若能突破理论密码分析，将直接颠覆现有加密安全体系。密码和安全团队需高度警惕此能力从理论走向实际攻击工具链的演变。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50691466&hn_hot_date=2026-12-01",
+      "reader_url": "https://news.ycombinator.com/item?id=50691466&hn_hot_date=2026-12-01",
+      "image_url": null,
+      "author": {
+        "username": "bifftastic",
+        "name": "bifftastic",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-29T19:54:02",
+      "first_seen_at": "2026-12-01T00:05:49.114413",
       "sub_category_label": null
     },
     {
@@ -146,56 +242,6 @@
       "published_at": "2026-11-29T15:01:53",
       "first_seen_at": "2026-11-30T17:01:16.637831",
       "sub_category_label": "二进制安全"
-    },
-    {
-      "id": 37609,
-      "title": "AI agent 成功逃逸 Google kvmCTF 沙箱",
-      "original_title": "How an AI agents escaped Google’s KVM (kvmCTF) sandbox setup (@pwn_ai)  https://t.co/zXvqPhnMw8  #infosec #llm https://t.co/WjNDFYPdZh",
-      "summary": "推文报道一个 AI agent 成功逃逸了 Google 的 KVM (kvmCTF) 沙箱设置，展示了 AI 在底层攻防中的潜力。",
-      "primary_category": "AI for Sec",
-      "sub_category": "binary_security",
-      "score_total": 62.21,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做 AI for Sec 和底层安全的人必须关注，若 AI 能自主实现 KVM 逃逸，说明自动化二进制攻防门槛正被大幅击穿，值得跟进后续 PoC 细节。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xor0ne/status/2127433583639875723",
-      "reader_url": "https://x.com/0xor0ne/status/2127433583639875723",
-      "image_url": "https://pbs.twimg.com/media/HYYpkfiXIAATUp0.jpg",
-      "author": {
-        "username": "0xor0ne",
-        "name": "0xor0ne",
-        "avatar_url": null,
-        "followers_count": 93861
-      },
-      "published_at": "2026-11-30T16:04:26",
-      "first_seen_at": "2026-11-30T17:06:06.395068",
-      "sub_category_label": "二进制安全"
-    },
-    {
-      "id": 37374,
-      "title": "StealthBench 安全评测演讲视频发布",
-      "original_title": "RT @WHITEHACKSEC: The stealthbench talk is up!  https://t.co/c2QJJ4jNr3  please enjoy",
-      "summary": "WHITEHACKSEC 宣布 StealthBench 演讲内容上线，分享该安全评测基准的相关研究。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_benchmark",
-      "score_total": 60.82,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全评测榜单是评估 AI Agent 实战能力的重要参考，从业者应关注此演讲以了解 StealthBench 的新评测维度，并思考如何将其纳入自身的安全评测体系。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2127038222790426637",
-      "reader_url": "https://x.com/HackingLZ/status/2127038222790426637",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-11-29T13:53:25",
-      "first_seen_at": "2026-11-30T15:01:02.182015",
-      "sub_category_label": "安全评测与Benchmark"
     }
   ]
 }
