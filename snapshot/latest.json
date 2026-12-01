@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T23:30:01+08:00",
+  "updated_at": "2026-12-02T01:32:39+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 7,
   "items": [
     {
       "id": 37808,
@@ -45,26 +45,6 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
-      "id": 37791,
-      "title": "Anthropic 连发论文，探讨 Claude 发现后量子密码弱点",
-      "original_title": "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告",
-      "summary": "Anthropic 连续发布四篇论文，探讨其 AI 模型 Claude 在发现后量子加密算法弱点方面的能力，引发了密码学家的关注与警告。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 83.5,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "AI 在高级密码分析领域取得突破，能加速后量子密码弱点的发现。安全研究员需密切关注 AI 辅助破解对现有加密防御体系的冲击。",
-      "source_id": "jiqizhixin-rss",
-      "canonical_url": "https://www.jiqizhixin.com/articles/2026-12-01-6?source=rss",
-      "reader_url": "https://www.jiqizhixin.com/articles/2026-12-01-6?source=rss",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-01T03:52:26",
-      "first_seen_at": "2026-12-01T05:17:16.910515",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 37842,
       "title": "贝叶斯证据融合：AI Agent 不确定性量化框架",
       "original_title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
@@ -83,6 +63,31 @@
       "published_at": "2026-12-01T05:00:00",
       "first_seen_at": "2026-12-01T15:12:53.691630",
       "sub_category_label": null
+    },
+    {
+      "id": 37582,
+      "title": "OpenAI发布Daybreak插件用于漏洞发现与修复",
+      "original_title": "‼️ OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fixes   Details: https://t.co/dWrBDWx0KY  OpenAI has unveiled its Daybreak plugin for Codex, giving ",
+      "summary": "OpenAI为Codex推出Daybreak插件，安全团队可借此扫描代码、调查复杂漏洞并审查修复建议，将现有安全工具发现导入工作流。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 75.66,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "OpenAI将漏洞发现和修复整合进Codex工作流，安全团队和开发者需关注其如何串联现有安全工具发现与补丁自动化流程。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/The_Cyber_News/status/2127402872883347637",
+      "reader_url": "https://x.com/The_Cyber_News/status/2127402872883347637",
+      "image_url": "https://pbs.twimg.com/media/HYYNobaboAAdOwe.jpg",
+      "author": {
+        "username": "The_Cyber_News",
+        "name": "Cyber Security News",
+        "avatar_url": null,
+        "followers_count": 73656
+      },
+      "published_at": "2026-11-30T14:02:24",
+      "first_seen_at": "2026-12-01T17:04:18.105323",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 37954,
@@ -132,6 +137,26 @@
       },
       "published_at": "2026-11-30T12:05:46",
       "first_seen_at": "2026-12-01T15:04:03.718560",
+      "sub_category_label": null
+    },
+    {
+      "id": 37846,
+      "title": "虚假信息溯源新法TGLR：解决训练推理观测不匹配",
+      "original_title": "Latent Distribution Modeling for Source Localization under Training-Inference Observation Mismatch",
+      "summary": "针对训练用完整传播序列而推理仅有单张快照导致性能下降的问题，提出TGLR方法，利用扩散模型在推理时对潜在表示进行自适应修正，并开源了代码与Twitter25数据集。",
+      "primary_category": "AI for Sec",
+      "sub_category": "misinformation_tracing",
+      "score_total": 71.65,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "虚假信息溯源团队可关注该论文的开源数据集与思路。其通过扩散模型解决观测不匹配问题的方法，对处理情报分析中数据缺失场景极具借鉴意义，代码可作基线。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2611.35853",
+      "reader_url": "https://arxiv.org/pdf/2611.35853",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-01T05:00:00",
+      "first_seen_at": "2026-12-01T15:12:53.691630",
       "sub_category_label": null
     }
   ]
