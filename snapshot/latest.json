@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:11:57+08:00",
+  "updated_at": "2026-12-03T02:42:01+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -28,6 +28,31 @@
       "published_at": "2026-12-01T09:11:40",
       "first_seen_at": "2026-12-02T11:06:42.198278",
       "sub_category_label": null
+    },
+    {
+      "id": 38301,
+      "title": "Gemini 与 Claude 独立发现 18 年历史 UEFI 严重漏洞",
+      "original_title": "RT @TheHackersNews: ‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5…",
+      "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的高危 UEFI 漏洞（CVSS 9.5），展示了 AI 在底层漏洞挖掘中的实战能力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 74.79,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI for Sec 从业者必看，这是大模型直接用于底层固件漏洞挖掘的标志性案例，说明 AI 漏洞挖掘能力正从 Web 层向系统底层延伸，值得跟进其挖掘手法与细节。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2128155494191907279",
+      "reader_url": "https://x.com/TheHackersNews/status/2128155494191907279",
+      "image_url": null,
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-02T15:53:03",
+      "first_seen_at": "2026-12-02T18:19:23.526470",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 38240,
@@ -180,49 +205,29 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38296,
-      "title": "AI 攻击框架 3 小时攻破加拿大联邦云网络",
-      "original_title": "AI-enabled frameworks (Artex, CyberStrikeAI, PentAGI) achieved privileged cloud access inside Canadian federal networks in under three hours — from initial scan to IaaS/PaaS/SaaS c",
-      "summary": "Artex、CyberStrikeAI 和 PentAGI 等 AI 框架在不到三小时内实现了对加拿大联邦云环境的特权访问，自动化侦察能力极大压缩了防守响应窗口。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 62.21,
+      "id": 38303,
+      "title": "呼吁在真实企业环境中进行AI网络评测",
+      "original_title": "All I want is for someone to run one of these cyber evals the way we’d see it in an enterprise. Start on a Windows 11 machine as a standard local user, put CrowdStrike on it with t",
+      "summary": "建议在装有CrowdStrike等防护的真实Windows环境中测试AI网络攻防能力，而非仅做抽象评测。",
+      "primary_category": "AI for Sec | Sec for AI",
+      "sub_category": "security_benchmark",
+      "score_total": 62.47,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "红蓝双方速看：AI 攻击框架把渗透时间压缩到 3 小时内，传统应急响应已失效。防守端必须靠运行时分段和最小特权来止损。",
+      "recommendation_reason": "安全评测团队应关注此诉求：AI红队测试需引入真实EDR环境。可参考该思路设计更贴近实战的安全Benchmark，避免「纸上谈兵」。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2128179263316619450",
-      "reader_url": "https://x.com/aviatrixtrc/status/2128179263316619450",
+      "canonical_url": "https://x.com/HackingLZ/status/2128172849332470066",
+      "reader_url": "https://x.com/HackingLZ/status/2128172849332470066",
       "image_url": null,
       "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
+        "username": "HackingLZ",
+        "name": "Justin Elze",
         "avatar_url": null,
-        "followers_count": 1977
+        "followers_count": 73559
       },
-      "published_at": "2026-12-02T17:27:30",
-      "first_seen_at": "2026-12-02T17:50:06.728607",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38187,
-      "title": "国产大模型四维榜单调研：评测、盲测与调用量差异显著",
-      "original_title": "国产大模型排行调研：四张榜单，四个头部名单",
-      "summary": "文章对比了 SuperCLUE、Arena、OpenRouter 等榜单，指出评测、盲测、调用量和商业化四个口径下的头部大模型名单差异显著，并分析了 DeepSeek 靠低价霸榜流量及 Token 统计水分问题。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 60.85,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全团队选型底层大模型时常被榜单迷惑。此文拆解了评测、盲测和调用量的差异，指出流量第一不等于高价值任务第一，揭示了 Token 统计水分，值得做选型决策的同学一读。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7713307070553571368",
-      "reader_url": "https://juejin.cn/post/7713307070553571368",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-11-29T08:54:35",
-      "first_seen_at": "2026-12-02T08:36:05.185563",
-      "sub_category_label": "模型评测"
+      "published_at": "2026-12-02T17:02:01",
+      "first_seen_at": "2026-12-02T18:20:16.488840",
+      "sub_category_label": null
     }
   ]
 }
