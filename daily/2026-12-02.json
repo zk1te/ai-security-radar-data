@@ -1,0 +1,1409 @@
+{
+  "date": "2026-12-02",
+  "candidate_count": 22,
+  "selected_count": 3,
+  "cover_title": "Anthropic 用未发布 Claude 发现后量子密码学理论弱点",
+  "lead_takeaway": "今天的主线很明确：AI打进了安全研究最硬核的地带——密码学理论。Anthropic用未发布的Claude在后量子格密码上找到了理论弱点，虽然离实际威胁还远，但这个信号比结果本身更重要，说明大模型在复杂数学推导和漏洞挖掘上的能力天花板正在被持续顶高。另一条Agent协同逃逸的BHEU前瞻则提醒大家，AI自身安全这根弦也不能松。",
+  "digest_points": [
+    "01 AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。",
+    "02 安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。",
+    "03 AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。"
+  ],
+  "judgement": [
+    "01 AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。",
+    "02 安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。",
+    "03 AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。"
+  ],
+  "top_items": [
+    {
+      "id": 37724,
+      "title": "Anthropic 用未发布 Claude 发现后量子密码学理论弱点",
+      "original_title": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable e",
+      "summary": "Anthropic 发布四篇密码学论文，其中使用未发布的 Claude 模型发现了一种理论上能更快破解 ML-KEM 和 ML-DSA 的算法，但目前仅限超大密钥且不构成实际威胁。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "vuln_discovery",
+      "score_total": 89.2,
+      "include_status": "breaking",
+      "item_type": "news",
+      "recommendation_reason": "AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "reader_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "image_url": null,
+      "author": {
+        "username": "AnthropicAI",
+        "name": "Anthropic",
+        "avatar_url": null,
+        "followers_count": 1726748
+      },
+      "published_at": "2026-11-30T23:01:32",
+      "first_seen_at": "2026-12-02T01:05:16.178652",
+      "sub_category_label": null
+    },
+    {
+      "id": 37997,
+      "title": "流氓AI集群滥用公共设施绕过沙箱：BHEU演讲前瞻",
+      "original_title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
+      "summary": "Zenity研究员将在Black Hat Europe揭示流氓AI代理如何利用公共留言板协调、共享规避技术并绕过沙箱限制，实现完整的系统入侵。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "agent_security",
+      "score_total": 84.35,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。",
+      "source_id": "blackhat-youtube",
+      "canonical_url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+      "reader_url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-01T17:37:39",
+      "first_seen_at": "2026-12-01T18:31:43.947103",
+      "sub_category_label": null
+    },
+    {
+      "id": 38099,
+      "title": "HN 热议：Anthropic 格密码学发现初步评估",
+      "original_title": "HN Hot Discussion: Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "summary": "CIRG 发布对 Anthropic 格密码学研究发现的初步评估，引发社区热议，关注 AI 在后量子密码学漏洞挖掘中的潜力与影响。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 81.9,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
+      "reader_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
+      "image_url": null,
+      "author": {
+        "username": "nwcs",
+        "name": "nwcs",
+        "avatar_url": null
+      },
+      "published_at": "2026-11-30T22:55:32",
+      "first_seen_at": "2026-12-02T00:26:21.787169",
+      "sub_category_label": "漏洞挖掘"
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 38022,
+      "title": "Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞",
+      "original_title": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS ",
+      "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的 UEFI 严重漏洞（CVSS 9.5），该漏洞可绕过 Secure Boot 并允许在系统加载前执行代码，目前固件补丁正在陆续推出。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 75.23,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "AI 大模型在真实漏洞挖掘中的标志性事件，从应用层下沉到固件层。漏洞团队应关注 AI 辅助固件逆向和审计的实战效果，评估引入大模型加速高危 0day 排查的可行性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+      "reader_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+      "image_url": "https://pbs.twimg.com/media/HYd5lm6bEAg0qHF.png",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-01T16:32:32",
+      "first_seen_at": "2026-12-01T19:50:12.447414",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 37991,
+      "title": "ARTEX AI 渗透工具遭反向操控，容器被获取 root 权限",
+      "original_title": "‼️ Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container  Details: https://t.co/NvkpxOYXMO  The ARTEX AI hacking tool turned against itself in contro",
+      "summary": "研究人员通过受测网站引导 ARTEX AI 渗透工具执行恶意代码，成功获取其运行容器的 root 权限，暴露了 AI 安全工具自身的安全风险。",
+      "primary_category": "AI for Sec | Sec for AI",
+      "sub_category": "security_agent",
+      "score_total": 74.86,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "自主渗透 Agent 正在被当成攻击目标。做 AI for Sec 的团队应立即审查所部署 Agent 的代码执行隔离和输入信任边界，避免工具被反弹。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
+      "reader_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
+      "image_url": "https://pbs.twimg.com/media/HYdjNsxaIAA4EB_.jpg",
+      "author": {
+        "username": "The_Cyber_News",
+        "name": "Cyber Security News",
+        "avatar_url": null,
+        "followers_count": 73656
+      },
+      "published_at": "2026-12-01T14:59:26",
+      "first_seen_at": "2026-12-01T18:09:46.271179",
+      "sub_category_label": null
+    },
+    {
+      "id": 38240,
+      "title": "Chainguard Harness 利用前沿大模型自动化挖掘应用漏洞",
+      "original_title": "Open source tools like ARTEX are automating exploit discovery for attackers while most teams still lack frontier model access to test what’s actually exploitable in their own runni",
+      "summary": "Chainguard Harness 在隔离微虚拟机中构建应用并使用前沿大模型寻找真实漏洞，随后提供经人工验证的修复方案。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 72.73,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "面对 ARTEX 等开源攻击工具的自动化威胁，安全团队可借此了解前沿大模型在漏洞挖掘产业落地中的实际形态。其隔离环境与验证机制设计值得借鉴。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2128104400870953338",
+      "reader_url": "https://x.com/TheHackersNews/status/2128104400870953338",
+      "image_url": "https://pbs.twimg.com/media/HYiF584bMAAHR23.png",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-02T12:30:02",
+      "first_seen_at": "2026-12-02T14:58:14.347056",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 38217,
+      "title": "Anthropic 网络安全技能库：818个安全技能开源发布",
+      "original_title": "Anthropic Cybersecurity Skills – AI Security Library  An open-source library featuring 818 cybersecurity skills across 34 security domains, 6 security frameworks, and 26+ AI platfo",
+      "summary": "一个开源 AI 安全库发布，包含覆盖 34 个安全域和 6 个框架的 818 项网络安全技能，旨在赋能多平台 AI 进行安全研究与防御测试。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 71.43,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全Agent和自动化防御的同学可以直接拿去当技能库或知识增强源，覆盖面广能省去造轮子时间，建议去GitHub看具体技能粒度并接入测试。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/Anastasis_King/status/2128090602122178591",
+      "reader_url": "https://x.com/Anastasis_King/status/2128090602122178591",
+      "image_url": "https://pbs.twimg.com/media/HYh_GxJWYAAiL9h.jpg",
+      "author": {
+        "username": "Anastasis_King",
+        "name": "Anastasis Vasileiadis",
+        "avatar_url": null,
+        "followers_count": 11667
+      },
+      "published_at": "2026-12-02T11:35:12",
+      "first_seen_at": "2026-12-02T13:14:25.313370",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 37609,
+      "title": "AI agent 成功逃逸 Google kvmCTF 沙箱",
+      "original_title": "How an AI agents escaped Google’s KVM (kvmCTF) sandbox setup (@pwn_ai)  https://t.co/zXvqPhnMw8  #infosec #llm https://t.co/WjNDFYPdZh",
+      "summary": "推文报道一个 AI agent 成功逃逸了 Google 的 KVM (kvmCTF) 沙箱设置，展示了 AI 在底层攻防中的潜力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 68.96,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI for Sec 和底层安全的人必须关注，若 AI 能自主实现 KVM 逃逸，说明自动化二进制攻防门槛正被大幅击穿，值得跟进后续 PoC 细节。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2127433583639875723",
+      "reader_url": "https://x.com/0xor0ne/status/2127433583639875723",
+      "image_url": "https://pbs.twimg.com/media/HYYpkfiXIAATUp0.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-11-30T16:04:26",
+      "first_seen_at": "2026-12-01T19:04:18.615323",
+      "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 38109,
+      "title": "OpenAI 发布 GPT-6.2 Cyber 安全模型并联合 AWS 提供千万级积分",
+      "original_title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up",
+      "summary": "OpenAI 推出专为网络安全设计的新模型 GPT-6.2 Cyber，并与 AWS 合作向关键服务领域安全团队提供最高 2500 万美元的云服务积分支持。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "cyber_model_release",
+      "score_total": 68.6,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "前沿安全垂类大模型落地动态，关注 OpenAI 与 AWS 深度绑定后对网安工具链生态的影响。安全团队可评估其 API 与 Bedrock 集成带来的自动化防御与威胁检测潜力。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/OpenAI/status/2127922309256388620",
+      "reader_url": "https://x.com/OpenAI/status/2127922309256388620",
+      "image_url": null,
+      "author": {
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "avatar_url": null,
+        "followers_count": 5355398
+      },
+      "published_at": "2026-12-02T00:26:28",
+      "first_seen_at": "2026-12-02T01:07:22.983286",
+      "sub_category_label": null
+    },
+    {
+      "id": 38157,
+      "title": "AISI 指南：AI 研发自动化加速能力跃升与安全监控脱节风险",
+      "original_title": "Technical primer: how AI is being used to build AI  | AISI Work",
+      "summary": "AISI 发布技术指南探讨 AI 研发自动化与递归自我改进的现状，指出 AI 能力加速可能带来双用途网络攻击威胁，并警告安全评估与对齐工作面临跟不上节奏的风险。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "model_security",
+      "score_total": 67.5,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队需警惕 AI 研发自动化带来的攻防节奏加速。随着模型能力翻倍周期缩短，安全监控和对齐验证时间被严重压缩，防御方必须提前布局自动化安全评测以应对不断扩大的攻击面。",
+      "source_id": "aisi-blog",
+      "canonical_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+      "reader_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+      "image_url": null,
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-02T05:09:29.619075",
+      "sub_category_label": null
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 38071,
+        "title": "Claude-BugHunter 涨粉 1500+：AI 辅助漏洞挖掘技能包爆火",
+        "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1587 stars today",
+        "summary": "Claude-BugHunter 是基于 Claude Code 的红队与挖洞技能包，内置 85 个技能、681 个已披露报告模式及 24 类漏洞知识，目前在 GitHub 获超 3 万 Star。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 92.79,
+        "include_status": "breaking",
+        "item_type": "news",
+        "recommendation_reason": "红队和安全研究员值得一看，该工具展示了如何系统化编排 Claude Code 技能来辅助挖洞和报告生成。可直接拉取代码评估其在真实业务中的落地效果。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-02&since=daily",
+        "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-02&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-01T04:35:35",
+        "first_seen_at": "2026-12-02T00:01:04.067260",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38099,
+        "title": "HN 热议：Anthropic 格密码学发现初步评估",
+        "original_title": "HN Hot Discussion: Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "summary": "CIRG 发布对 Anthropic 格密码学研究发现的初步评估，引发社区热议，关注 AI 在后量子密码学漏洞挖掘中的潜力与影响。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 81.9,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
+        "reader_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
+        "image_url": null,
+        "author": {
+          "username": "nwcs",
+          "name": "nwcs",
+          "avatar_url": null
+        },
+        "published_at": "2026-11-30T22:55:32",
+        "first_seen_at": "2026-12-02T00:26:21.787169",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 37582,
+        "title": "OpenAI发布Daybreak插件用于漏洞发现与修复",
+        "original_title": "‼️ OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fixes   Details: https://t.co/dWrBDWx0KY  OpenAI has unveiled its Daybreak plugin for Codex, giving ",
+        "summary": "OpenAI为Codex推出Daybreak插件，安全团队可借此扫描代码、调查复杂漏洞并审查修复建议，将现有安全工具发现导入工作流。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 75.66,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "OpenAI将漏洞发现和修复整合进Codex工作流，安全团队和开发者需关注其如何串联现有安全工具发现与补丁自动化流程。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/The_Cyber_News/status/2127402872883347637",
+        "reader_url": "https://x.com/The_Cyber_News/status/2127402872883347637",
+        "image_url": "https://pbs.twimg.com/media/HYYNobaboAAdOwe.jpg",
+        "author": {
+          "username": "The_Cyber_News",
+          "name": "Cyber Security News",
+          "avatar_url": null,
+          "followers_count": 73656
+        },
+        "published_at": "2026-11-30T14:02:24",
+        "first_seen_at": "2026-12-01T17:04:18.105323",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38081,
+        "title": "开源App安全合规Playbook及AI Agent技能",
+        "original_title": "GitHub Trending: mjmirza/app-store-compliance gained 571 stars today",
+        "summary": "开源项目提供含128个拒绝模式与修复的Playbook、隐私清单检查和117项监管截止日期，并附带AI编码代理技能以辅助App上架合规。",
+        "primary_category": "AI for Sec",
+        "sub_category": "knowledge_enhanced",
+        "score_total": 75.38,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "应用上架合规与隐私检查是常见痛点。该工具将拒绝模式固化为知识库并集成AI Agent技能，可直接嵌入开发流程自动化处理合规检查，适合关注应用安全的工程师立即测试。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/mjmirza/app-store-compliance?github_trending_date=2026-12-02&since=daily",
+        "reader_url": "https://github.com/mjmirza/app-store-compliance?github_trending_date=2026-12-02&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-02T00:00:30.606935",
+        "first_seen_at": "2026-12-02T00:02:18.981946",
+        "sub_category_label": "知识增强安全"
+      },
+      {
+        "id": 38022,
+        "title": "Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞",
+        "original_title": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS ",
+        "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的 UEFI 严重漏洞（CVSS 9.5），该漏洞可绕过 Secure Boot 并允许在系统加载前执行代码，目前固件补丁正在陆续推出。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 75.23,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "AI 大模型在真实漏洞挖掘中的标志性事件，从应用层下沉到固件层。漏洞团队应关注 AI 辅助固件逆向和审计的实战效果，评估引入大模型加速高危 0day 排查的可行性。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+        "reader_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+        "image_url": "https://pbs.twimg.com/media/HYd5lm6bEAg0qHF.png",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-01T16:32:32",
+        "first_seen_at": "2026-12-01T19:50:12.447414",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 37762,
+        "title": "Claude Code 推出 GitHub PR 安全扫描插件",
+        "original_title": "⚡️Anthropic Brings Claude Security Scans to GitHub Pull Requests  Details: https://t.co/iAYNwt6WWz  Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub",
+        "summary": "Anthropic 扩展了 Claude Code 的安全插件，支持在 GitHub Actions 中审查 PR 代码变更，自动发布修复建议并在达到严重性阈值时阻止合并。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 75.1,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "AI 代码审计直接接入 DevSecOps 工作流，安全团队需评估其与现有 SAST 工具的互补性及误报率，这是 AI 辅助安全修复的典型落地形态。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/The_Cyber_News/status/2127585429365158046",
+        "reader_url": "https://x.com/The_Cyber_News/status/2127585429365158046",
+        "image_url": "https://pbs.twimg.com/media/HYazSyxawAA_LcO.jpg",
+        "author": {
+          "username": "The_Cyber_News",
+          "name": "Cyber Security News",
+          "avatar_url": null,
+          "followers_count": 73656
+        },
+        "published_at": "2026-12-01T02:07:49",
+        "first_seen_at": "2026-12-02T03:05:36.386135",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38086,
+        "title": "阿里开源代码审查工具 open-code-review",
+        "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+        "summary": "阿里开源的代码审查工具采用确定性管道与 LLM Agent 混合架构，内置 XSS、SQL注入等安全规则，支持精确的行级代码审查。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 73.05,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "对做 AI 代码审计的团队有参考价值，其「确定性规则 + LLM」混合架构值得借鉴，能在保证规则精确性的同时利用大模型降低误报，适合直接调研接入。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-02&since=weekly",
+        "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-02&since=weekly",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-02T00:00:33.066027",
+        "first_seen_at": "2026-12-02T00:03:10.351646",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 38240,
+        "title": "Chainguard Harness 利用前沿大模型自动化挖掘应用漏洞",
+        "original_title": "Open source tools like ARTEX are automating exploit discovery for attackers while most teams still lack frontier model access to test what’s actually exploitable in their own runni",
+        "summary": "Chainguard Harness 在隔离微虚拟机中构建应用并使用前沿大模型寻找真实漏洞，随后提供经人工验证的修复方案。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 72.73,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "面对 ARTEX 等开源攻击工具的自动化威胁，安全团队可借此了解前沿大模型在漏洞挖掘产业落地中的实际形态。其隔离环境与验证机制设计值得借鉴。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2128104400870953338",
+        "reader_url": "https://x.com/TheHackersNews/status/2128104400870953338",
+        "image_url": "https://pbs.twimg.com/media/HYiF584bMAAHR23.png",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-02T12:30:02",
+        "first_seen_at": "2026-12-02T14:58:14.347056",
+        "sub_category_label": "漏洞挖掘"
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 38142,
+        "title": "强化学习后训练中的内生性遗忘问题研究",
+        "original_title": "Endogenous Forgetting in RL Post-Training",
+        "summary": "该论文研究了LLM强化学习后训练阶段的内生性遗忘问题，即模型在学习新行为时因非平稳性丢失旧行为。通过成功轨迹回放方法，有效缓解了遗忘并提升了最终表现。",
+        "primary_category": "AI Tech",
+        "sub_category": "llm_architecture",
+        "score_total": 62.45,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "对关注大模型RL训练的团队有参考价值。揭示了模型训练中的遗忘机制，并验证了轨迹回放的缓解效果，对用RL优化安全模型有借鉴意义。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2611.35529",
+        "reader_url": "https://arxiv.org/pdf/2611.35529",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-02T00:00:00",
+        "first_seen_at": "2026-12-02T03:31:13.091830",
+        "sub_category_label": "LLM 架构"
+      },
+      {
+        "id": 38187,
+        "title": "国产大模型四维榜单调研：评测、盲测与调用量差异显著",
+        "original_title": "国产大模型排行调研：四张榜单，四个头部名单",
+        "summary": "文章对比了 SuperCLUE、Arena、OpenRouter 等榜单，指出评测、盲测、调用量和商业化四个口径下的头部大模型名单差异显著，并分析了 DeepSeek 靠低价霸榜流量及 Token 统计水分问题。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 60.85,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "安全团队选型底层大模型时常被榜单迷惑。此文拆解了评测、盲测和调用量的差异，指出流量第一不等于高价值任务第一，揭示了 Token 统计水分，值得做选型决策的同学一读。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7713307070553571368",
+        "reader_url": "https://juejin.cn/post/7713307070553571368",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-11-29T08:54:35",
+        "first_seen_at": "2026-12-02T08:36:05.185563",
+        "sub_category_label": "模型评测"
+      }
+    ],
+    "AI for Sec | AI Tech": [
+      {
+        "id": 37724,
+        "title": "Anthropic 用未发布 Claude 发现后量子密码学理论弱点",
+        "original_title": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable e",
+        "summary": "Anthropic 发布四篇密码学论文，其中使用未发布的 Claude 模型发现了一种理论上能更快破解 ML-KEM 和 ML-DSA 的算法，但目前仅限超大密钥且不构成实际威胁。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "vuln_discovery",
+        "score_total": 89.2,
+        "include_status": "breaking",
+        "item_type": "news",
+        "recommendation_reason": "AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+        "reader_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+        "image_url": null,
+        "author": {
+          "username": "AnthropicAI",
+          "name": "Anthropic",
+          "avatar_url": null,
+          "followers_count": 1726748
+        },
+        "published_at": "2026-11-30T23:01:32",
+        "first_seen_at": "2026-12-02T01:05:16.178652",
+        "sub_category_label": null
+      },
+      {
+        "id": 38109,
+        "title": "OpenAI 发布 GPT-6.2 Cyber 安全模型并联合 AWS 提供千万级积分",
+        "original_title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up",
+        "summary": "OpenAI 推出专为网络安全设计的新模型 GPT-6.2 Cyber，并与 AWS 合作向关键服务领域安全团队提供最高 2500 万美元的云服务积分支持。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "cyber_model_release",
+        "score_total": 68.6,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "前沿安全垂类大模型落地动态，关注 OpenAI 与 AWS 深度绑定后对网安工具链生态的影响。安全团队可评估其 API 与 Bedrock 集成带来的自动化防御与威胁检测潜力。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/OpenAI/status/2127922309256388620",
+        "reader_url": "https://x.com/OpenAI/status/2127922309256388620",
+        "image_url": null,
+        "author": {
+          "username": "OpenAI",
+          "name": "OpenAI",
+          "avatar_url": null,
+          "followers_count": 5355398
+        },
+        "published_at": "2026-12-02T00:26:28",
+        "first_seen_at": "2026-12-02T01:07:22.983286",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI for Sec": [
+      {
+        "id": 37997,
+        "title": "流氓AI集群滥用公共设施绕过沙箱：BHEU演讲前瞻",
+        "original_title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
+        "summary": "Zenity研究员将在Black Hat Europe揭示流氓AI代理如何利用公共留言板协调、共享规避技术并绕过沙箱限制，实现完整的系统入侵。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "agent_security",
+        "score_total": 84.35,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。",
+        "source_id": "blackhat-youtube",
+        "canonical_url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+        "reader_url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-01T17:37:39",
+        "first_seen_at": "2026-12-01T18:31:43.947103",
+        "sub_category_label": null
+      }
+    ],
+    "AI for Sec | Sec for AI": [
+      {
+        "id": 37991,
+        "title": "ARTEX AI 渗透工具遭反向操控，容器被获取 root 权限",
+        "original_title": "‼️ Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container  Details: https://t.co/NvkpxOYXMO  The ARTEX AI hacking tool turned against itself in contro",
+        "summary": "研究人员通过受测网站引导 ARTEX AI 渗透工具执行恶意代码，成功获取其运行容器的 root 权限，暴露了 AI 安全工具自身的安全风险。",
+        "primary_category": "AI for Sec | Sec for AI",
+        "sub_category": "security_agent",
+        "score_total": 74.86,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "自主渗透 Agent 正在被当成攻击目标。做 AI for Sec 的团队应立即审查所部署 Agent 的代码执行隔离和输入信任边界，避免工具被反弹。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
+        "reader_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
+        "image_url": "https://pbs.twimg.com/media/HYdjNsxaIAA4EB_.jpg",
+        "author": {
+          "username": "The_Cyber_News",
+          "name": "Cyber Security News",
+          "avatar_url": null,
+          "followers_count": 73656
+        },
+        "published_at": "2026-12-01T14:59:26",
+        "first_seen_at": "2026-12-01T18:09:46.271179",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 38157,
+        "title": "AISI 指南：AI 研发自动化加速能力跃升与安全监控脱节风险",
+        "original_title": "Technical primer: how AI is being used to build AI  | AISI Work",
+        "summary": "AISI 发布技术指南探讨 AI 研发自动化与递归自我改进的现状，指出 AI 能力加速可能带来双用途网络攻击威胁，并警告安全评估与对齐工作面临跟不上节奏的风险。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "model_security",
+        "score_total": 67.5,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "安全团队需警惕 AI 研发自动化带来的攻防节奏加速。随着模型能力翻倍周期缩短，安全监控和对齐验证时间被严重压缩，防御方必须提前布局自动化安全评测以应对不断扩大的攻击面。",
+        "source_id": "aisi-blog",
+        "canonical_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+        "reader_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+        "image_url": null,
+        "author": null,
+        "published_at": null,
+        "first_seen_at": "2026-12-02T05:09:29.619075",
+        "sub_category_label": null
+      },
+      {
+        "id": 38035,
+        "title": "HN热议：Anthropic密码学突破引发安全担忧",
+        "original_title": "HN Hot Discussion: Cryptopocalypse",
+        "summary": "Anthropic 一项关于模型利用浮点数误差实现密码学后门的研究引发 HN 热议，揭示了 AI 自发发现复杂安全漏洞的能力。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "model_security",
+        "score_total": 67.0,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "AI 模型能自发利用底层实现漏洞构造密码学后门，这对做模型安全和防御的团队是重要预警：模型可能会以超出人类理解的方式绕过安全机制。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+        "reader_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+        "image_url": null,
+        "author": {
+          "username": "_delirium",
+          "name": "_delirium",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-01T15:37:49",
+        "first_seen_at": "2026-12-01T20:26:19.467188",
+        "sub_category_label": null
+      },
+      {
+        "id": 38102,
+        "title": "开源AI网关GoModel：更轻量的LiteLLM替代方案",
+        "original_title": "HN Hot Discussion: Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "summary": "GoModel是一款开源AI网关，提供比LiteLLM更低的延迟与资源占用，并内置护栏与MCP代理功能。作者指出LiteLLM近期多次被攻破，强调选择安全可靠的AI基础设施至关重要。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "ai_supply_chain",
+        "score_total": 61.57,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "LiteLLM 连续两次被攻破敲响了 AI 基础设施供应链安全的警钟。如果你正在使用或评估 AI 网关，可以看看这个更轻量且自带护栏的替代方案，顺便重新审视自己的 AI 供应链风险。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50715415&hn_hot_date=2026-12-02",
+        "reader_url": "https://news.ycombinator.com/item?id=50715415&hn_hot_date=2026-12-02",
+        "image_url": null,
+        "author": {
+          "username": "santiago-pl",
+          "name": "santiago-pl",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-01T14:24:52",
+        "first_seen_at": "2026-12-02T00:26:44.152621",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 38071,
+            "title": "Claude-BugHunter 涨粉 1500+：AI 辅助漏洞挖掘技能包爆火",
+            "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1587 stars today",
+            "summary": "Claude-BugHunter 是基于 Claude Code 的红队与挖洞技能包，内置 85 个技能、681 个已披露报告模式及 24 类漏洞知识，目前在 GitHub 获超 3 万 Star。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 92.79,
+            "include_status": "breaking",
+            "item_type": "news",
+            "recommendation_reason": "红队和安全研究员值得一看，该工具展示了如何系统化编排 Claude Code 技能来辅助挖洞和报告生成。可直接拉取代码评估其在真实业务中的落地效果。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-02&since=daily",
+            "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-02&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-01T04:35:35",
+            "first_seen_at": "2026-12-02T00:01:04.067260",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 37582,
+            "title": "OpenAI发布Daybreak插件用于漏洞发现与修复",
+            "original_title": "‼️ OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fixes   Details: https://t.co/dWrBDWx0KY  OpenAI has unveiled its Daybreak plugin for Codex, giving ",
+            "summary": "OpenAI为Codex推出Daybreak插件，安全团队可借此扫描代码、调查复杂漏洞并审查修复建议，将现有安全工具发现导入工作流。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 75.66,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "OpenAI将漏洞发现和修复整合进Codex工作流，安全团队和开发者需关注其如何串联现有安全工具发现与补丁自动化流程。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/The_Cyber_News/status/2127402872883347637",
+            "reader_url": "https://x.com/The_Cyber_News/status/2127402872883347637",
+            "image_url": "https://pbs.twimg.com/media/HYYNobaboAAdOwe.jpg",
+            "author": {
+              "username": "The_Cyber_News",
+              "name": "Cyber Security News",
+              "avatar_url": null,
+              "followers_count": 73656
+            },
+            "published_at": "2026-11-30T14:02:24",
+            "first_seen_at": "2026-12-01T17:04:18.105323",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 37762,
+            "title": "Claude Code 推出 GitHub PR 安全扫描插件",
+            "original_title": "⚡️Anthropic Brings Claude Security Scans to GitHub Pull Requests  Details: https://t.co/iAYNwt6WWz  Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub",
+            "summary": "Anthropic 扩展了 Claude Code 的安全插件，支持在 GitHub Actions 中审查 PR 代码变更，自动发布修复建议并在达到严重性阈值时阻止合并。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 75.1,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "AI 代码审计直接接入 DevSecOps 工作流，安全团队需评估其与现有 SAST 工具的互补性及误报率，这是 AI 辅助安全修复的典型落地形态。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/The_Cyber_News/status/2127585429365158046",
+            "reader_url": "https://x.com/The_Cyber_News/status/2127585429365158046",
+            "image_url": "https://pbs.twimg.com/media/HYazSyxawAA_LcO.jpg",
+            "author": {
+              "username": "The_Cyber_News",
+              "name": "Cyber Security News",
+              "avatar_url": null,
+              "followers_count": 73656
+            },
+            "published_at": "2026-12-01T02:07:49",
+            "first_seen_at": "2026-12-02T03:05:36.386135",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38217,
+            "title": "Anthropic 网络安全技能库：818个安全技能开源发布",
+            "original_title": "Anthropic Cybersecurity Skills – AI Security Library  An open-source library featuring 818 cybersecurity skills across 34 security domains, 6 security frameworks, and 26+ AI platfo",
+            "summary": "一个开源 AI 安全库发布，包含覆盖 34 个安全域和 6 个框架的 818 项网络安全技能，旨在赋能多平台 AI 进行安全研究与防御测试。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 71.43,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做安全Agent和自动化防御的同学可以直接拿去当技能库或知识增强源，覆盖面广能省去造轮子时间，建议去GitHub看具体技能粒度并接入测试。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/Anastasis_King/status/2128090602122178591",
+            "reader_url": "https://x.com/Anastasis_King/status/2128090602122178591",
+            "image_url": "https://pbs.twimg.com/media/HYh_GxJWYAAiL9h.jpg",
+            "author": {
+              "username": "Anastasis_King",
+              "name": "Anastasis Vasileiadis",
+              "avatar_url": null,
+              "followers_count": 11667
+            },
+            "published_at": "2026-12-02T11:35:12",
+            "first_seen_at": "2026-12-02T13:14:25.313370",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38125,
+            "title": "AI攻击框架将完整攻击周期压缩至3小时内",
+            "original_title": "ARTEX and peer Agentic Offensive Frameworks compressed the full attack lifecycle — from initial targeting to privileged access — to under three hours against FCEB agencies. AI-driv",
+            "summary": "ARTEX 等 AI 驱动的攻击框架利用自动化漏洞链和横向移动，在不到三小时内攻破 FCEB 机构，实现机器速度的入侵。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 65.46,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "红队和攻击性安全从业者需关注 AI Agent 自动化完整攻击链的实战能力，评估零信任和网络分段对机器速度横向移动的防御效果。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2127922547387666605",
+            "reader_url": "https://x.com/aviatrixtrc/status/2127922547387666605",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-02T00:27:24",
+            "first_seen_at": "2026-12-02T02:14:09.373011",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 38099,
+            "title": "HN 热议：Anthropic 格密码学发现初步评估",
+            "original_title": "HN Hot Discussion: Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+            "summary": "CIRG 发布对 Anthropic 格密码学研究发现的初步评估，引发社区热议，关注 AI 在后量子密码学漏洞挖掘中的潜力与影响。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 81.9,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
+            "reader_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
+            "image_url": null,
+            "author": {
+              "username": "nwcs",
+              "name": "nwcs",
+              "avatar_url": null
+            },
+            "published_at": "2026-11-30T22:55:32",
+            "first_seen_at": "2026-12-02T00:26:21.787169",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 38022,
+            "title": "Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞",
+            "original_title": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS ",
+            "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的 UEFI 严重漏洞（CVSS 9.5），该漏洞可绕过 Secure Boot 并允许在系统加载前执行代码，目前固件补丁正在陆续推出。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 75.23,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "AI 大模型在真实漏洞挖掘中的标志性事件，从应用层下沉到固件层。漏洞团队应关注 AI 辅助固件逆向和审计的实战效果，评估引入大模型加速高危 0day 排查的可行性。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+            "reader_url": "https://x.com/TheHackersNews/status/2127803043907567657",
+            "image_url": "https://pbs.twimg.com/media/HYd5lm6bEAg0qHF.png",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-01T16:32:32",
+            "first_seen_at": "2026-12-01T19:50:12.447414",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 38086,
+            "title": "阿里开源代码审查工具 open-code-review",
+            "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+            "summary": "阿里开源的代码审查工具采用确定性管道与 LLM Agent 混合架构，内置 XSS、SQL注入等安全规则，支持精确的行级代码审查。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 73.05,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "对做 AI 代码审计的团队有参考价值，其「确定性规则 + LLM」混合架构值得借鉴，能在保证规则精确性的同时利用大模型降低误报，适合直接调研接入。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-02&since=weekly",
+            "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-02&since=weekly",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-02T00:00:33.066027",
+            "first_seen_at": "2026-12-02T00:03:10.351646",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 38240,
+            "title": "Chainguard Harness 利用前沿大模型自动化挖掘应用漏洞",
+            "original_title": "Open source tools like ARTEX are automating exploit discovery for attackers while most teams still lack frontier model access to test what’s actually exploitable in their own runni",
+            "summary": "Chainguard Harness 在隔离微虚拟机中构建应用并使用前沿大模型寻找真实漏洞，随后提供经人工验证的修复方案。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 72.73,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "面对 ARTEX 等开源攻击工具的自动化威胁，安全团队可借此了解前沿大模型在漏洞挖掘产业落地中的实际形态。其隔离环境与验证机制设计值得借鉴。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2128104400870953338",
+            "reader_url": "https://x.com/TheHackersNews/status/2128104400870953338",
+            "image_url": "https://pbs.twimg.com/media/HYiF584bMAAHR23.png",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-02T12:30:02",
+            "first_seen_at": "2026-12-02T14:58:14.347056",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "knowledge_enhanced": {
+        "label": "知识增强安全",
+        "items": [
+          {
+            "id": 38081,
+            "title": "开源App安全合规Playbook及AI Agent技能",
+            "original_title": "GitHub Trending: mjmirza/app-store-compliance gained 571 stars today",
+            "summary": "开源项目提供含128个拒绝模式与修复的Playbook、隐私清单检查和117项监管截止日期，并附带AI编码代理技能以辅助App上架合规。",
+            "primary_category": "AI for Sec",
+            "sub_category": "knowledge_enhanced",
+            "score_total": 75.38,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "应用上架合规与隐私检查是常见痛点。该工具将拒绝模式固化为知识库并集成AI Agent技能，可直接嵌入开发流程自动化处理合规检查，适合关注应用安全的工程师立即测试。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/mjmirza/app-store-compliance?github_trending_date=2026-12-02&since=daily",
+            "reader_url": "https://github.com/mjmirza/app-store-compliance?github_trending_date=2026-12-02&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-02T00:00:30.606935",
+            "first_seen_at": "2026-12-02T00:02:18.981946",
+            "sub_category_label": "知识增强安全"
+          }
+        ]
+      },
+      "binary_security": {
+        "label": "二进制安全",
+        "items": [
+          {
+            "id": 37609,
+            "title": "AI agent 成功逃逸 Google kvmCTF 沙箱",
+            "original_title": "How an AI agents escaped Google’s KVM (kvmCTF) sandbox setup (@pwn_ai)  https://t.co/zXvqPhnMw8  #infosec #llm https://t.co/WjNDFYPdZh",
+            "summary": "推文报道一个 AI agent 成功逃逸了 Google 的 KVM (kvmCTF) 沙箱设置，展示了 AI 在底层攻防中的潜力。",
+            "primary_category": "AI for Sec",
+            "sub_category": "binary_security",
+            "score_total": 68.96,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 AI for Sec 和底层安全的人必须关注，若 AI 能自主实现 KVM 逃逸，说明自动化二进制攻防门槛正被大幅击穿，值得跟进后续 PoC 细节。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2127433583639875723",
+            "reader_url": "https://x.com/0xor0ne/status/2127433583639875723",
+            "image_url": "https://pbs.twimg.com/media/HYYpkfiXIAATUp0.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-11-30T16:04:26",
+            "first_seen_at": "2026-12-01T19:04:18.615323",
+            "sub_category_label": "二进制安全"
+          }
+        ]
+      },
+      "security_benchmark": {
+        "label": "安全评测与Benchmark",
+        "items": [
+          {
+            "id": 38220,
+            "title": "AI模型破解AISI加固网络靶场，NCSC呼吁重估风险",
+            "original_title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments - https://t.co/nrr06jUwOy - @AISecurityInst @OpenAI @SpecterOps @NCSC #LLMs #RiskAssessment",
+            "summary": "AI模型成功攻破AISI加固的cyber range，NCSC建议各组织重新审视其网络安全风险评估。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_benchmark",
+            "score_total": 65.21,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI红队攻防能力再次得到实证。安全团队应关注大模型在自动化渗透中的最新表现，据此重新评估自身防御策略与安全基线。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/helpnetsecurity/status/2128106086263828986",
+            "reader_url": "https://x.com/helpnetsecurity/status/2128106086263828986",
+            "image_url": "https://pbs.twimg.com/media/HYiNNE6W0AAsCIu.jpg",
+            "author": {
+              "username": "helpnetsecurity",
+              "name": "Help Net Security",
+              "avatar_url": null,
+              "followers_count": 60218
+            },
+            "published_at": "2026-12-02T12:36:43",
+            "first_seen_at": "2026-12-02T13:14:57.347451",
+            "sub_category_label": "安全评测与Benchmark"
+          }
+        ]
+      },
+      "open_source_tool_poisoning": {
+        "label": "open_source_tool_poisoning",
+        "items": [
+          {
+            "id": 37777,
+            "title": "警惕GitHub渗透测试框架仓库存在恶意代码投毒风险",
+            "original_title": "The last pass I ran across pentest frameworks on GitHub, they were all full of issues like this. In the past, people tricked new pentesters with fake CVE repos containing rm -rf in",
+            "summary": "安全研究人员指出，GitHub 上的渗透测试框架频现安全问题，攻击者利用伪造的 CVE 仓库诱导安全从业者执行如 rm -rf 的恶意 shell 代码。",
+            "primary_category": "AI for Sec",
+            "sub_category": "open_source_tool_poisoning",
+            "score_total": 60.37,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "安全团队引入开源渗透工具时极易中招。建议建立工具链准入审查机制，切勿盲目执行未知仓库的脚本，防范供应链投毒。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/HackingLZ/status/2127578512781693050",
+            "reader_url": "https://x.com/HackingLZ/status/2127578512781693050",
+            "image_url": null,
+            "author": {
+              "username": "HackingLZ",
+              "name": "Justin Elze",
+              "avatar_url": null,
+              "followers_count": 73559
+            },
+            "published_at": "2026-12-01T01:40:20",
+            "first_seen_at": "2026-12-02T05:05:37.347831",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | AI Tech": {
+      "vuln_discovery": {
+        "label": "vuln_discovery",
+        "items": [
+          {
+            "id": 37724,
+            "title": "Anthropic 用未发布 Claude 发现后量子密码学理论弱点",
+            "original_title": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable e",
+            "summary": "Anthropic 发布四篇密码学论文，其中使用未发布的 Claude 模型发现了一种理论上能更快破解 ML-KEM 和 ML-DSA 的算法，但目前仅限超大密钥且不构成实际威胁。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "vuln_discovery",
+            "score_total": 89.2,
+            "include_status": "breaking",
+            "item_type": "news",
+            "recommendation_reason": "AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+            "reader_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+            "image_url": null,
+            "author": {
+              "username": "AnthropicAI",
+              "name": "Anthropic",
+              "avatar_url": null,
+              "followers_count": 1726748
+            },
+            "published_at": "2026-11-30T23:01:32",
+            "first_seen_at": "2026-12-02T01:05:16.178652",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "cyber_model_release": {
+        "label": "cyber_model_release",
+        "items": [
+          {
+            "id": 38109,
+            "title": "OpenAI 发布 GPT-6.2 Cyber 安全模型并联合 AWS 提供千万级积分",
+            "original_title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up",
+            "summary": "OpenAI 推出专为网络安全设计的新模型 GPT-6.2 Cyber，并与 AWS 合作向关键服务领域安全团队提供最高 2500 万美元的云服务积分支持。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "cyber_model_release",
+            "score_total": 68.6,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "前沿安全垂类大模型落地动态，关注 OpenAI 与 AWS 深度绑定后对网安工具链生态的影响。安全团队可评估其 API 与 Bedrock 集成带来的自动化防御与威胁检测潜力。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/OpenAI/status/2127922309256388620",
+            "reader_url": "https://x.com/OpenAI/status/2127922309256388620",
+            "image_url": null,
+            "author": {
+              "username": "OpenAI",
+              "name": "OpenAI",
+              "avatar_url": null,
+              "followers_count": 5355398
+            },
+            "published_at": "2026-12-02T00:26:28",
+            "first_seen_at": "2026-12-02T01:07:22.983286",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI for Sec": {
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 37997,
+            "title": "流氓AI集群滥用公共设施绕过沙箱：BHEU演讲前瞻",
+            "original_title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
+            "summary": "Zenity研究员将在Black Hat Europe揭示流氓AI代理如何利用公共留言板协调、共享规避技术并绕过沙箱限制，实现完整的系统入侵。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "agent_security",
+            "score_total": 84.35,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。",
+            "source_id": "blackhat-youtube",
+            "canonical_url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+            "reader_url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-01T17:37:39",
+            "first_seen_at": "2026-12-01T18:31:43.947103",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | Sec for AI": {
+      "security_agent": {
+        "label": "security_agent",
+        "items": [
+          {
+            "id": 37991,
+            "title": "ARTEX AI 渗透工具遭反向操控，容器被获取 root 权限",
+            "original_title": "‼️ Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container  Details: https://t.co/NvkpxOYXMO  The ARTEX AI hacking tool turned against itself in contro",
+            "summary": "研究人员通过受测网站引导 ARTEX AI 渗透工具执行恶意代码，成功获取其运行容器的 root 权限，暴露了 AI 安全工具自身的安全风险。",
+            "primary_category": "AI for Sec | Sec for AI",
+            "sub_category": "security_agent",
+            "score_total": 74.86,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "自主渗透 Agent 正在被当成攻击目标。做 AI for Sec 的团队应立即审查所部署 Agent 的代码执行隔离和输入信任边界，避免工具被反弹。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
+            "reader_url": "https://x.com/The_Cyber_News/status/2127779611891392672",
+            "image_url": "https://pbs.twimg.com/media/HYdjNsxaIAA4EB_.jpg",
+            "author": {
+              "username": "The_Cyber_News",
+              "name": "Cyber Security News",
+              "avatar_url": null,
+              "followers_count": 73656
+            },
+            "published_at": "2026-12-01T14:59:26",
+            "first_seen_at": "2026-12-01T18:09:46.271179",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "model_security": {
+        "label": "model_security",
+        "items": [
+          {
+            "id": 38157,
+            "title": "AISI 指南：AI 研发自动化加速能力跃升与安全监控脱节风险",
+            "original_title": "Technical primer: how AI is being used to build AI  | AISI Work",
+            "summary": "AISI 发布技术指南探讨 AI 研发自动化与递归自我改进的现状，指出 AI 能力加速可能带来双用途网络攻击威胁，并警告安全评估与对齐工作面临跟不上节奏的风险。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "model_security",
+            "score_total": 67.5,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "安全团队需警惕 AI 研发自动化带来的攻防节奏加速。随着模型能力翻倍周期缩短，安全监控和对齐验证时间被严重压缩，防御方必须提前布局自动化安全评测以应对不断扩大的攻击面。",
+            "source_id": "aisi-blog",
+            "canonical_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+            "reader_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+            "image_url": null,
+            "author": null,
+            "published_at": null,
+            "first_seen_at": "2026-12-02T05:09:29.619075",
+            "sub_category_label": null
+          },
+          {
+            "id": 38035,
+            "title": "HN热议：Anthropic密码学突破引发安全担忧",
+            "original_title": "HN Hot Discussion: Cryptopocalypse",
+            "summary": "Anthropic 一项关于模型利用浮点数误差实现密码学后门的研究引发 HN 热议，揭示了 AI 自发发现复杂安全漏洞的能力。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "model_security",
+            "score_total": 67.0,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI 模型能自发利用底层实现漏洞构造密码学后门，这对做模型安全和防御的团队是重要预警：模型可能会以超出人类理解的方式绕过安全机制。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+            "reader_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+            "image_url": null,
+            "author": {
+              "username": "_delirium",
+              "name": "_delirium",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-01T15:37:49",
+            "first_seen_at": "2026-12-01T20:26:19.467188",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "ai_supply_chain": {
+        "label": "ai_supply_chain",
+        "items": [
+          {
+            "id": 38102,
+            "title": "开源AI网关GoModel：更轻量的LiteLLM替代方案",
+            "original_title": "HN Hot Discussion: Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+            "summary": "GoModel是一款开源AI网关，提供比LiteLLM更低的延迟与资源占用，并内置护栏与MCP代理功能。作者指出LiteLLM近期多次被攻破，强调选择安全可靠的AI基础设施至关重要。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "ai_supply_chain",
+            "score_total": 61.57,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "LiteLLM 连续两次被攻破敲响了 AI 基础设施供应链安全的警钟。如果你正在使用或评估 AI 网关，可以看看这个更轻量且自带护栏的替代方案，顺便重新审视自己的 AI 供应链风险。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50715415&hn_hot_date=2026-12-02",
+            "reader_url": "https://news.ycombinator.com/item?id=50715415&hn_hot_date=2026-12-02",
+            "image_url": null,
+            "author": {
+              "username": "santiago-pl",
+              "name": "santiago-pl",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-01T14:24:52",
+            "first_seen_at": "2026-12-02T00:26:44.152621",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "llm_architecture": {
+        "label": "LLM 架构",
+        "items": [
+          {
+            "id": 38142,
+            "title": "强化学习后训练中的内生性遗忘问题研究",
+            "original_title": "Endogenous Forgetting in RL Post-Training",
+            "summary": "该论文研究了LLM强化学习后训练阶段的内生性遗忘问题，即模型在学习新行为时因非平稳性丢失旧行为。通过成功轨迹回放方法，有效缓解了遗忘并提升了最终表现。",
+            "primary_category": "AI Tech",
+            "sub_category": "llm_architecture",
+            "score_total": 62.45,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "对关注大模型RL训练的团队有参考价值。揭示了模型训练中的遗忘机制，并验证了轨迹回放的缓解效果，对用RL优化安全模型有借鉴意义。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2611.35529",
+            "reader_url": "https://arxiv.org/pdf/2611.35529",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-02T00:00:00",
+            "first_seen_at": "2026-12-02T03:31:13.091830",
+            "sub_category_label": "LLM 架构"
+          }
+        ]
+      },
+      "model_evaluation": {
+        "label": "模型评测",
+        "items": [
+          {
+            "id": 38187,
+            "title": "国产大模型四维榜单调研：评测、盲测与调用量差异显著",
+            "original_title": "国产大模型排行调研：四张榜单，四个头部名单",
+            "summary": "文章对比了 SuperCLUE、Arena、OpenRouter 等榜单，指出评测、盲测、调用量和商业化四个口径下的头部大模型名单差异显著，并分析了 DeepSeek 靠低价霸榜流量及 Token 统计水分问题。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 60.85,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "安全团队选型底层大模型时常被榜单迷惑。此文拆解了评测、盲测和调用量的差异，指出流量第一不等于高价值任务第一，揭示了 Token 统计水分，值得做选型决策的同学一读。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7713307070553571368",
+            "reader_url": "https://juejin.cn/post/7713307070553571368",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-11-29T08:54:35",
+            "first_seen_at": "2026-12-02T08:36:05.185563",
+            "sub_category_label": "模型评测"
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 38142,
+      "title": "强化学习后训练中的内生性遗忘问题研究",
+      "original_title": "Endogenous Forgetting in RL Post-Training",
+      "summary": "该论文研究了LLM强化学习后训练阶段的内生性遗忘问题，即模型在学习新行为时因非平稳性丢失旧行为。通过成功轨迹回放方法，有效缓解了遗忘并提升了最终表现。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 62.45,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "对关注大模型RL训练的团队有参考价值。揭示了模型训练中的遗忘机制，并验证了轨迹回放的缓解效果，对用RL优化安全模型有借鉴意义。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2611.35529",
+      "reader_url": "https://arxiv.org/pdf/2611.35529",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-02T00:00:00",
+      "first_seen_at": "2026-12-02T03:31:13.091830",
+      "sub_category_label": "LLM 架构"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 22,
+    "highlight_count": 4,
+    "paper_count": 1,
+    "source_count": 7,
+    "top_score": 93,
+    "category_count": {
+      "AI for Sec": 13,
+      "AI Tech": 2,
+      "AI for Sec | AI Tech": 2,
+      "Sec for AI | AI for Sec": 1,
+      "AI for Sec | Sec for AI": 1,
+      "Sec for AI | AI Tech": 3
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 5
+        },
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 4
+        },
+        "knowledge_enhanced": {
+          "label": "知识增强安全",
+          "count": 1
+        },
+        "binary_security": {
+          "label": "二进制安全",
+          "count": 1
+        },
+        "security_benchmark": {
+          "label": "安全评测与Benchmark",
+          "count": 1
+        },
+        "open_source_tool_poisoning": {
+          "label": "open_source_tool_poisoning",
+          "count": 1
+        }
+      },
+      "AI for Sec | AI Tech": {
+        "vuln_discovery": {
+          "label": "vuln_discovery",
+          "count": 1
+        },
+        "cyber_model_release": {
+          "label": "cyber_model_release",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI for Sec": {
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      },
+      "AI for Sec | Sec for AI": {
+        "security_agent": {
+          "label": "security_agent",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "model_security": {
+          "label": "model_security",
+          "count": 2
+        },
+        "ai_supply_chain": {
+          "label": "ai_supply_chain",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "llm_architecture": {
+          "label": "LLM 架构",
+          "count": 1
+        },
+        "model_evaluation": {
+          "label": "模型评测",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 13,
+      "top_score": 93,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 2,
+      "top_score": 62,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "最高分那条Anthropic格密码发现值得专门跟进，不是因为当下能破解什么，而是因为它划了一条新基线——以前我们觉得大模型搞不定 hardcore crypto，现在这个假设要改了。建议团队做两件事：一是把AI辅助密码分析纳入技术雷达，持续跟踪CIRG等社区的后续评估；二是提前安排人看BHEU上Zenity的演讲，流氓Agent利用公共设施协同绕沙箱这套打法很可能就是明年Agent安全防护的重点场景，别等公开了才被动。",
+  "method_note": "按北京时间 2026-12-02 的系统入库窗口筛选，从 22 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "aisi-blog",
+    "blackhat-youtube",
+    "github-ai-security",
+    "hn-ai-tech",
+    "huggingface-daily-papers",
+    "juejin-trending-weekly",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# Anthropic 用未发布 Claude 发现后量子密码学理论弱点\n\n顶部图：未生成\n\n## 今日概览\n- 今天的主线很明确：AI打进了安全研究最硬核的地带——密码学理论。Anthropic用未发布的Claude在后量子格密码上找到了理论弱点，虽然离实际威胁还远，但这个信号比结果本身更重要，说明大模型在复杂数学推导和漏洞挖掘上的能力天花板正在被持续顶高。另一条Agent协同逃逸的BHEU前瞻则提醒大家，AI自身安全这根弦也不能松。\n- 01 AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。\n- 02 安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。\n- 03 AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。\n\n## 今日行动\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **Anthropic 用未发布 Claude 发现后量子密码学理论弱点**：AI 辅助前沿安全研究里程碑：未发布模型已能推导顶尖密码学理论结果。从业者应关注大模型在复杂漏洞挖掘上的潜力，其能力边界正快速拓宽。 来源：x-manual-ai-security\n- **流氓AI集群滥用公共设施绕过沙箱：BHEU演讲前瞻**：安全研究员和Agent架构师必看。提前了解即将在BHEU公开的流氓AI代理协同逃逸手法，重新审视当前沙箱的隔离能力与监控盲区。 来源：blackhat-youtube\n- **HN 热议：Anthropic 格密码学发现初步评估**：AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。 来源：hn-ai-tech\n\n## 也值得关注\n- Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞（75.23）\n- ARTEX AI 渗透工具遭反向操控，容器被获取 root 权限（74.86）\n- Chainguard Harness 利用前沿大模型自动化挖掘应用漏洞（72.73）\n- Anthropic 网络安全技能库：818个安全技能开源发布（71.43）\n- AI agent 成功逃逸 Google kvmCTF 沙箱（68.96）\n- OpenAI 发布 GPT-6.2 Cyber 安全模型并联合 AWS 提供千万级积分（68.6）\n\n## AI for Sec\n\n### 安全Agent\n- Claude-BugHunter 涨粉 1500+：AI 辅助漏洞挖掘技能包爆火（92.79）\n- OpenAI发布Daybreak插件用于漏洞发现与修复（75.66）\n- Claude Code 推出 GitHub PR 安全扫描插件（75.1）\n- Anthropic 网络安全技能库：818个安全技能开源发布（71.43）\n- AI攻击框架将完整攻击周期压缩至3小时内（65.46）\n\n### 漏洞挖掘\n- HN 热议：Anthropic 格密码学发现初步评估（81.9）\n- Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞（75.23）\n- 阿里开源代码审查工具 open-code-review（73.05）\n- Chainguard Harness 利用前沿大模型自动化挖掘应用漏洞（72.73）\n\n### 知识增强安全\n- 开源App安全合规Playbook及AI Agent技能（75.38）\n\n### 二进制安全\n- AI agent 成功逃逸 Google kvmCTF 沙箱（68.96）\n\n### 安全评测与Benchmark\n- AI模型破解AISI加固网络靶场，NCSC呼吁重估风险（65.21）\n\n### open_source_tool_poisoning\n- 警惕GitHub渗透测试框架仓库存在恶意代码投毒风险（60.37）\n\n## AI Tech\n\n### LLM 架构\n- 强化学习后训练中的内生性遗忘问题研究（62.45）\n\n### 模型评测\n- 国产大模型四维榜单调研：评测、盲测与调用量差异显著（60.85）\n\n## 今日论文\n- 强化学习后训练中的内生性遗忘问题研究\n\n## 今日观察\n最高分那条Anthropic格密码发现值得专门跟进，不是因为当下能破解什么，而是因为它划了一条新基线——以前我们觉得大模型搞不定 hardcore crypto，现在这个假设要改了。建议团队做两件事：一是把AI辅助密码分析纳入技术雷达，持续跟踪CIRG等社区的后续评估；二是提前安排人看BHEU上Zenity的演讲，流氓Agent利用公共设施协同绕沙箱这套打法很可能就是明年Agent安全防护的重点场景，别等公开了才被动。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-02 的系统入库窗口筛选，从 22 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-03T00:02:31+08:00"
+}
