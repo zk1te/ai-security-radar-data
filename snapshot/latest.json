@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:04:47+08:00",
+  "updated_at": "2026-12-02T16:05:04+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -94,31 +94,6 @@
       "sub_category_label": "知识增强安全"
     },
     {
-      "id": 38022,
-      "title": "Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞",
-      "original_title": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS ",
-      "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的 UEFI 严重漏洞（CVSS 9.5），该漏洞可绕过 Secure Boot 并允许在系统加载前执行代码，目前固件补丁正在陆续推出。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 75.23,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "AI 大模型在真实漏洞挖掘中的标志性事件，从应用层下沉到固件层。漏洞团队应关注 AI 辅助固件逆向和审计的实战效果，评估引入大模型加速高危 0day 排查的可行性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/TheHackersNews/status/2127803043907567657",
-      "reader_url": "https://x.com/TheHackersNews/status/2127803043907567657",
-      "image_url": "https://pbs.twimg.com/media/HYd5lm6bEAg0qHF.png",
-      "author": {
-        "username": "TheHackersNews",
-        "name": "The Hacker News",
-        "avatar_url": null,
-        "followers_count": 2351119
-      },
-      "published_at": "2026-12-01T16:32:32",
-      "first_seen_at": "2026-12-01T19:50:12.447414",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 37762,
       "title": "Claude Code 推出 GitHub PR 安全扫描插件",
       "original_title": "⚡️Anthropic Brings Claude Security Scans to GitHub Pull Requests  Details: https://t.co/iAYNwt6WWz  Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub",
@@ -206,6 +181,30 @@
       "author": null,
       "published_at": null,
       "first_seen_at": "2026-12-02T05:09:29.619075",
+      "sub_category_label": null
+    },
+    {
+      "id": 38035,
+      "title": "HN热议：Anthropic密码学突破引发安全担忧",
+      "original_title": "HN Hot Discussion: Cryptopocalypse",
+      "summary": "Anthropic 一项关于模型利用浮点数误差实现密码学后门的研究引发 HN 热议，揭示了 AI 自发发现复杂安全漏洞的能力。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "model_security",
+      "score_total": 67.0,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI 模型能自发利用底层实现漏洞构造密码学后门，这对做模型安全和防御的团队是重要预警：模型可能会以超出人类理解的方式绕过安全机制。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+      "reader_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+      "image_url": null,
+      "author": {
+        "username": "_delirium",
+        "name": "_delirium",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-01T15:37:49",
+      "first_seen_at": "2026-12-01T20:26:19.467188",
       "sub_category_label": null
     }
   ]
