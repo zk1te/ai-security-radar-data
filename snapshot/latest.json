@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:03:00+08:00",
+  "updated_at": "2026-12-02T08:03:37+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -22,6 +22,26 @@
       "author": null,
       "published_at": "2026-12-01T05:00:00",
       "first_seen_at": "2026-12-01T15:12:53.691630",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38071,
+      "title": "Claude-BugHunter 涨粉 1500+：AI 辅助漏洞挖掘技能包爆火",
+      "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1587 stars today",
+      "summary": "Claude-BugHunter 是基于 Claude Code 的红队与挖洞技能包，内置 85 个技能、681 个已披露报告模式及 24 类漏洞知识，目前在 GitHub 获超 3 万 Star。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 92.79,
+      "include_status": "breaking",
+      "item_type": "news",
+      "recommendation_reason": "红队和安全研究员值得一看，该工具展示了如何系统化编排 Claude Code 技能来辅助挖洞和报告生成。可直接拉取代码评估其在真实业务中的落地效果。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-02&since=daily",
+      "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-02&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-01T04:35:35",
+      "first_seen_at": "2026-12-02T00:01:04.067260",
       "sub_category_label": "安全Agent"
     },
     {
@@ -110,54 +130,24 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38022,
-      "title": "Gemini 与 Claude 独立发现 18 年高龄 UEFI 严重漏洞",
-      "original_title": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS ",
-      "summary": "Google Gemini 和 Anthropic Claude 独立发现了一个存在 18 年之久的 UEFI 严重漏洞（CVSS 9.5），该漏洞可绕过 Secure Boot 并允许在系统加载前执行代码，目前固件补丁正在陆续推出。",
+      "id": 38081,
+      "title": "开源App安全合规Playbook及AI Agent技能",
+      "original_title": "GitHub Trending: mjmirza/app-store-compliance gained 571 stars today",
+      "summary": "开源项目提供含128个拒绝模式与修复的Playbook、隐私清单检查和117项监管截止日期，并附带AI编码代理技能以辅助App上架合规。",
       "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 75.23,
+      "sub_category": "knowledge_enhanced",
+      "score_total": 75.38,
       "include_status": "highlight",
       "item_type": "news",
-      "recommendation_reason": "AI 大模型在真实漏洞挖掘中的标志性事件，从应用层下沉到固件层。漏洞团队应关注 AI 辅助固件逆向和审计的实战效果，评估引入大模型加速高危 0day 排查的可行性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/TheHackersNews/status/2127803043907567657",
-      "reader_url": "https://x.com/TheHackersNews/status/2127803043907567657",
-      "image_url": "https://pbs.twimg.com/media/HYd5lm6bEAg0qHF.png",
-      "author": {
-        "username": "TheHackersNews",
-        "name": "The Hacker News",
-        "avatar_url": null,
-        "followers_count": 2351119
-      },
-      "published_at": "2026-12-01T16:32:32",
-      "first_seen_at": "2026-12-01T19:50:12.447414",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 37954,
-      "title": "CISA 警告黑客使用 PentAGI 等 AI 工具攻击联邦机构",
-      "original_title": "‼️ CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike to Target Federal Agencies  Details: https://t.co/2bgkRp3O1z  CISA says hackers are using AI tools such as ARTEX, ",
-      "summary": "CISA 发布警告称，已观察到攻击者使用 ARTEX、PentAGI 和 HexStrike 等 AI 自动化工具针对美国联邦机构和关键基础设施发起攻击，以提升攻击速度与规模。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 75.08,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "防御者必看：攻击方正在使用 AI 渗透 Agent 武器化，威胁狩猎时需重点监控这些已知 AI 攻击工具的网络流量特征与行为模式。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/The_Cyber_News/status/2127740693405950188",
-      "reader_url": "https://x.com/The_Cyber_News/status/2127740693405950188",
-      "image_url": "https://pbs.twimg.com/media/HYdArVnbkAAO40B.jpg",
-      "author": {
-        "username": "The_Cyber_News",
-        "name": "Cyber Security News",
-        "avatar_url": null,
-        "followers_count": 73656
-      },
-      "published_at": "2026-12-01T12:24:47",
-      "first_seen_at": "2026-12-01T14:47:03.787912",
-      "sub_category_label": "安全Agent"
+      "recommendation_reason": "应用上架合规与隐私检查是常见痛点。该工具将拒绝模式固化为知识库并集成AI Agent技能，可直接嵌入开发流程自动化处理合规检查，适合关注应用安全的工程师立即测试。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/mjmirza/app-store-compliance?github_trending_date=2026-12-02&since=daily",
+      "reader_url": "https://github.com/mjmirza/app-store-compliance?github_trending_date=2026-12-02&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-02T00:00:30.606935",
+      "first_seen_at": "2026-12-02T00:02:18.981946",
+      "sub_category_label": "知识增强安全"
     }
   ]
 }
