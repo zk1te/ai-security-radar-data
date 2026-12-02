@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T20:05:59+08:00",
+  "updated_at": "2026-12-02T20:36:04+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 10,
   "items": [
     {
       "id": 37724,
@@ -28,30 +28,6 @@
       "published_at": "2026-11-30T23:01:32",
       "first_seen_at": "2026-12-02T01:05:16.178652",
       "sub_category_label": null
-    },
-    {
-      "id": 38099,
-      "title": "HN 热议：Anthropic 格密码学发现初步评估",
-      "original_title": "HN Hot Discussion: Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "CIRG 发布对 Anthropic 格密码学研究发现的初步评估，引发社区热议，关注 AI 在后量子密码学漏洞挖掘中的潜力与影响。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 81.9,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "AI 涉足底层密码学（特别是后量子格密码）漏洞分析的重要信号。安全团队应密切关注 AI 在复杂数学与加密协议挖掘上的能力突破，这可能预示着传统安全假设将被颠覆。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
-      "reader_url": "https://news.ycombinator.com/item?id=50707834&hn_hot_date=2026-12-02",
-      "image_url": null,
-      "author": {
-        "username": "nwcs",
-        "name": "nwcs",
-        "avatar_url": null
-      },
-      "published_at": "2026-11-30T22:55:32",
-      "first_seen_at": "2026-12-02T00:26:21.787169",
-      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 37885,
@@ -197,6 +173,71 @@
       "published_at": "2026-12-02T00:27:24",
       "first_seen_at": "2026-12-02T02:14:09.373011",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38142,
+      "title": "强化学习后训练中的内生性遗忘问题研究",
+      "original_title": "Endogenous Forgetting in RL Post-Training",
+      "summary": "该论文研究了LLM强化学习后训练阶段的内生性遗忘问题，即模型在学习新行为时因非平稳性丢失旧行为。通过成功轨迹回放方法，有效缓解了遗忘并提升了最终表现。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 62.45,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "对关注大模型RL训练的团队有参考价值。揭示了模型训练中的遗忘机制，并验证了轨迹回放的缓解效果，对用RL优化安全模型有借鉴意义。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2611.35529",
+      "reader_url": "https://arxiv.org/pdf/2611.35529",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-02T00:00:00",
+      "first_seen_at": "2026-12-02T03:31:13.091830",
+      "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 38187,
+      "title": "国产大模型四维榜单调研：评测、盲测与调用量差异显著",
+      "original_title": "国产大模型排行调研：四张榜单，四个头部名单",
+      "summary": "文章对比了 SuperCLUE、Arena、OpenRouter 等榜单，指出评测、盲测、调用量和商业化四个口径下的头部大模型名单差异显著，并分析了 DeepSeek 靠低价霸榜流量及 Token 统计水分问题。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 60.85,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队选型底层大模型时常被榜单迷惑。此文拆解了评测、盲测和调用量的差异，指出流量第一不等于高价值任务第一，揭示了 Token 统计水分，值得做选型决策的同学一读。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7713307070553571368",
+      "reader_url": "https://juejin.cn/post/7713307070553571368",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-11-29T08:54:35",
+      "first_seen_at": "2026-12-02T08:36:05.185563",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 37777,
+      "title": "警惕GitHub渗透测试框架仓库存在恶意代码投毒风险",
+      "original_title": "The last pass I ran across pentest frameworks on GitHub, they were all full of issues like this. In the past, people tricked new pentesters with fake CVE repos containing rm -rf in",
+      "summary": "安全研究人员指出，GitHub 上的渗透测试框架频现安全问题，攻击者利用伪造的 CVE 仓库诱导安全从业者执行如 rm -rf 的恶意 shell 代码。",
+      "primary_category": "AI for Sec",
+      "sub_category": "open_source_tool_poisoning",
+      "score_total": 60.37,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队引入开源渗透工具时极易中招。建议建立工具链准入审查机制，切勿盲目执行未知仓库的脚本，防范供应链投毒。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2127578512781693050",
+      "reader_url": "https://x.com/HackingLZ/status/2127578512781693050",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-01T01:40:20",
+      "first_seen_at": "2026-12-02T05:05:37.347831",
+      "sub_category_label": null
     }
   ]
 }
