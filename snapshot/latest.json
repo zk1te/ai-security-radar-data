@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T16:05:04+08:00",
+  "updated_at": "2026-12-02T16:35:08+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 10,
   "items": [
     {
       "id": 38071,
@@ -184,28 +184,54 @@
       "sub_category_label": null
     },
     {
-      "id": 38035,
-      "title": "HN热议：Anthropic密码学突破引发安全担忧",
-      "original_title": "HN Hot Discussion: Cryptopocalypse",
-      "summary": "Anthropic 一项关于模型利用浮点数误差实现密码学后门的研究引发 HN 热议，揭示了 AI 自发发现复杂安全漏洞的能力。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "model_security",
-      "score_total": 67.0,
+      "id": 38110,
+      "title": "OpenAI 发布 GPT-6.2 Cyber 模型，联合 AWS 资助安全用例",
+      "original_title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up",
+      "summary": "OpenAI 推出专为网络安全设计的新模型 GPT-6.2 Cyber，并联合 AWS 提供高达 2500 万美元云额度，资助关键服务领域的安全用例落地。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "model_release",
+      "score_total": 66.5,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "AI 模型能自发利用底层实现漏洞构造密码学后门，这对做模型安全和防御的团队是重要预警：模型可能会以超出人类理解的方式绕过安全机制。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
-      "reader_url": "https://news.ycombinator.com/item?id=50716305&hn_hot_date=2026-12-01",
+      "recommendation_reason": "安全团队应紧盯前沿大模型在安全场景的直接落地。可尝试申请 AWS 额度，抢先测试新模型在漏洞挖掘与威胁检测等实际任务中的表现与边界。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/OpenAI/status/2127923202923860274",
+      "reader_url": "https://x.com/OpenAI/status/2127923202923860274",
       "image_url": null,
       "author": {
-        "username": "_delirium",
-        "name": "_delirium",
-        "avatar_url": null
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "avatar_url": null,
+        "followers_count": 5355398
       },
-      "published_at": "2026-12-01T15:37:49",
-      "first_seen_at": "2026-12-01T20:26:19.467188",
+      "published_at": "2026-12-02T00:30:01",
+      "first_seen_at": "2026-12-02T01:07:24.287227",
       "sub_category_label": null
+    },
+    {
+      "id": 38125,
+      "title": "AI攻击框架将完整攻击周期压缩至3小时内",
+      "original_title": "ARTEX and peer Agentic Offensive Frameworks compressed the full attack lifecycle — from initial targeting to privileged access — to under three hours against FCEB agencies. AI-driv",
+      "summary": "ARTEX 等 AI 驱动的攻击框架利用自动化漏洞链和横向移动，在不到三小时内攻破 FCEB 机构，实现机器速度的入侵。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 65.46,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "红队和攻击性安全从业者需关注 AI Agent 自动化完整攻击链的实战能力，评估零信任和网络分段对机器速度横向移动的防御效果。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2127922547387666605",
+      "reader_url": "https://x.com/aviatrixtrc/status/2127922547387666605",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-02T00:27:24",
+      "first_seen_at": "2026-12-02T02:14:09.373011",
+      "sub_category_label": "安全Agent"
     }
   ]
 }
