@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:34:42+08:00",
+  "updated_at": "2026-12-02T15:04:47+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -164,31 +164,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 37609,
-      "title": "AI agent 成功逃逸 Google kvmCTF 沙箱",
-      "original_title": "How an AI agents escaped Google’s KVM (kvmCTF) sandbox setup (@pwn_ai)  https://t.co/zXvqPhnMw8  #infosec #llm https://t.co/WjNDFYPdZh",
-      "summary": "推文报道一个 AI agent 成功逃逸了 Google 的 KVM (kvmCTF) 沙箱设置，展示了 AI 在底层攻防中的潜力。",
-      "primary_category": "AI for Sec",
-      "sub_category": "binary_security",
-      "score_total": 68.96,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做 AI for Sec 和底层安全的人必须关注，若 AI 能自主实现 KVM 逃逸，说明自动化二进制攻防门槛正被大幅击穿，值得跟进后续 PoC 细节。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xor0ne/status/2127433583639875723",
-      "reader_url": "https://x.com/0xor0ne/status/2127433583639875723",
-      "image_url": "https://pbs.twimg.com/media/HYYpkfiXIAATUp0.jpg",
-      "author": {
-        "username": "0xor0ne",
-        "name": "0xor0ne",
-        "avatar_url": null,
-        "followers_count": 93861
-      },
-      "published_at": "2026-11-30T16:04:26",
-      "first_seen_at": "2026-12-01T19:04:18.615323",
-      "sub_category_label": "二进制安全"
-    },
-    {
       "id": 38109,
       "title": "OpenAI 发布 GPT-6.2 Cyber 安全模型并联合 AWS 提供千万级积分",
       "original_title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up",
@@ -211,6 +186,26 @@
       },
       "published_at": "2026-12-02T00:26:28",
       "first_seen_at": "2026-12-02T01:07:22.983286",
+      "sub_category_label": null
+    },
+    {
+      "id": 38157,
+      "title": "AISI 指南：AI 研发自动化加速能力跃升与安全监控脱节风险",
+      "original_title": "Technical primer: how AI is being used to build AI  | AISI Work",
+      "summary": "AISI 发布技术指南探讨 AI 研发自动化与递归自我改进的现状，指出 AI 能力加速可能带来双用途网络攻击威胁，并警告安全评估与对齐工作面临跟不上节奏的风险。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "model_security",
+      "score_total": 67.5,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队需警惕 AI 研发自动化带来的攻防节奏加速。随着模型能力翻倍周期缩短，安全监控和对齐验证时间被严重压缩，防御方必须提前布局自动化安全评测以应对不断扩大的攻击面。",
+      "source_id": "aisi-blog",
+      "canonical_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+      "reader_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+      "image_url": null,
+      "author": null,
+      "published_at": null,
+      "first_seen_at": "2026-12-02T05:09:29.619075",
       "sub_category_label": null
     }
   ]
