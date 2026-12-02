@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T23:40:11+08:00",
+  "updated_at": "2026-12-03T01:11:51+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 7,
+  "item_count": 5,
   "items": [
     {
       "id": 37885,
@@ -80,26 +80,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38157,
-      "title": "AISI 指南：AI 研发自动化加速能力跃升与安全监控脱节风险",
-      "original_title": "Technical primer: how AI is being used to build AI  | AISI Work",
-      "summary": "AISI 发布技术指南探讨 AI 研发自动化与递归自我改进的现状，指出 AI 能力加速可能带来双用途网络攻击威胁，并警告安全评估与对齐工作面临跟不上节奏的风险。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "model_security",
-      "score_total": 67.5,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全团队需警惕 AI 研发自动化带来的攻防节奏加速。随着模型能力翻倍周期缩短，安全监控和对齐验证时间被严重压缩，防御方必须提前布局自动化安全评测以应对不断扩大的攻击面。",
-      "source_id": "aisi-blog",
-      "canonical_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
-      "reader_url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
-      "image_url": null,
-      "author": null,
-      "published_at": null,
-      "first_seen_at": "2026-12-02T05:09:29.619075",
-      "sub_category_label": null
-    },
-    {
       "id": 38220,
       "title": "AI模型破解AISI加固网络靶场，NCSC呼吁重估风险",
       "original_title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments - https://t.co/nrr06jUwOy - @AISecurityInst @OpenAI @SpecterOps @NCSC #LLMs #RiskAssessment",
@@ -143,31 +123,6 @@
       "published_at": "2026-11-29T08:54:35",
       "first_seen_at": "2026-12-02T08:36:05.185563",
       "sub_category_label": "模型评测"
-    },
-    {
-      "id": 37777,
-      "title": "警惕GitHub渗透测试框架仓库存在恶意代码投毒风险",
-      "original_title": "The last pass I ran across pentest frameworks on GitHub, they were all full of issues like this. In the past, people tricked new pentesters with fake CVE repos containing rm -rf in",
-      "summary": "安全研究人员指出，GitHub 上的渗透测试框架频现安全问题，攻击者利用伪造的 CVE 仓库诱导安全从业者执行如 rm -rf 的恶意 shell 代码。",
-      "primary_category": "AI for Sec",
-      "sub_category": "open_source_tool_poisoning",
-      "score_total": 60.37,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全团队引入开源渗透工具时极易中招。建议建立工具链准入审查机制，切勿盲目执行未知仓库的脚本，防范供应链投毒。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2127578512781693050",
-      "reader_url": "https://x.com/HackingLZ/status/2127578512781693050",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-01T01:40:20",
-      "first_seen_at": "2026-12-02T05:05:37.347831",
-      "sub_category_label": null
     }
   ]
 }
