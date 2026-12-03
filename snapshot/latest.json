@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:16:16+08:00",
+  "updated_at": "2026-12-03T09:46:20+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -165,6 +165,31 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 38431,
+      "title": "两人用 AI Agent 挖洞赚 40 万美元赏金",
+      "original_title": "RT @_jensec: Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01  With AI agents doing most of the work against so…",
+      "summary": "安全研究员 @_jensec 称，自八月起利用 AI agents 完成大部分漏洞挖掘工作，在 HackerOne 获得了 40.9 万美元的赏金。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 70.37,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这是 AI Agent 在实际漏洞挖掘中取得巨大商业成功的直接证据。安全从业者需认真思考如何将自动化 Agent 纳入工作流以提升效率。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+      "reader_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+      "image_url": null,
+      "author": {
+        "username": "soaphornseuo",
+        "name": "soaphorn seuo",
+        "avatar_url": null,
+        "followers_count": 2488
+      },
+      "published_at": "2026-12-03T00:45:48",
+      "first_seen_at": "2026-12-03T01:17:37.223378",
+      "sub_category_label": "安全Agent"
+    },
+    {
       "id": 38297,
       "title": "AI渗透框架数分钟内完成自动化攻击窃取数据",
       "original_title": "Researchers observed an agentic AI pentesting framework autonomously brute-forcing credentials, dumping databases, and exfiltrating API keys — moving from initial compromise to dat",
@@ -213,26 +238,6 @@
       "published_at": "2026-12-02T19:18:49",
       "first_seen_at": "2026-12-02T21:03:34.126316",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 37862,
-      "title": "LiT：直接更新部分权重的持续学习高效训练法",
-      "original_title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
-      "summary": "论文提出 LiT 训练方法，直接优化随机子集的模型权重坐标，无需低秩约束。在持续学习和强化学习中表现优于 LoRA，且对通用能力和安全对齐的退化更小。",
-      "primary_category": "AI Tech",
-      "sub_category": "llm_architecture",
-      "score_total": 69.0,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "微调导致模型安全对齐退化是困扰安全团队的痛点。LiT 相比 LoRA 能更好保持安全对齐，避免微调引入的安全风险，为安全微调提供了新思路，做模型防御的人值得一看。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2611.41224",
-      "reader_url": "https://arxiv.org/pdf/2611.41224",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-01T00:00:00",
-      "first_seen_at": "2026-12-02T21:15:03.407891",
-      "sub_category_label": "LLM 架构"
     }
   ]
 }
