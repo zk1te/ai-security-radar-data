@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:47:14+08:00",
+  "updated_at": "2026-12-03T16:47:31+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -45,6 +45,26 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 38525,
+      "title": "Anthropic揭秘AI时代代码审查：多Agent会诊与分级拦截",
+      "original_title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
+      "summary": "对比Google人工审查规范，Anthropic通过多Agent并发查bug加验证团投票替代逐行审查，设立独立安全审查通道并按爆炸半径分级审批，实现代码安全兜底。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "security_agent",
+      "score_total": 84.05,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "详细披露Anthropic用AI Agent做自动化代码与安全审查的内部实践。安全团队可参考其多Agent投票、独立安全审查通道及真实事故驱动的评测闭环，优化自身安全审计流水线。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7714193142933340198",
+      "reader_url": "https://juejin.cn/post/7714193142933340198",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-01T11:24:57",
+      "first_seen_at": "2026-12-03T08:45:15.408652",
+      "sub_category_label": null
+    },
+    {
       "id": 38453,
       "title": "GoDaddy 将 OpenAI Daybreak 引入日常安全工作",
       "original_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -65,24 +85,29 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38330,
-      "title": "Perplexity 遭遇自主 AI 黑客攻击，目标为窃取 token",
-      "original_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "Perplexity 遭到利用开源 harness 工具 Cairn 发起的自主 AI 黑客攻击，该工具试图窃取其 API token，类似于常用的 Artex 攻击工具。",
-      "primary_category": "Sec for AI | AI for Sec",
-      "sub_category": "agent_security",
-      "score_total": 80.05,
+      "id": 38518,
+      "title": "AI 公司披露密码系统威胁，NSA 敦促立即后量子迁移",
+      "original_title": "‼️ BREAKING - AI firms have privately disclosed discoveries that threaten some of today's cryptographic systems.  The NSA is now urging an immediate post-quantum migration for U.S.",
+      "summary": "AI 公司私下披露了威胁现有密码系统的发现，促使 NSA 敦促美国国家安全系统立即进行后量子迁移，具体受影响算法尚未公开。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 79.83,
       "include_status": "highlight",
       "item_type": "news",
-      "recommendation_reason": "极罕见的「自主 AI 黑客」在野攻击案例。安全团队需警惕 AI 驱动的自动化攻击工具已走向实战化，立即排查 API token 暴露面与访问控制策略。",
-      "source_id": "techcrunch-ai",
-      "canonical_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "reader_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-02T19:29:16",
-      "first_seen_at": "2026-12-02T20:29:44.313784",
-      "sub_category_label": null
+      "recommendation_reason": "这释放了 AI 在密码分析和漏洞挖掘领域取得重大突破的强烈信号。安全团队需密切关注后续受影响算法的披露，并提前评估系统加密组件的潜在风险。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+      "reader_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+      "image_url": "https://pbs.twimg.com/media/HYmLYi2bsAAbhB6.jpg",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-03T07:07:44",
+      "first_seen_at": "2026-12-03T08:33:34.513280",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 38109,
@@ -202,31 +227,6 @@
       },
       "published_at": "2026-12-03T00:45:48",
       "first_seen_at": "2026-12-03T01:17:37.223378",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38344,
-      "title": "AI Agent 自主发现漏洞并渗透两家公司内网",
-      "original_title": "Server records showed the operator sought Amazon Bedrock access at Perplexity and two other companies. Unlike Perplexity, the agent found an exploit and accessed both companies’ in",
-      "summary": "攻击者利用 AI Agent 寻求 Amazon Bedrock 访问权限，该 Agent 成功发现漏洞并侵入两家公司内部网络，相关报告已提交安全团队。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.65,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "这展示了 AI Agent 在实战中自主挖掘漏洞并完成内网渗透的能力。安全团队需警惕自动化攻击工具的实战化趋势，评估现有防御策略的有效性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/perplexity_ai/status/2128207275051594127",
-      "reader_url": "https://x.com/perplexity_ai/status/2128207275051594127",
-      "image_url": null,
-      "author": {
-        "username": "perplexity_ai",
-        "name": "Perplexity",
-        "avatar_url": null,
-        "followers_count": 505904
-      },
-      "published_at": "2026-12-02T19:18:49",
-      "first_seen_at": "2026-12-02T21:03:34.126316",
       "sub_category_label": "安全Agent"
     }
   ]
