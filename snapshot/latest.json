@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:19:05+08:00",
+  "updated_at": "2026-12-03T20:49:10+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -23,26 +23,6 @@
       "published_at": null,
       "first_seen_at": "2026-12-03T05:15:08.923336",
       "sub_category_label": "安全评测与Benchmark"
-    },
-    {
-      "id": 38386,
-      "title": "Claude-BugHunter 漏洞挖掘技能包登顶 GitHub Trending",
-      "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1595 stars today",
-      "summary": "Claude-BugHunter 是一个基于 Claude Code 的外部红队与漏洞挖掘技能包，包含 85 个技能、16 个斜杠命令及 681 个披露报告模式，覆盖 24 类核心漏洞与企业基础设施攻击矩阵。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 90.3,
-      "include_status": "breaking",
-      "item_type": "news",
-      "recommendation_reason": "红队和漏洞挖掘人员可以直接复用该工具包作为 Claude Code 的外挂大脑，结合其实战化的漏洞模式库快速提升安全自动化任务效率。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-03&since=daily",
-      "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-03&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-03T00:21:59.319378",
-      "first_seen_at": "2026-12-03T00:23:07.623388",
-      "sub_category_label": "安全Agent"
     },
     {
       "id": 38525,
@@ -135,26 +115,6 @@
       "sub_category_label": null
     },
     {
-      "id": 38399,
-      "title": "阿里开源代码审查工具：混合架构驱动安全审计",
-      "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
-      "summary": "阿里开源的 open-code-review 采用确定性管线结合 LLM Agent 进行代码审查，内置 XSS、SQL 注入等安全规则，支持 OpenAI 与 Anthropic 模型。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 74.75,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全团队可直接集成该工具至 CI/CD 流水线进行自动化代码审计。其混合架构有效平衡了确定性规则与上下文理解，值得借鉴其安全规则引擎的实现。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-03&since=weekly",
-      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-03&since=weekly",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-03T00:22:02.417341",
-      "first_seen_at": "2026-12-03T00:24:49.243913",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 38110,
       "title": "OpenAI 发布 GPT-6.2 Cyber 模型，联合 AWS 资助安全用例",
       "original_title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.   To help security teams put those capabilities to work, we're funding up",
@@ -228,6 +188,56 @@
       "published_at": "2026-12-02T00:27:24",
       "first_seen_at": "2026-12-03T03:09:26.414762",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38431,
+      "title": "两人用 AI Agent 挖洞赚 40 万美元赏金",
+      "original_title": "RT @_jensec: Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01  With AI agents doing most of the work against so…",
+      "summary": "安全研究员 @_jensec 称，自八月起利用 AI agents 完成大部分漏洞挖掘工作，在 HackerOne 获得了 40.9 万美元的赏金。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 70.37,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这是 AI Agent 在实际漏洞挖掘中取得巨大商业成功的直接证据。安全从业者需认真思考如何将自动化 Agent 纳入工作流以提升效率。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+      "reader_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+      "image_url": null,
+      "author": {
+        "username": "soaphornseuo",
+        "name": "soaphorn seuo",
+        "avatar_url": null,
+        "followers_count": 2488
+      },
+      "published_at": "2026-12-03T00:45:48",
+      "first_seen_at": "2026-12-03T01:17:37.223378",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38499,
+      "title": "NSA敦促加速PQC迁移，因AI公司发现密码系统漏洞",
+      "original_title": "‼️ NSA Urges Immediate Shift to Post-Quantum Cryptography to Protect National Security Systems  Details: https://t.co/trRhqcP89w  The U.S. National Security Agency is urging owners",
+      "summary": "NSA 发布公告敦促加速向后量子密码学迁移，并指出先进 AI 公司已披露影响现有密码系统的发现，暗示 AI 在密码分析方面的突破。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 67.45,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI for Sec 从业者应留意此信号，这说明 AI 在密码分析与漏洞发现上的能力可能已达到威胁国家安全的级别，推动监管机构提前响应。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/The_Cyber_News/status/2128358241881215327",
+      "reader_url": "https://x.com/The_Cyber_News/status/2128358241881215327",
+      "image_url": "https://pbs.twimg.com/media/HYlyVpbbcAAqsPn.jpg",
+      "author": {
+        "username": "The_Cyber_News",
+        "name": "Cyber Security News",
+        "avatar_url": null,
+        "followers_count": 73656
+      },
+      "published_at": "2026-12-03T05:18:42",
+      "first_seen_at": "2026-12-03T07:20:16.585866",
+      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
