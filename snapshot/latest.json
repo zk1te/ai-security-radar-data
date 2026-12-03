@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-03T08:15:53+08:00",
+  "updated_at": "2026-12-03T08:45:57+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
   "items": [
+    {
+      "id": 38386,
+      "title": "Claude-BugHunter 漏洞挖掘技能包登顶 GitHub Trending",
+      "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1595 stars today",
+      "summary": "Claude-BugHunter 是一个基于 Claude Code 的外部红队与漏洞挖掘技能包，包含 85 个技能、16 个斜杠命令及 681 个披露报告模式，覆盖 24 类核心漏洞与企业基础设施攻击矩阵。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 90.3,
+      "include_status": "breaking",
+      "item_type": "news",
+      "recommendation_reason": "红队和漏洞挖掘人员可以直接复用该工具包作为 Claude Code 的外挂大脑，结合其实战化的漏洞模式库快速提升安全自动化任务效率。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-03&since=daily",
+      "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-03&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T00:21:59.319378",
+      "first_seen_at": "2026-12-03T00:23:07.623388",
+      "sub_category_label": "安全Agent"
+    },
     {
       "id": 38330,
       "title": "Perplexity 遭遇自主 AI 黑客攻击，目标为窃取 token",
@@ -48,6 +68,26 @@
       "published_at": "2026-12-02T15:53:03",
       "first_seen_at": "2026-12-02T18:19:23.526470",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 38399,
+      "title": "阿里开源代码审查工具：混合架构驱动安全审计",
+      "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+      "summary": "阿里开源的 open-code-review 采用确定性管线结合 LLM Agent 进行代码审查，内置 XSS、SQL 注入等安全规则，支持 OpenAI 与 Anthropic 模型。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 74.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队可直接集成该工具至 CI/CD 流水线进行自动化代码审计。其混合架构有效平衡了确定性规则与上下文理解，值得借鉴其安全规则引擎的实现。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-03&since=weekly",
+      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-03&since=weekly",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T00:22:02.417341",
+      "first_seen_at": "2026-12-03T00:24:49.243913",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 38240,
@@ -168,56 +208,6 @@
       "published_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-02T21:15:03.407891",
       "sub_category_label": "LLM 架构"
-    },
-    {
-      "id": 38385,
-      "title": "攻击者武器化 CyberStrikeAI：13分钟攻破ISP并横向移动",
-      "original_title": "Attackers weaponized CyberStrikeAI, an AI-assisted pentest framework, to breach an ISP's Linux infrastructure — deploying PHP shells across three additional servers within 13 minut",
-      "summary": "攻击者利用 AI 渗透测试框架 CyberStrikeAI 攻陷某 ISP 的 Linux 基础设施，13分钟内即在多台服务器部署 Webshell，AI 显著压缩了横向移动的耗时。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 66.26,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "红蓝对抗人员必看：AI 渗透工具已落入黑产手中，13分钟完成打点与内网游走。防御方需重新评估检测窗口，并引入运行时分段限制横向扩散。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
-      "reader_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-03T00:02:56",
-      "first_seen_at": "2026-12-03T00:06:52.446526",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38382,
-      "title": "自主Agent Cairn 13分钟扫2.8万API成功窃取云凭证",
-      "original_title": "An autonomous AI agent (Cairn) probed 28,000 API endpoints in under 13 minutes, rotating across 290 proxy IPs to hunt for SSRF paths into AWS metadata services. At two unnamed orga",
-      "summary": "自主安全代理 Cairn 在 13 分钟内轮换 290 个代理 IP 探测 2.8 万个 API 端点，成功利用 SSRF 从两家组织窃取了 Kubernetes 密钥和 AWS 凭证。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 66.26,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "展示了自主代理在云端攻击中的机器级速度和规模。云安全团队须立即核查元数据服务的 SSRF 防护与网络出口控制，防止机器速攻击导致凭证泄露。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
-      "reader_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-02T23:57:32",
-      "first_seen_at": "2026-12-03T00:06:27.757855",
-      "sub_category_label": "安全Agent"
     }
   ]
 }
