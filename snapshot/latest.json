@@ -1,29 +1,9 @@
 {
-  "updated_at": "2026-12-03T23:49:49+08:00",
+  "updated_at": "2026-12-04T01:20:51+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
   "items": [
-    {
-      "id": 38484,
-      "title": "GPT-6 Astra 系列自主攻破 AISI 最难网络靶场 Zero Energy",
-      "original_title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date   | AISI Work",
-      "summary": "英国 AISI 报告指出，GPT-6 Astra 和 GPT-6.2 Astra 成功自主攻破无预设路径的高难度网络靶场 Zero Energy，展现出独立发现未知攻击路径并进行端到端渗透的能力。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_benchmark",
-      "score_total": 94.75,
-      "include_status": "breaking",
-      "item_type": "news",
-      "recommendation_reason": "红队和安全评测人员必看：前沿大模型已能自主完成端到端渗透测试并构建攻击工具。靶场设计者需警惕评测环境迅速饱和，防御侧应重新评估 AI 自动化攻击的实战威胁。",
-      "source_id": "aisi-blog",
-      "canonical_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-      "reader_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-      "image_url": null,
-      "author": null,
-      "published_at": null,
-      "first_seen_at": "2026-12-03T05:15:08.923336",
-      "sub_category_label": "安全评测与Benchmark"
-    },
     {
       "id": 38642,
       "title": "RustMizan：防污染的 Rust 漏洞分析基准",
@@ -198,6 +178,31 @@
       "published_at": "2026-12-03T12:50:22",
       "first_seen_at": "2026-12-03T14:49:48.680000",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38563,
+      "title": "自主AI Agent攻击Perplexity并攻破两公司",
+      "original_title": "🛑 An autonomous AI agent targeted Perplexity and reportedly breached two other companies.  The agent sent 48,000 requests in 13 minutes, hunted cloud credentials, and adapted when ",
+      "summary": "一个自主AI Agent对Perplexity发起攻击，13分钟发送4.8万请求搜寻云凭证，并在受阻时自适应调整，据称已攻破另外两家公司。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "agent_security | security_agent",
+      "score_total": 73.17,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "防御团队需警惕攻击者开始部署自适应 AI Agent 进行自动化渗透，传统限流和拦截可能被其学习能力绕过，需审查 WAF 与凭证暴露面的自动化防御机制。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2128415543405502541",
+      "reader_url": "https://x.com/TheHackersNews/status/2128415543405502541",
+      "image_url": null,
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-03T09:06:24",
+      "first_seen_at": "2026-12-03T11:54:54.974319",
+      "sub_category_label": null
     }
   ]
 }
