@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T01:20:51+08:00",
+  "updated_at": "2026-12-04T04:51:10+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 8,
   "items": [
     {
       "id": 38642,
@@ -45,23 +45,23 @@
       "sub_category_label": "知识增强安全"
     },
     {
-      "id": 38525,
-      "title": "Anthropic揭秘AI时代代码审查：多Agent会诊与分级拦截",
-      "original_title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
-      "summary": "对比Google人工审查规范，Anthropic通过多Agent并发查bug加验证团投票替代逐行审查，设立独立安全审查通道并按爆炸半径分级审批，实现代码安全兜底。",
-      "primary_category": "AI for Sec | AI Tech",
-      "sub_category": "security_agent",
-      "score_total": 84.05,
+      "id": 38736,
+      "title": "Meta使用AI打破AEGIS-128L密码分析记录",
+      "original_title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "summary": "Meta工程团队利用AI对AEGIS-128L密码发起攻击，在攻击深度和数据需求量上均优于此前最佳密码分析结果。",
+      "primary_category": "AI for Sec",
+      "sub_category": "cryptanalysis",
+      "score_total": 85.45,
       "include_status": "highlight",
       "item_type": "news",
-      "recommendation_reason": "详细披露Anthropic用AI Agent做自动化代码与安全审查的内部实践。安全团队可参考其多Agent投票、独立安全审查通道及真实事故驱动的评测闭环，优化自身安全审计流水线。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7714193142933340198",
-      "reader_url": "https://juejin.cn/post/7714193142933340198",
+      "recommendation_reason": "AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。",
+      "source_id": "meta-engineering",
+      "canonical_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+      "reader_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
       "image_url": null,
       "author": null,
-      "published_at": "2026-12-01T11:24:57",
-      "first_seen_at": "2026-12-03T08:45:15.408652",
+      "published_at": "2026-12-02T18:00:15",
+      "first_seen_at": "2026-12-03T20:35:28.154769",
       "sub_category_label": null
     },
     {
@@ -103,31 +103,6 @@
       "published_at": "2026-12-03T14:00:00",
       "first_seen_at": "2026-12-03T15:46:27.093599",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38518,
-      "title": "AI 公司披露密码系统威胁，NSA 敦促立即后量子迁移",
-      "original_title": "‼️ BREAKING - AI firms have privately disclosed discoveries that threaten some of today's cryptographic systems.  The NSA is now urging an immediate post-quantum migration for U.S.",
-      "summary": "AI 公司私下披露了威胁现有密码系统的发现，促使 NSA 敦促美国国家安全系统立即进行后量子迁移，具体受影响算法尚未公开。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 79.83,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "这释放了 AI 在密码分析和漏洞挖掘领域取得重大突破的强烈信号。安全团队需密切关注后续受影响算法的披露，并提前评估系统加密组件的潜在风险。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/TheHackersNews/status/2128385681928212705",
-      "reader_url": "https://x.com/TheHackersNews/status/2128385681928212705",
-      "image_url": "https://pbs.twimg.com/media/HYmLYi2bsAAbhB6.jpg",
-      "author": {
-        "username": "TheHackersNews",
-        "name": "The Hacker News",
-        "avatar_url": null,
-        "followers_count": 2351119
-      },
-      "published_at": "2026-12-03T07:07:44",
-      "first_seen_at": "2026-12-03T08:33:34.513280",
-      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 38217,
