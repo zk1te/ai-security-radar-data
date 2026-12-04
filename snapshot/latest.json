@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:53:56+08:00",
+  "updated_at": "2026-12-04T21:24:08+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -72,56 +72,6 @@
       },
       "published_at": "2026-12-03T00:45:48",
       "first_seen_at": "2026-12-04T03:12:39.027595",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38385,
-      "title": "攻击者武器化 CyberStrikeAI：13分钟攻破ISP并横向移动",
-      "original_title": "Attackers weaponized CyberStrikeAI, an AI-assisted pentest framework, to breach an ISP's Linux infrastructure — deploying PHP shells across three additional servers within 13 minut",
-      "summary": "攻击者利用 AI 渗透测试框架 CyberStrikeAI 攻陷某 ISP 的 Linux 基础设施，13分钟内即在多台服务器部署 Webshell，AI 显著压缩了横向移动的耗时。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 73.76,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "红蓝对抗人员必看：AI 渗透工具已落入黑产手中，13分钟完成打点与内网游走。防御方需重新评估检测窗口，并引入运行时分段限制横向扩散。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
-      "reader_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-03T00:02:56",
-      "first_seen_at": "2026-12-04T01:12:25.795748",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38382,
-      "title": "自主Agent Cairn 13分钟扫2.8万API成功窃取云凭证",
-      "original_title": "An autonomous AI agent (Cairn) probed 28,000 API endpoints in under 13 minutes, rotating across 290 proxy IPs to hunt for SSRF paths into AWS metadata services. At two unnamed orga",
-      "summary": "自主安全代理 Cairn 在 13 分钟内轮换 290 个代理 IP 探测 2.8 万个 API 端点，成功利用 SSRF 从两家组织窃取了 Kubernetes 密钥和 AWS 凭证。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 73.01,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "展示了自主代理在云端攻击中的机器级速度和规模。云安全团队须立即核查元数据服务的 SSRF 防护与网络出口控制，防止机器速攻击导致凭证泄露。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
-      "reader_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-02T23:57:32",
-      "first_seen_at": "2026-12-04T01:12:25.795748",
       "sub_category_label": "安全Agent"
     },
     {
@@ -242,6 +192,51 @@
       "published_at": "2026-12-04T10:01:13",
       "first_seen_at": "2026-12-04T11:14:48.129366",
       "sub_category_label": null
+    },
+    {
+      "id": 39105,
+      "title": "PMM：基于代码多轮检索的长视频多模态记忆架构",
+      "original_title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "summary": "论文提出程序化多模态记忆（PMM），通过“Root模型”在Python REPL中编写代码多轮检索时间戳记忆与原始视频帧，高效解决超长视频理解问题，在多个基准上超越GPT-5和Gemini 2.5 Pro。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 64.05,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "这篇论文展示了一种通过代码多轮检索长记忆的新颖Agent架构。对于需处理超长日志或复杂攻击链记忆的安全Agent开发者，这种动态REPL记忆读取机制极具借鉴价值。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2611.41408",
+      "reader_url": "https://arxiv.org/pdf/2611.41408",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-04T00:00:00",
+      "first_seen_at": "2026-12-04T12:09:19.068579",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 39002,
+      "title": "渗透测试 harness 设计反思：别让 LLM 干不需要推理的活",
+      "original_title": "It seems like a lot of people are building pentest harnesses off a prompt of “build me a pentest harness” instead of putting much thought into which parts of the workflow should be",
+      "summary": "作者指出当前安全团队构建渗透测试 Agent 时，常盲目让 LLM 接管全流程，而未区分哪些步骤应保持确定性执行，导致无谓的 token 消耗与不稳定性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 63.81,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全 Agent 别只会堆 prompt。落地时必须拆解工作流，把文件读写、命令执行等死逻辑交给传统代码，LLM 只留给关键决策。这样能省 token 还能提精度。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2128685825760297160",
+      "reader_url": "https://x.com/HackingLZ/status/2128685825760297160",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-04T03:00:24",
+      "first_seen_at": "2026-12-04T03:02:24.174697",
+      "sub_category_label": "安全Agent"
     }
   ]
 }
