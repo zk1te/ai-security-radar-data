@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T17:23:11+08:00",
+  "updated_at": "2026-12-04T18:23:16+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 10,
+  "item_count": 9,
   "items": [
     {
       "id": 38949,
@@ -145,31 +145,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38786,
-      "title": "Strix：开源 AI 渗透测试 Agent 工具，多 Agent 协同发现真实漏洞",
-      "original_title": "Static security scanners love flooding pull requests with hundreds of theoretical warnings while completely missing a multi-step authorization bypass or SSRF chain in your live API",
-      "summary": "Strix 是一款开源 Python AI 渗透测试 CLI，通过协调多 Agent 在 Docker 沙箱中对目标动态测试，仅报告有 PoC 支撑的漏洞，已促成 etcd 和 n8n 真实漏洞披露，可集成进 Claude Code 或 Cursor。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 72.08,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全团队可直接试用 Strix 替代高成本人工渗透测试，尤其适合 CI/CD 流水线 staging 环境压测。注意它默认挂载本地源码且不做网络出口过滤，务必在隔离 VM 中运行，切勿对生产环境使用。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/sketch942001/status/2128538923991515347",
-      "reader_url": "https://x.com/sketch942001/status/2128538923991515347",
-      "image_url": "https://pbs.twimg.com/media/HYnJ3DlaIAA9ech.jpg",
-      "author": {
-        "username": "sketch942001",
-        "name": "RanSpeed",
-        "avatar_url": null,
-        "followers_count": 0
-      },
-      "published_at": "2026-12-03T17:16:40",
-      "first_seen_at": "2026-12-03T22:05:29.810569",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 38936,
       "title": "HN 热门：ArtexPot 反制 AI 黑客 Agent 的蜜罐工具",
       "original_title": "HN Hot Discussion: Honeypots that hack the hacking agent back",
@@ -194,31 +169,6 @@
       "sub_category_label": null
     },
     {
-      "id": 38781,
-      "title": "微软警告 AI 渗透框架 ARTEX 被多国黑客组织滥用",
-      "original_title": "Verified facts: On November 25, 2026, Microsoft Threat Intelligence wrote that the AI-powered penetration-testing framework ARTEX, released in July 2026, had been abused by many th",
-      "summary": "微软和 CrowdStrike 指出 AI 渗透测试框架 ARTEX 被多个国家级和财务动机黑客组织用于加速供应链攻击等恶意活动，能在数分钟内完成从侦察到权限维持的全流程。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.25,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI 驱动的自动化渗透工具一旦公开，必然落入黑产和 APT 手中并被武器化。防守方和工具开发者应高度警惕，在发布此类工具前必须引入严格的使用边界控制与滥用检测机制。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/YOONAGAIN3102/status/2128516611766440158",
-      "reader_url": "https://x.com/YOONAGAIN3102/status/2128516611766440158",
-      "image_url": null,
-      "author": {
-        "username": "YOONAGAIN3102",
-        "name": "건강한아빠🇺🇸🇰🇷🇯🇵🇮🇱",
-        "avatar_url": null,
-        "followers_count": 0
-      },
-      "published_at": "2026-12-03T15:48:00",
-      "first_seen_at": "2026-12-03T22:04:41.231697",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 38360,
       "title": "XBOW 用 Amazon Ergo 开源模型跑 Web 安全评估",
       "original_title": "RT @Xbow: Amazon released its open-weight Ergo LLM at AWS re:Invent 2026. Within a day we had it running full web security assessments insi…",
@@ -240,6 +190,31 @@
         "followers_count": 23028
       },
       "published_at": "2026-12-02T20:19:47",
+      "first_seen_at": "2026-12-03T23:12:06.893301",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38364,
+      "title": "反思AI攻击Agent：外网打点与内网渗透的场景鸿沟",
+      "original_title": "Reading the tweets here, I don’t think enough people draw a distinction between two scenarios. In one, you’re attacking an internet facing website with an agent or a swarm of agent",
+      "summary": "推文指出当前 AI 攻击 Agent 演示多依赖外网场景的大量重试机会，但在企业内网横向移动中，EDR 或 SIEM 会让 Agent 缺乏试错空间，实际落地面临挑战。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 69.09,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "给正在开发或评估红队 Agent 的从业者泼冷水：不要被外网打点的演示迷惑，内网对抗中容错率极低。设计 Agent 时必须把 EDR 检测和告警响应纳入容错考量。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2128239753887678848",
+      "reader_url": "https://x.com/HackingLZ/status/2128239753887678848",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-02T21:27:52",
       "first_seen_at": "2026-12-03T23:12:06.893301",
       "sub_category_label": "安全Agent"
     }
