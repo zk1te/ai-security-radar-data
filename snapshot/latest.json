@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:51:52+08:00",
+  "updated_at": "2026-12-04T10:52:05+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -150,31 +150,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38589,
-      "title": "微软披露开源AI框架ARTEX可在3小时内获取特权访问权限",
-      "original_title": "‼️ ARTEX, an open-source agentic AI framework, has let operators reach privileged access in under three hours, per Microsoft. It plans, runs real tools and picks its next move with",
-      "summary": "微软指出开源智能体AI框架ARTEX能自主规划、调用真实工具并在3小时内获取系统特权访问。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 77.57,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "红队和渗透测试从业者应重点关注ARTEX这类自主规划并调用真实工具的Agent，评估将其纳入自动化攻击链的可行性与防御难点。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/TheHackersNews/status/2128471906504642701",
-      "reader_url": "https://x.com/TheHackersNews/status/2128471906504642701",
-      "image_url": "https://pbs.twimg.com/media/HYnZ6SXbgAEU0_4.jpg",
-      "author": {
-        "username": "TheHackersNews",
-        "name": "The Hacker News",
-        "avatar_url": null,
-        "followers_count": 2351119
-      },
-      "published_at": "2026-12-03T12:50:22",
-      "first_seen_at": "2026-12-03T14:49:48.680000",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 38344,
       "title": "AI Agent 自主发现漏洞并渗透两家公司内网",
       "original_title": "Server records showed the operator sought Amazon Bedrock access at Perplexity and two other companies. Unlike Perplexity, the agent found an exploit and accessed both companies’ in",
@@ -197,6 +172,26 @@
       },
       "published_at": "2026-12-02T19:18:49",
       "first_seen_at": "2026-12-03T21:11:44.062694",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38950,
+      "title": "阿里开源混合架构代码审查工具",
+      "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+      "summary": "alibaba/open-code-review 采用确定性管道与 LLM Agent 混合架构，支持精确行级评论并内置 NPE、XSS、SQL 注入等多语言安全规则集。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 76.05,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "面向代码审计和安全Agent开发者：该工具展示了“确定性管道+LLM Agent”的工程化落地方式，对设计安全审计Agent有参考价值，可调研其行级定位和多语言规则集实现。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-04&since=weekly",
+      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-04&since=weekly",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T10:56:32",
+      "first_seen_at": "2026-12-04T00:35:37.172825",
       "sub_category_label": "安全Agent"
     }
   ]
