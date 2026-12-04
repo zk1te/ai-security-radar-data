@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T16:53:02+08:00",
+  "updated_at": "2026-12-04T17:23:11+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 10,
   "items": [
     {
       "id": 38949,
@@ -25,29 +25,29 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 38344,
-      "title": "AI Agent 自主发现漏洞并渗透两家公司内网",
-      "original_title": "Server records showed the operator sought Amazon Bedrock access at Perplexity and two other companies. Unlike Perplexity, the agent found an exploit and accessed both companies’ in",
-      "summary": "攻击者利用 AI Agent 寻求 Amazon Bedrock 访问权限，该 Agent 成功发现漏洞并侵入两家公司内部网络，相关报告已提交安全团队。",
+      "id": 38518,
+      "title": "AI 公司披露密码系统威胁，NSA 敦促立即后量子迁移",
+      "original_title": "‼️ BREAKING - AI firms have privately disclosed discoveries that threaten some of today's cryptographic systems.  The NSA is now urging an immediate post-quantum migration for U.S.",
+      "summary": "AI 公司私下披露了威胁现有密码系统的发现，促使 NSA 敦促美国国家安全系统立即进行后量子迁移，具体受影响算法尚未公开。",
       "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 76.4,
+      "sub_category": "vuln_discovery",
+      "score_total": 87.33,
       "include_status": "highlight",
       "item_type": "news",
-      "recommendation_reason": "这展示了 AI Agent 在实战中自主挖掘漏洞并完成内网渗透的能力。安全团队需警惕自动化攻击工具的实战化趋势，评估现有防御策略的有效性。",
+      "recommendation_reason": "这释放了 AI 在密码分析和漏洞挖掘领域取得重大突破的强烈信号。安全团队需密切关注后续受影响算法的披露，并提前评估系统加密组件的潜在风险。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/perplexity_ai/status/2128207275051594127",
-      "reader_url": "https://x.com/perplexity_ai/status/2128207275051594127",
-      "image_url": null,
+      "canonical_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+      "reader_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+      "image_url": "https://pbs.twimg.com/media/HYmLYi2bsAAbhB6.jpg",
       "author": {
-        "username": "perplexity_ai",
-        "name": "Perplexity",
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
         "avatar_url": null,
-        "followers_count": 505904
+        "followers_count": 2351119
       },
-      "published_at": "2026-12-02T19:18:49",
-      "first_seen_at": "2026-12-03T21:11:44.062694",
-      "sub_category_label": "安全Agent"
+      "published_at": "2026-12-03T07:07:44",
+      "first_seen_at": "2026-12-04T09:13:36.809506",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 38431,
@@ -216,6 +216,31 @@
       },
       "published_at": "2026-12-03T15:48:00",
       "first_seen_at": "2026-12-03T22:04:41.231697",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38360,
+      "title": "XBOW 用 Amazon Ergo 开源模型跑 Web 安全评估",
+      "original_title": "RT @Xbow: Amazon released its open-weight Ergo LLM at AWS re:Invent 2026. Within a day we had it running full web security assessments insi…",
+      "summary": "Amazon 在 re:Invent 发布开源权重模型 Ergo，XBOW 团队一天内将其集成进内部系统执行完整 Web 安全评估。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 69.15,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全Agent团队 XBOW 用新开源模型做Web安全评估的实战测试。关注开源新模型在自动化安全工具中的落地效果，可了解前沿模型能力对安全自动化的实际影响。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/pentest_swissky/status/2128222619321405888",
+      "reader_url": "https://x.com/pentest_swissky/status/2128222619321405888",
+      "image_url": null,
+      "author": {
+        "username": "pentest_swissky",
+        "name": "Swissky",
+        "avatar_url": null,
+        "followers_count": 23028
+      },
+      "published_at": "2026-12-02T20:19:47",
+      "first_seen_at": "2026-12-03T23:12:06.893301",
       "sub_category_label": "安全Agent"
     }
   ]
