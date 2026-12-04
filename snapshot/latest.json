@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:23:16+08:00",
+  "updated_at": "2026-12-04T19:23:44+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -169,54 +169,52 @@
       "sub_category_label": null
     },
     {
-      "id": 38360,
-      "title": "XBOW 用 Amazon Ergo 开源模型跑 Web 安全评估",
-      "original_title": "RT @Xbow: Amazon released its open-weight Ergo LLM at AWS re:Invent 2026. Within a day we had it running full web security assessments insi…",
-      "summary": "Amazon 在 re:Invent 发布开源权重模型 Ergo，XBOW 团队一天内将其集成进内部系统执行完整 Web 安全评估。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.15,
+      "id": 38931,
+      "title": "MiniMax-M4 开源：原生多模态 MoE 模型引发热议",
+      "original_title": "HN Hot Discussion: MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary": "MiniMax 发布开源权重模型 MiniMax-M4，采用原生多模态 Mixture-of-Experts 架构，在 Hacker News 引起大量关注。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 69.0,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "安全Agent团队 XBOW 用新开源模型做Web安全评估的实战测试。关注开源新模型在自动化安全工具中的落地效果，可了解前沿模型能力对安全自动化的实际影响。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/pentest_swissky/status/2128222619321405888",
-      "reader_url": "https://x.com/pentest_swissky/status/2128222619321405888",
+      "recommendation_reason": "安全团队需跟进开源大模型的能力演进，评估其作为代码审计或漏洞挖掘基座的潜力，可关注多模态能力在安全告警分析等场景的适用性。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50747624&hn_hot_date=2026-12-04",
+      "reader_url": "https://news.ycombinator.com/item?id=50747624&hn_hot_date=2026-12-04",
       "image_url": null,
       "author": {
-        "username": "pentest_swissky",
-        "name": "Swissky",
-        "avatar_url": null,
-        "followers_count": 23028
+        "username": "cmrdporcupine",
+        "name": "cmrdporcupine",
+        "avatar_url": null
       },
-      "published_at": "2026-12-02T20:19:47",
-      "first_seen_at": "2026-12-03T23:12:06.893301",
-      "sub_category_label": "安全Agent"
+      "published_at": "2026-12-03T15:52:34",
+      "first_seen_at": "2026-12-04T00:10:10.122514",
+      "sub_category_label": "LLM 架构"
     },
     {
-      "id": 38364,
-      "title": "反思AI攻击Agent：外网打点与内网渗透的场景鸿沟",
-      "original_title": "Reading the tweets here, I don’t think enough people draw a distinction between two scenarios. In one, you’re attacking an internet facing website with an agent or a swarm of agent",
-      "summary": "推文指出当前 AI 攻击 Agent 演示多依赖外网场景的大量重试机会，但在企业内网横向移动中，EDR 或 SIEM 会让 Agent 缺乏试错空间，实际落地面临挑战。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.09,
+      "id": 39031,
+      "title": "HN 热议：通义千问发布 Qwen4-35B-A3B 模型",
+      "original_title": "HN Hot Discussion: Qwen4-35B-A3B",
+      "summary": "通义千问在 HuggingFace 上发布了 Qwen4-35B-A3B 模型，并在 Hacker News 上引发热议。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 68.5,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "给正在开发或评估红队 Agent 的从业者泼冷水：不要被外网打点的演示迷惑，内网对抗中容错率极低。设计 Agent 时必须把 EDR 检测和告警响应纳入容错考量。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2128239753887678848",
-      "reader_url": "https://x.com/HackingLZ/status/2128239753887678848",
+      "recommendation_reason": "新基座模型发布，做安全代码分析或构建 AI 安全 Agent 的团队可关注其能力变化，评估是否替换现有 Qwen 模型作为底层基座。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50755448&hn_hot_date=2026-12-04",
+      "reader_url": "https://news.ycombinator.com/item?id=50755448&hn_hot_date=2026-12-04",
       "image_url": null,
       "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
+        "username": "Philpax",
+        "name": "Philpax",
+        "avatar_url": null
       },
-      "published_at": "2026-12-02T21:27:52",
-      "first_seen_at": "2026-12-03T23:12:06.893301",
-      "sub_category_label": "安全Agent"
+      "published_at": "2026-12-04T02:12:12",
+      "first_seen_at": "2026-12-04T05:25:04.257635",
+      "sub_category_label": "LLM 架构"
     }
   ]
 }
