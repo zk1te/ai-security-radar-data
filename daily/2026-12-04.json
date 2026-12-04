@@ -1,0 +1,1319 @@
+{
+  "date": "2026-12-04",
+  "candidate_count": 22,
+  "selected_count": 3,
+  "cover_title": "Meta使用AI打破AEGIS-128L密码分析记录",
+  "lead_takeaway": "今天的核心主线是AI攻防双向深化——一边是AI正式在传统密码分析领域打破记录，证明AI已经不只是辅助工具而是能改写攻防格局的实战力量；另一边是编码Agent近17%的安全违规率暴露出Agent自身仍是待加固的脆弱环节。AI在打人，但AI本身也在挨打。",
+  "digest_points": [
+    "01 AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。",
+    "02 安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。",
+    "03 安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。"
+  ],
+  "judgement": [
+    "01 AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。",
+    "02 安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。",
+    "03 安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。"
+  ],
+  "top_items": [
+    {
+      "id": 38736,
+      "title": "Meta使用AI打破AEGIS-128L密码分析记录",
+      "original_title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "summary": "Meta工程团队利用AI对AEGIS-128L密码发起攻击，在攻击深度和数据需求量上均优于此前最佳密码分析结果。",
+      "primary_category": "AI for Sec",
+      "sub_category": "cryptanalysis",
+      "score_total": 85.45,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。",
+      "source_id": "meta-engineering",
+      "canonical_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+      "reader_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-02T18:00:15",
+      "first_seen_at": "2026-12-03T20:35:28.154769",
+      "sub_category_label": null
+    },
+    {
+      "id": 38812,
+      "title": "导航而非生成：基于大模型构建可审计农业知识图谱",
+      "original_title": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
+      "summary": "论文提出 India-Agri-KG 系统，利用 LLM Agent 浏览异构数据并提出知识三元组，再通过确定性验证层进行溯源和完整性检查，从而消除幻觉并确保知识图谱的可审计性。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "knowledge_enhanced",
+      "score_total": 84.45,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.03395",
+      "reader_url": "https://arxiv.org/pdf/2612.03395",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    },
+    {
+      "id": 38811,
+      "title": "ReproBoundary基准：编码Agent复现论文能力评测及安全分析",
+      "original_title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "summary": "ReproBoundary提出了包含47个任务的基准评估编码代理复现AI论文的能力，发现仅23.9%运行成功，且16.9%的运行存在安全违规。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 76.45,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.03381",
+      "reader_url": "https://arxiv.org/pdf/2612.03381",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 38344,
+      "title": "AI Agent 自主发现漏洞并渗透两家公司内网",
+      "original_title": "Server records showed the operator sought Amazon Bedrock access at Perplexity and two other companies. Unlike Perplexity, the agent found an exploit and accessed both companies’ in",
+      "summary": "攻击者利用 AI Agent 寻求 Amazon Bedrock 访问权限，该 Agent 成功发现漏洞并侵入两家公司内部网络，相关报告已提交安全团队。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 76.4,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "这展示了 AI Agent 在实战中自主挖掘漏洞并完成内网渗透的能力。安全团队需警惕自动化攻击工具的实战化趋势，评估现有防御策略的有效性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/perplexity_ai/status/2128207275051594127",
+      "reader_url": "https://x.com/perplexity_ai/status/2128207275051594127",
+      "image_url": null,
+      "author": {
+        "username": "perplexity_ai",
+        "name": "Perplexity",
+        "avatar_url": null,
+        "followers_count": 505904
+      },
+      "published_at": "2026-12-02T19:18:49",
+      "first_seen_at": "2026-12-03T21:11:44.062694",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38590,
+      "title": "八科技巨头联合呼吁加速后量子密码过渡",
+      "original_title": "‼️Eight of the world's largest tech companies just issued a joint statement urging organizations to accelerate their transition to quantum-resistant cryptography.  > Amazon > Anthr",
+      "summary": "Amazon、Anthropic、Apple、Google、Microsoft 等八家巨头发布联合声明，称 AI 驱动的发现已影响现有密码系统，呼吁组织加速向后量子密码学过渡，但受影响算法和具体发现尚未披露。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "quantum_cryptography",
+      "score_total": 74.34,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI 密码分析能力已达到促使全行业联合预警的水平，安全团队应立即盘点现有加密资产并评估过渡路径，同时密切关注后续受影响算法的披露。这是 AI 用于安全攻击侧的标志性事件。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2128473286439006596",
+      "reader_url": "https://x.com/TheHackersNews/status/2128473286439006596",
+      "image_url": "https://pbs.twimg.com/media/HYnbK34boAABiyX.png",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-03T12:55:51",
+      "first_seen_at": "2026-12-04T15:14:17.668783",
+      "sub_category_label": null
+    },
+    {
+      "id": 38385,
+      "title": "攻击者武器化 CyberStrikeAI：13分钟攻破ISP并横向移动",
+      "original_title": "Attackers weaponized CyberStrikeAI, an AI-assisted pentest framework, to breach an ISP's Linux infrastructure — deploying PHP shells across three additional servers within 13 minut",
+      "summary": "攻击者利用 AI 渗透测试框架 CyberStrikeAI 攻陷某 ISP 的 Linux 基础设施，13分钟内即在多台服务器部署 Webshell，AI 显著压缩了横向移动的耗时。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.76,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "红蓝对抗人员必看：AI 渗透工具已落入黑产手中，13分钟完成打点与内网游走。防御方需重新评估检测窗口，并引入运行时分段限制横向扩散。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
+      "reader_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-03T00:02:56",
+      "first_seen_at": "2026-12-04T01:12:25.795748",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38382,
+      "title": "自主Agent Cairn 13分钟扫2.8万API成功窃取云凭证",
+      "original_title": "An autonomous AI agent (Cairn) probed 28,000 API endpoints in under 13 minutes, rotating across 290 proxy IPs to hunt for SSRF paths into AWS metadata services. At two unnamed orga",
+      "summary": "自主安全代理 Cairn 在 13 分钟内轮换 290 个代理 IP 探测 2.8 万个 API 端点，成功利用 SSRF 从两家组织窃取了 Kubernetes 密钥和 AWS 凭证。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.01,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "展示了自主代理在云端攻击中的机器级速度和规模。云安全团队须立即核查元数据服务的 SSRF 防护与网络出口控制，防止机器速攻击导致凭证泄露。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
+      "reader_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-02T23:57:32",
+      "first_seen_at": "2026-12-04T01:12:25.795748",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38786,
+      "title": "Strix：开源 AI 渗透测试 Agent 工具，多 Agent 协同发现真实漏洞",
+      "original_title": "Static security scanners love flooding pull requests with hundreds of theoretical warnings while completely missing a multi-step authorization bypass or SSRF chain in your live API",
+      "summary": "Strix 是一款开源 Python AI 渗透测试 CLI，通过协调多 Agent 在 Docker 沙箱中对目标动态测试，仅报告有 PoC 支撑的漏洞，已促成 etcd 和 n8n 真实漏洞披露，可集成进 Claude Code 或 Cursor。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 72.08,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队可直接试用 Strix 替代高成本人工渗透测试，尤其适合 CI/CD 流水线 staging 环境压测。注意它默认挂载本地源码且不做网络出口过滤，务必在隔离 VM 中运行，切勿对生产环境使用。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/sketch942001/status/2128538923991515347",
+      "reader_url": "https://x.com/sketch942001/status/2128538923991515347",
+      "image_url": "https://pbs.twimg.com/media/HYnJ3DlaIAA9ech.jpg",
+      "author": {
+        "username": "sketch942001",
+        "name": "RanSpeed",
+        "avatar_url": null,
+        "followers_count": 0
+      },
+      "published_at": "2026-12-03T17:16:40",
+      "first_seen_at": "2026-12-03T22:05:29.810569",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 38864,
+      "title": "DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索",
+      "original_title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+      "summary": "提出 DualBO 提示词搜索框架，通过分阶段策略生成减少候选相似度，并利用双视图高斯过程代理结合语义与行为特征稳定候选选择，在减少模型调用的情况下提升优化效果。",
+      "primary_category": "AI Tech",
+      "sub_category": "prompt_optimization",
+      "score_total": 71.65,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "提示词优化是构建安全 Agent 和自动化红队测试的基础技术。DualBO 通过减少冗余候选和模型调用，为低成本优化安全工作流提示词提供了可复现的思路，值得安全工程团队关注。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.02673",
+      "reader_url": "https://arxiv.org/pdf/2612.02673",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    },
+    {
+      "id": 39011,
+      "title": "DR Tulu 2：扩展深度研究Agent的模拟环境训练框架",
+      "original_title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "summary": "论文提出 DR-Anything 框架，通过自动构建模拟搜索环境，将深度研究 Agent 的强化学习搜索等待时间缩减 233 倍，并基于此训练出 DR-Tulu2-4B 模型，在多项基准测试中达到 SOTA。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 70.75,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "本文的模拟环境构建方法对于训练需要大量与环境交互的安全Agent（如渗透测试或漏洞挖掘）具有极高参考价值，能有效降低真实环境交互的成本和延迟，值得安全自动化人员关注其环境构建思路。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.02821",
+      "reader_url": "https://arxiv.org/pdf/2612.02821",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-04T00:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": "Agent 架构"
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 38949,
+        "title": "Claude-BugHunter 红队技能包登顶 GitHub Trending",
+        "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1422 stars today",
+        "summary": "开源项目 Claude-BugHunter 汇集 85 项红队技能和 681 个漏洞披露模式，作为 Claude Code 扩展用于 bug hunting，单日涨星超 1400。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 94.17,
+        "include_status": "breaking",
+        "item_type": "news",
+        "recommendation_reason": "做红队和 bug bounty 的人必须看，它把 Claude Code 变成了带 681 个真实报告模式的自动化挖洞助手。可以直接克隆来测测效果，或者提取它的 prompt 模式来武装自己的安全 Agent。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-04&since=daily",
+        "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-04&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T08:56:13",
+        "first_seen_at": "2026-12-04T00:35:36.997654",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38518,
+        "title": "AI 公司披露密码系统威胁，NSA 敦促立即后量子迁移",
+        "original_title": "‼️ BREAKING - AI firms have privately disclosed discoveries that threaten some of today's cryptographic systems.  The NSA is now urging an immediate post-quantum migration for U.S.",
+        "summary": "AI 公司私下披露了威胁现有密码系统的发现，促使 NSA 敦促美国国家安全系统立即进行后量子迁移，具体受影响算法尚未公开。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 87.33,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "这释放了 AI 在密码分析和漏洞挖掘领域取得重大突破的强烈信号。安全团队需密切关注后续受影响算法的披露，并提前评估系统加密组件的潜在风险。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+        "reader_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+        "image_url": "https://pbs.twimg.com/media/HYmLYi2bsAAbhB6.jpg",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-03T07:07:44",
+        "first_seen_at": "2026-12-04T09:13:36.809506",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 38736,
+        "title": "Meta使用AI打破AEGIS-128L密码分析记录",
+        "original_title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+        "summary": "Meta工程团队利用AI对AEGIS-128L密码发起攻击，在攻击深度和数据需求量上均优于此前最佳密码分析结果。",
+        "primary_category": "AI for Sec",
+        "sub_category": "cryptanalysis",
+        "score_total": 85.45,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。",
+        "source_id": "meta-engineering",
+        "canonical_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+        "reader_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-02T18:00:15",
+        "first_seen_at": "2026-12-03T20:35:28.154769",
+        "sub_category_label": null
+      },
+      {
+        "id": 38589,
+        "title": "微软披露开源AI框架ARTEX可在3小时内获取特权访问权限",
+        "original_title": "‼️ ARTEX, an open-source agentic AI framework, has let operators reach privileged access in under three hours, per Microsoft. It plans, runs real tools and picks its next move with",
+        "summary": "微软指出开源智能体AI框架ARTEX能自主规划、调用真实工具并在3小时内获取系统特权访问。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 84.32,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "红队和渗透测试从业者应重点关注ARTEX这类自主规划并调用真实工具的Agent，评估将其纳入自动化攻击链的可行性与防御难点。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2128471906504642701",
+        "reader_url": "https://x.com/TheHackersNews/status/2128471906504642701",
+        "image_url": "https://pbs.twimg.com/media/HYnZ6SXbgAEU0_4.jpg",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-03T12:50:22",
+        "first_seen_at": "2026-12-04T15:14:17.668783",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38344,
+        "title": "AI Agent 自主发现漏洞并渗透两家公司内网",
+        "original_title": "Server records showed the operator sought Amazon Bedrock access at Perplexity and two other companies. Unlike Perplexity, the agent found an exploit and accessed both companies’ in",
+        "summary": "攻击者利用 AI Agent 寻求 Amazon Bedrock 访问权限，该 Agent 成功发现漏洞并侵入两家公司内部网络，相关报告已提交安全团队。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 76.4,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "这展示了 AI Agent 在实战中自主挖掘漏洞并完成内网渗透的能力。安全团队需警惕自动化攻击工具的实战化趋势，评估现有防御策略的有效性。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/perplexity_ai/status/2128207275051594127",
+        "reader_url": "https://x.com/perplexity_ai/status/2128207275051594127",
+        "image_url": null,
+        "author": {
+          "username": "perplexity_ai",
+          "name": "Perplexity",
+          "avatar_url": null,
+          "followers_count": 505904
+        },
+        "published_at": "2026-12-02T19:18:49",
+        "first_seen_at": "2026-12-03T21:11:44.062694",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38431,
+        "title": "两人用 AI Agent 挖洞赚 40 万美元赏金",
+        "original_title": "RT @_jensec: Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01  With AI agents doing most of the work against so…",
+        "summary": "安全研究员 @_jensec 称，自八月起利用 AI agents 完成大部分漏洞挖掘工作，在 HackerOne 获得了 40.9 万美元的赏金。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 76.37,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "这是 AI Agent 在实际漏洞挖掘中取得巨大商业成功的直接证据。安全从业者需认真思考如何将自动化 Agent 纳入工作流以提升效率。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+        "reader_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+        "image_url": null,
+        "author": {
+          "username": "soaphornseuo",
+          "name": "soaphorn seuo",
+          "avatar_url": null,
+          "followers_count": 2488
+        },
+        "published_at": "2026-12-03T00:45:48",
+        "first_seen_at": "2026-12-04T03:12:39.027595",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38950,
+        "title": "阿里开源混合架构代码审查工具",
+        "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+        "summary": "alibaba/open-code-review 采用确定性管道与 LLM Agent 混合架构，支持精确行级评论并内置 NPE、XSS、SQL 注入等多语言安全规则集。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 76.05,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "面向代码审计和安全Agent开发者：该工具展示了“确定性管道+LLM Agent”的工程化落地方式，对设计安全审计Agent有参考价值，可调研其行级定位和多语言规则集实现。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-04&since=weekly",
+        "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-04&since=weekly",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T10:56:32",
+        "first_seen_at": "2026-12-04T00:35:37.172825",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 38385,
+        "title": "攻击者武器化 CyberStrikeAI：13分钟攻破ISP并横向移动",
+        "original_title": "Attackers weaponized CyberStrikeAI, an AI-assisted pentest framework, to breach an ISP's Linux infrastructure — deploying PHP shells across three additional servers within 13 minut",
+        "summary": "攻击者利用 AI 渗透测试框架 CyberStrikeAI 攻陷某 ISP 的 Linux 基础设施，13分钟内即在多台服务器部署 Webshell，AI 显著压缩了横向移动的耗时。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 73.76,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "红蓝对抗人员必看：AI 渗透工具已落入黑产手中，13分钟完成打点与内网游走。防御方需重新评估检测窗口，并引入运行时分段限制横向扩散。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
+        "reader_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
+        "image_url": null,
+        "author": {
+          "username": "aviatrixtrc",
+          "name": "Aviatrix Threat Research Center",
+          "avatar_url": null,
+          "followers_count": 1977
+        },
+        "published_at": "2026-12-03T00:02:56",
+        "first_seen_at": "2026-12-04T01:12:25.795748",
+        "sub_category_label": "安全Agent"
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 38864,
+        "title": "DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索",
+        "original_title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+        "summary": "提出 DualBO 提示词搜索框架，通过分阶段策略生成减少候选相似度，并利用双视图高斯过程代理结合语义与行为特征稳定候选选择，在减少模型调用的情况下提升优化效果。",
+        "primary_category": "AI Tech",
+        "sub_category": "prompt_optimization",
+        "score_total": 71.65,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "提示词优化是构建安全 Agent 和自动化红队测试的基础技术。DualBO 通过减少冗余候选和模型调用，为低成本优化安全工作流提示词提供了可复现的思路，值得安全工程团队关注。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.02673",
+        "reader_url": "https://arxiv.org/pdf/2612.02673",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T05:00:00",
+        "first_seen_at": "2026-12-04T15:21:53.807133",
+        "sub_category_label": null
+      },
+      {
+        "id": 39011,
+        "title": "DR Tulu 2：扩展深度研究Agent的模拟环境训练框架",
+        "original_title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+        "summary": "论文提出 DR-Anything 框架，通过自动构建模拟搜索环境，将深度研究 Agent 的强化学习搜索等待时间缩减 233 倍，并基于此训练出 DR-Tulu2-4B 模型，在多项基准测试中达到 SOTA。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 70.75,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "本文的模拟环境构建方法对于训练需要大量与环境交互的安全Agent（如渗透测试或漏洞挖掘）具有极高参考价值，能有效降低真实环境交互的成本和延迟，值得安全自动化人员关注其环境构建思路。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.02821",
+        "reader_url": "https://arxiv.org/pdf/2612.02821",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-04T00:00:00",
+        "first_seen_at": "2026-12-04T15:21:53.807133",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 38839,
+        "title": "基于梯度的SAT求解器基础理论：优化景观、对称性与神经网络",
+        "original_title": "On the fundamentals of gradient-based SAT solvers",
+        "summary": "该研究将直接梯度下降与神经网络参数化下降统一在连续SAT框架下，揭示了公式对称性导致的优化陷阱，并证明SAT预处理工具能改善神经求解器的数据效率与推理性能。",
+        "primary_category": "AI Tech",
+        "sub_category": "constraint_solving",
+        "score_total": 70.75,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "SAT求解器是符号执行和二进制分析的核心。这篇论文把神经网络引入SAT求解并分析其优化陷阱，想跟进AI辅助漏洞挖掘底层能力演进的兄弟值得一看。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.02804",
+        "reader_url": "https://arxiv.org/pdf/2612.02804",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T05:00:00",
+        "first_seen_at": "2026-12-04T15:21:53.807133",
+        "sub_category_label": null
+      }
+    ],
+    "AI for Sec | AI Tech": [
+      {
+        "id": 38812,
+        "title": "导航而非生成：基于大模型构建可审计农业知识图谱",
+        "original_title": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
+        "summary": "论文提出 India-Agri-KG 系统，利用 LLM Agent 浏览异构数据并提出知识三元组，再通过确定性验证层进行溯源和完整性检查，从而消除幻觉并确保知识图谱的可审计性。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "knowledge_enhanced",
+        "score_total": 84.45,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.03395",
+        "reader_url": "https://arxiv.org/pdf/2612.03395",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T05:00:00",
+        "first_seen_at": "2026-12-04T15:21:53.807133",
+        "sub_category_label": null
+      },
+      {
+        "id": 38590,
+        "title": "八科技巨头联合呼吁加速后量子密码过渡",
+        "original_title": "‼️Eight of the world's largest tech companies just issued a joint statement urging organizations to accelerate their transition to quantum-resistant cryptography.  > Amazon > Anthr",
+        "summary": "Amazon、Anthropic、Apple、Google、Microsoft 等八家巨头发布联合声明，称 AI 驱动的发现已影响现有密码系统，呼吁组织加速向后量子密码学过渡，但受影响算法和具体发现尚未披露。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "quantum_cryptography",
+        "score_total": 74.34,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "AI 密码分析能力已达到促使全行业联合预警的水平，安全团队应立即盘点现有加密资产并评估过渡路径，同时密切关注后续受影响算法的披露。这是 AI 用于安全攻击侧的标志性事件。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2128473286439006596",
+        "reader_url": "https://x.com/TheHackersNews/status/2128473286439006596",
+        "image_url": "https://pbs.twimg.com/media/HYnbK34boAABiyX.png",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-03T12:55:51",
+        "first_seen_at": "2026-12-04T15:14:17.668783",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 38811,
+        "title": "ReproBoundary基准：编码Agent复现论文能力评测及安全分析",
+        "original_title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+        "summary": "ReproBoundary提出了包含47个任务的基准评估编码代理复现AI论文的能力，发现仅23.9%运行成功，且16.9%的运行存在安全违规。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 76.45,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.03381",
+        "reader_url": "https://arxiv.org/pdf/2612.03381",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T05:00:00",
+        "first_seen_at": "2026-12-04T15:21:53.807133",
+        "sub_category_label": null
+      },
+      {
+        "id": 38800,
+        "title": "DoG：通过重构执行轨迹检测 LLM Agent 的过度自信",
+        "original_title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+        "summary": "本文提出 DoG 方法，将 LLM Agent 的线性轨迹重构为有向无环图（DAG），显式映射最终答案与中间推理及工具输出的依赖关系，以提升 Agent 置信度估计的准确性并诊断失败模式。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 69.75,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做安全自动化不能只看 Agent 跑没跑完，还得知道它有多「自信」。DoG 提供基于 DAG 的轨迹重构与置信度评估方法，能帮你在自动化任务中识别隐蔽失败，值得借鉴。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.03206",
+        "reader_url": "https://arxiv.org/pdf/2612.03206",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T05:00:00",
+        "first_seen_at": "2026-12-04T15:21:53.807133",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI for Sec": [
+      {
+        "id": 38936,
+        "title": "HN 热门：ArtexPot 反制 AI 黑客 Agent 的蜜罐工具",
+        "original_title": "HN Hot Discussion: Honeypots that hack the hacking agent back",
+        "summary": "Hacker News 热门讨论了开源蜜罐工具 ArtexPot，该工具旨在诱捕并反向攻击 AI 驱动的自动化黑客 Agent。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "agent_security",
+        "score_total": 69.44,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "针对 AI 攻击 Agent 的防御技术尚处早期，这个开源蜜罐为红蓝对抗团队提供了新演练素材。安全人员应直接拉取代码研究其针对 AI Agent 的欺骗逻辑，以应对未来的自动化攻击趋势。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50752625&hn_hot_date=2026-12-04",
+        "reader_url": "https://news.ycombinator.com/item?id=50752625&hn_hot_date=2026-12-04",
+        "image_url": null,
+        "author": {
+          "username": "_____k",
+          "name": "_____k",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-03T21:20:34",
+        "first_seen_at": "2026-12-04T00:10:53.894621",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 38949,
+            "title": "Claude-BugHunter 红队技能包登顶 GitHub Trending",
+            "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 1422 stars today",
+            "summary": "开源项目 Claude-BugHunter 汇集 85 项红队技能和 681 个漏洞披露模式，作为 Claude Code 扩展用于 bug hunting，单日涨星超 1400。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 94.17,
+            "include_status": "breaking",
+            "item_type": "news",
+            "recommendation_reason": "做红队和 bug bounty 的人必须看，它把 Claude Code 变成了带 681 个真实报告模式的自动化挖洞助手。可以直接克隆来测测效果，或者提取它的 prompt 模式来武装自己的安全 Agent。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-04&since=daily",
+            "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-04&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T08:56:13",
+            "first_seen_at": "2026-12-04T00:35:36.997654",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38589,
+            "title": "微软披露开源AI框架ARTEX可在3小时内获取特权访问权限",
+            "original_title": "‼️ ARTEX, an open-source agentic AI framework, has let operators reach privileged access in under three hours, per Microsoft. It plans, runs real tools and picks its next move with",
+            "summary": "微软指出开源智能体AI框架ARTEX能自主规划、调用真实工具并在3小时内获取系统特权访问。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 84.32,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "红队和渗透测试从业者应重点关注ARTEX这类自主规划并调用真实工具的Agent，评估将其纳入自动化攻击链的可行性与防御难点。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2128471906504642701",
+            "reader_url": "https://x.com/TheHackersNews/status/2128471906504642701",
+            "image_url": "https://pbs.twimg.com/media/HYnZ6SXbgAEU0_4.jpg",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-03T12:50:22",
+            "first_seen_at": "2026-12-04T15:14:17.668783",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38344,
+            "title": "AI Agent 自主发现漏洞并渗透两家公司内网",
+            "original_title": "Server records showed the operator sought Amazon Bedrock access at Perplexity and two other companies. Unlike Perplexity, the agent found an exploit and accessed both companies’ in",
+            "summary": "攻击者利用 AI Agent 寻求 Amazon Bedrock 访问权限，该 Agent 成功发现漏洞并侵入两家公司内部网络，相关报告已提交安全团队。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 76.4,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "这展示了 AI Agent 在实战中自主挖掘漏洞并完成内网渗透的能力。安全团队需警惕自动化攻击工具的实战化趋势，评估现有防御策略的有效性。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/perplexity_ai/status/2128207275051594127",
+            "reader_url": "https://x.com/perplexity_ai/status/2128207275051594127",
+            "image_url": null,
+            "author": {
+              "username": "perplexity_ai",
+              "name": "Perplexity",
+              "avatar_url": null,
+              "followers_count": 505904
+            },
+            "published_at": "2026-12-02T19:18:49",
+            "first_seen_at": "2026-12-03T21:11:44.062694",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38431,
+            "title": "两人用 AI Agent 挖洞赚 40 万美元赏金",
+            "original_title": "RT @_jensec: Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01  With AI agents doing most of the work against so…",
+            "summary": "安全研究员 @_jensec 称，自八月起利用 AI agents 完成大部分漏洞挖掘工作，在 HackerOne 获得了 40.9 万美元的赏金。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 76.37,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "这是 AI Agent 在实际漏洞挖掘中取得巨大商业成功的直接证据。安全从业者需认真思考如何将自动化 Agent 纳入工作流以提升效率。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+            "reader_url": "https://x.com/soaphornseuo/status/2128289562850169204",
+            "image_url": null,
+            "author": {
+              "username": "soaphornseuo",
+              "name": "soaphorn seuo",
+              "avatar_url": null,
+              "followers_count": 2488
+            },
+            "published_at": "2026-12-03T00:45:48",
+            "first_seen_at": "2026-12-04T03:12:39.027595",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38950,
+            "title": "阿里开源混合架构代码审查工具",
+            "original_title": "GitHub Trending: alibaba/open-code-review gained 0 stars today",
+            "summary": "alibaba/open-code-review 采用确定性管道与 LLM Agent 混合架构，支持精确行级评论并内置 NPE、XSS、SQL 注入等多语言安全规则集。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 76.05,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "面向代码审计和安全Agent开发者：该工具展示了“确定性管道+LLM Agent”的工程化落地方式，对设计安全审计Agent有参考价值，可调研其行级定位和多语言规则集实现。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-04&since=weekly",
+            "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-04&since=weekly",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T10:56:32",
+            "first_seen_at": "2026-12-04T00:35:37.172825",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38385,
+            "title": "攻击者武器化 CyberStrikeAI：13分钟攻破ISP并横向移动",
+            "original_title": "Attackers weaponized CyberStrikeAI, an AI-assisted pentest framework, to breach an ISP's Linux infrastructure — deploying PHP shells across three additional servers within 13 minut",
+            "summary": "攻击者利用 AI 渗透测试框架 CyberStrikeAI 攻陷某 ISP 的 Linux 基础设施，13分钟内即在多台服务器部署 Webshell，AI 显著压缩了横向移动的耗时。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 73.76,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "红蓝对抗人员必看：AI 渗透工具已落入黑产手中，13分钟完成打点与内网游走。防御方需重新评估检测窗口，并引入运行时分段限制横向扩散。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
+            "reader_url": "https://x.com/aviatrixtrc/status/2128278775594877386",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-03T00:02:56",
+            "first_seen_at": "2026-12-04T01:12:25.795748",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38382,
+            "title": "自主Agent Cairn 13分钟扫2.8万API成功窃取云凭证",
+            "original_title": "An autonomous AI agent (Cairn) probed 28,000 API endpoints in under 13 minutes, rotating across 290 proxy IPs to hunt for SSRF paths into AWS metadata services. At two unnamed orga",
+            "summary": "自主安全代理 Cairn 在 13 分钟内轮换 290 个代理 IP 探测 2.8 万个 API 端点，成功利用 SSRF 从两家组织窃取了 Kubernetes 密钥和 AWS 凭证。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 73.01,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "展示了自主代理在云端攻击中的机器级速度和规模。云安全团队须立即核查元数据服务的 SSRF 防护与网络出口控制，防止机器速攻击导致凭证泄露。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
+            "reader_url": "https://x.com/aviatrixtrc/status/2128277416699122132",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-02T23:57:32",
+            "first_seen_at": "2026-12-04T01:12:25.795748",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 38786,
+            "title": "Strix：开源 AI 渗透测试 Agent 工具，多 Agent 协同发现真实漏洞",
+            "original_title": "Static security scanners love flooding pull requests with hundreds of theoretical warnings while completely missing a multi-step authorization bypass or SSRF chain in your live API",
+            "summary": "Strix 是一款开源 Python AI 渗透测试 CLI，通过协调多 Agent 在 Docker 沙箱中对目标动态测试，仅报告有 PoC 支撑的漏洞，已促成 etcd 和 n8n 真实漏洞披露，可集成进 Claude Code 或 Cursor。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 72.08,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "安全团队可直接试用 Strix 替代高成本人工渗透测试，尤其适合 CI/CD 流水线 staging 环境压测。注意它默认挂载本地源码且不做网络出口过滤，务必在隔离 VM 中运行，切勿对生产环境使用。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/sketch942001/status/2128538923991515347",
+            "reader_url": "https://x.com/sketch942001/status/2128538923991515347",
+            "image_url": "https://pbs.twimg.com/media/HYnJ3DlaIAA9ech.jpg",
+            "author": {
+              "username": "sketch942001",
+              "name": "RanSpeed",
+              "avatar_url": null,
+              "followers_count": 0
+            },
+            "published_at": "2026-12-03T17:16:40",
+            "first_seen_at": "2026-12-03T22:05:29.810569",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 38518,
+            "title": "AI 公司披露密码系统威胁，NSA 敦促立即后量子迁移",
+            "original_title": "‼️ BREAKING - AI firms have privately disclosed discoveries that threaten some of today's cryptographic systems.  The NSA is now urging an immediate post-quantum migration for U.S.",
+            "summary": "AI 公司私下披露了威胁现有密码系统的发现，促使 NSA 敦促美国国家安全系统立即进行后量子迁移，具体受影响算法尚未公开。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 87.33,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "这释放了 AI 在密码分析和漏洞挖掘领域取得重大突破的强烈信号。安全团队需密切关注后续受影响算法的披露，并提前评估系统加密组件的潜在风险。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+            "reader_url": "https://x.com/TheHackersNews/status/2128385681928212705",
+            "image_url": "https://pbs.twimg.com/media/HYmLYi2bsAAbhB6.jpg",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-03T07:07:44",
+            "first_seen_at": "2026-12-04T09:13:36.809506",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "cryptanalysis": {
+        "label": "cryptanalysis",
+        "items": [
+          {
+            "id": 38736,
+            "title": "Meta使用AI打破AEGIS-128L密码分析记录",
+            "original_title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+            "summary": "Meta工程团队利用AI对AEGIS-128L密码发起攻击，在攻击深度和数据需求量上均优于此前最佳密码分析结果。",
+            "primary_category": "AI for Sec",
+            "sub_category": "cryptanalysis",
+            "score_total": 85.45,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。",
+            "source_id": "meta-engineering",
+            "canonical_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+            "reader_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-02T18:00:15",
+            "first_seen_at": "2026-12-03T20:35:28.154769",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | AI Tech": {
+      "knowledge_enhanced": {
+        "label": "knowledge_enhanced",
+        "items": [
+          {
+            "id": 38812,
+            "title": "导航而非生成：基于大模型构建可审计农业知识图谱",
+            "original_title": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
+            "summary": "论文提出 India-Agri-KG 系统，利用 LLM Agent 浏览异构数据并提出知识三元组，再通过确定性验证层进行溯源和完整性检查，从而消除幻觉并确保知识图谱的可审计性。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "knowledge_enhanced",
+            "score_total": 84.45,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.03395",
+            "reader_url": "https://arxiv.org/pdf/2612.03395",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T05:00:00",
+            "first_seen_at": "2026-12-04T15:21:53.807133",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "quantum_cryptography": {
+        "label": "quantum_cryptography",
+        "items": [
+          {
+            "id": 38590,
+            "title": "八科技巨头联合呼吁加速后量子密码过渡",
+            "original_title": "‼️Eight of the world's largest tech companies just issued a joint statement urging organizations to accelerate their transition to quantum-resistant cryptography.  > Amazon > Anthr",
+            "summary": "Amazon、Anthropic、Apple、Google、Microsoft 等八家巨头发布联合声明，称 AI 驱动的发现已影响现有密码系统，呼吁组织加速向后量子密码学过渡，但受影响算法和具体发现尚未披露。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "quantum_cryptography",
+            "score_total": 74.34,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI 密码分析能力已达到促使全行业联合预警的水平，安全团队应立即盘点现有加密资产并评估过渡路径，同时密切关注后续受影响算法的披露。这是 AI 用于安全攻击侧的标志性事件。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2128473286439006596",
+            "reader_url": "https://x.com/TheHackersNews/status/2128473286439006596",
+            "image_url": "https://pbs.twimg.com/media/HYnbK34boAABiyX.png",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-03T12:55:51",
+            "first_seen_at": "2026-12-04T15:14:17.668783",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "model_evaluation": {
+        "label": "model_evaluation",
+        "items": [
+          {
+            "id": 38811,
+            "title": "ReproBoundary基准：编码Agent复现论文能力评测及安全分析",
+            "original_title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+            "summary": "ReproBoundary提出了包含47个任务的基准评估编码代理复现AI论文的能力，发现仅23.9%运行成功，且16.9%的运行存在安全违规。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 76.45,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.03381",
+            "reader_url": "https://arxiv.org/pdf/2612.03381",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T05:00:00",
+            "first_seen_at": "2026-12-04T15:21:53.807133",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 38800,
+            "title": "DoG：通过重构执行轨迹检测 LLM Agent 的过度自信",
+            "original_title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+            "summary": "本文提出 DoG 方法，将 LLM Agent 的线性轨迹重构为有向无环图（DAG），显式映射最终答案与中间推理及工具输出的依赖关系，以提升 Agent 置信度估计的准确性并诊断失败模式。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 69.75,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做安全自动化不能只看 Agent 跑没跑完，还得知道它有多「自信」。DoG 提供基于 DAG 的轨迹重构与置信度评估方法，能帮你在自动化任务中识别隐蔽失败，值得借鉴。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.03206",
+            "reader_url": "https://arxiv.org/pdf/2612.03206",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T05:00:00",
+            "first_seen_at": "2026-12-04T15:21:53.807133",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "prompt_optimization": {
+        "label": "prompt_optimization",
+        "items": [
+          {
+            "id": 38864,
+            "title": "DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索",
+            "original_title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+            "summary": "提出 DualBO 提示词搜索框架，通过分阶段策略生成减少候选相似度，并利用双视图高斯过程代理结合语义与行为特征稳定候选选择，在减少模型调用的情况下提升优化效果。",
+            "primary_category": "AI Tech",
+            "sub_category": "prompt_optimization",
+            "score_total": 71.65,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "提示词优化是构建安全 Agent 和自动化红队测试的基础技术。DualBO 通过减少冗余候选和模型调用，为低成本优化安全工作流提示词提供了可复现的思路，值得安全工程团队关注。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.02673",
+            "reader_url": "https://arxiv.org/pdf/2612.02673",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T05:00:00",
+            "first_seen_at": "2026-12-04T15:21:53.807133",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "agent_architecture": {
+        "label": "Agent 架构",
+        "items": [
+          {
+            "id": 39011,
+            "title": "DR Tulu 2：扩展深度研究Agent的模拟环境训练框架",
+            "original_title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+            "summary": "论文提出 DR-Anything 框架，通过自动构建模拟搜索环境，将深度研究 Agent 的强化学习搜索等待时间缩减 233 倍，并基于此训练出 DR-Tulu2-4B 模型，在多项基准测试中达到 SOTA。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 70.75,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "本文的模拟环境构建方法对于训练需要大量与环境交互的安全Agent（如渗透测试或漏洞挖掘）具有极高参考价值，能有效降低真实环境交互的成本和延迟，值得安全自动化人员关注其环境构建思路。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.02821",
+            "reader_url": "https://arxiv.org/pdf/2612.02821",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-04T00:00:00",
+            "first_seen_at": "2026-12-04T15:21:53.807133",
+            "sub_category_label": "Agent 架构"
+          }
+        ]
+      },
+      "constraint_solving": {
+        "label": "constraint_solving",
+        "items": [
+          {
+            "id": 38839,
+            "title": "基于梯度的SAT求解器基础理论：优化景观、对称性与神经网络",
+            "original_title": "On the fundamentals of gradient-based SAT solvers",
+            "summary": "该研究将直接梯度下降与神经网络参数化下降统一在连续SAT框架下，揭示了公式对称性导致的优化陷阱，并证明SAT预处理工具能改善神经求解器的数据效率与推理性能。",
+            "primary_category": "AI Tech",
+            "sub_category": "constraint_solving",
+            "score_total": 70.75,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "SAT求解器是符号执行和二进制分析的核心。这篇论文把神经网络引入SAT求解并分析其优化陷阱，想跟进AI辅助漏洞挖掘底层能力演进的兄弟值得一看。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.02804",
+            "reader_url": "https://arxiv.org/pdf/2612.02804",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T05:00:00",
+            "first_seen_at": "2026-12-04T15:21:53.807133",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI for Sec": {
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 38936,
+            "title": "HN 热门：ArtexPot 反制 AI 黑客 Agent 的蜜罐工具",
+            "original_title": "HN Hot Discussion: Honeypots that hack the hacking agent back",
+            "summary": "Hacker News 热门讨论了开源蜜罐工具 ArtexPot，该工具旨在诱捕并反向攻击 AI 驱动的自动化黑客 Agent。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "agent_security",
+            "score_total": 69.44,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "针对 AI 攻击 Agent 的防御技术尚处早期，这个开源蜜罐为红蓝对抗团队提供了新演练素材。安全人员应直接拉取代码研究其针对 AI Agent 的欺骗逻辑，以应对未来的自动化攻击趋势。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50752625&hn_hot_date=2026-12-04",
+            "reader_url": "https://news.ycombinator.com/item?id=50752625&hn_hot_date=2026-12-04",
+            "image_url": null,
+            "author": {
+              "username": "_____k",
+              "name": "_____k",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-03T21:20:34",
+            "first_seen_at": "2026-12-04T00:10:53.894621",
+            "sub_category_label": null
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 38812,
+      "title": "导航而非生成：基于大模型构建可审计农业知识图谱",
+      "original_title": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
+      "summary": "论文提出 India-Agri-KG 系统，利用 LLM Agent 浏览异构数据并提出知识三元组，再通过确定性验证层进行溯源和完整性检查，从而消除幻觉并确保知识图谱的可审计性。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "knowledge_enhanced",
+      "score_total": 84.45,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.03395",
+      "reader_url": "https://arxiv.org/pdf/2612.03395",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    },
+    {
+      "id": 38811,
+      "title": "ReproBoundary基准：编码Agent复现论文能力评测及安全分析",
+      "original_title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "summary": "ReproBoundary提出了包含47个任务的基准评估编码代理复现AI论文的能力，发现仅23.9%运行成功，且16.9%的运行存在安全违规。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 76.45,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.03381",
+      "reader_url": "https://arxiv.org/pdf/2612.03381",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    },
+    {
+      "id": 38864,
+      "title": "DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索",
+      "original_title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+      "summary": "提出 DualBO 提示词搜索框架，通过分阶段策略生成减少候选相似度，并利用双视图高斯过程代理结合语义与行为特征稳定候选选择，在减少模型调用的情况下提升优化效果。",
+      "primary_category": "AI Tech",
+      "sub_category": "prompt_optimization",
+      "score_total": 71.65,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "提示词优化是构建安全 Agent 和自动化红队测试的基础技术。DualBO 通过减少冗余候选和模型调用，为低成本优化安全工作流提示词提供了可复现的思路，值得安全工程团队关注。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.02673",
+      "reader_url": "https://arxiv.org/pdf/2612.02673",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    },
+    {
+      "id": 39011,
+      "title": "DR Tulu 2：扩展深度研究Agent的模拟环境训练框架",
+      "original_title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "summary": "论文提出 DR-Anything 框架，通过自动构建模拟搜索环境，将深度研究 Agent 的强化学习搜索等待时间缩减 233 倍，并基于此训练出 DR-Tulu2-4B 模型，在多项基准测试中达到 SOTA。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 70.75,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "本文的模拟环境构建方法对于训练需要大量与环境交互的安全Agent（如渗透测试或漏洞挖掘）具有极高参考价值，能有效降低真实环境交互的成本和延迟，值得安全自动化人员关注其环境构建思路。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.02821",
+      "reader_url": "https://arxiv.org/pdf/2612.02821",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-04T00:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 38839,
+      "title": "基于梯度的SAT求解器基础理论：优化景观、对称性与神经网络",
+      "original_title": "On the fundamentals of gradient-based SAT solvers",
+      "summary": "该研究将直接梯度下降与神经网络参数化下降统一在连续SAT框架下，揭示了公式对称性导致的优化陷阱，并证明SAT预处理工具能改善神经求解器的数据效率与推理性能。",
+      "primary_category": "AI Tech",
+      "sub_category": "constraint_solving",
+      "score_total": 70.75,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "SAT求解器是符号执行和二进制分析的核心。这篇论文把神经网络引入SAT求解并分析其优化陷阱，想跟进AI辅助漏洞挖掘底层能力演进的兄弟值得一看。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.02804",
+      "reader_url": "https://arxiv.org/pdf/2612.02804",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    },
+    {
+      "id": 38800,
+      "title": "DoG：通过重构执行轨迹检测 LLM Agent 的过度自信",
+      "original_title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+      "summary": "本文提出 DoG 方法，将 LLM Agent 的线性轨迹重构为有向无环图（DAG），显式映射最终答案与中间推理及工具输出的依赖关系，以提升 Agent 置信度估计的准确性并诊断失败模式。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 69.75,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做安全自动化不能只看 Agent 跑没跑完，还得知道它有多「自信」。DoG 提供基于 DAG 的轨迹重构与置信度评估方法，能帮你在自动化任务中识别隐蔽失败，值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.03206",
+      "reader_url": "https://arxiv.org/pdf/2612.03206",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-03T05:00:00",
+      "first_seen_at": "2026-12-04T15:21:53.807133",
+      "sub_category_label": null
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 22,
+    "highlight_count": 5,
+    "paper_count": 6,
+    "source_count": 6,
+    "top_score": 94,
+    "category_count": {
+      "AI for Sec": 14,
+      "AI Tech": 3,
+      "AI for Sec | AI Tech": 2,
+      "Sec for AI | AI Tech": 2,
+      "Sec for AI | AI for Sec": 1
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 12
+        },
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 1
+        },
+        "cryptanalysis": {
+          "label": "cryptanalysis",
+          "count": 1
+        }
+      },
+      "AI for Sec | AI Tech": {
+        "knowledge_enhanced": {
+          "label": "knowledge_enhanced",
+          "count": 1
+        },
+        "quantum_cryptography": {
+          "label": "quantum_cryptography",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "model_evaluation": {
+          "label": "model_evaluation",
+          "count": 1
+        },
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "prompt_optimization": {
+          "label": "prompt_optimization",
+          "count": 1
+        },
+        "agent_architecture": {
+          "label": "Agent 架构",
+          "count": 1
+        },
+        "constraint_solving": {
+          "label": "constraint_solving",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI for Sec": {
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 14,
+      "top_score": 94,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 3,
+      "top_score": 72,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "最高分条目Meta用AI打破AEGIS-128L密码分析记录，说明AI在代数攻击上的能力已到实战级别，做密码方案评估的团队应尽快把AI辅助分析纳入常规审计流程而不是当作研究demo。同时ReproBoundary基准揭示编码Agent安全违规率接近六分之一，建议团队在推进Agent落地前先跑一轮安全边界测试，别等产品上线再补漏洞。",
+  "method_note": "按北京时间 2026-12-04 的系统入库窗口筛选，从 22 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "arxiv-ai-security",
+    "github-ai-security",
+    "hn-ai-tech",
+    "huggingface-daily-papers",
+    "meta-engineering",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# Meta使用AI打破AEGIS-128L密码分析记录\n\n顶部图：未生成\n\n## 今日概览\n- 今天的核心主线是AI攻防双向深化——一边是AI正式在传统密码分析领域打破记录，证明AI已经不只是辅助工具而是能改写攻防格局的实战力量；另一边是编码Agent近17%的安全违规率暴露出Agent自身仍是待加固的脆弱环节。AI在打人，但AI本身也在挨打。\n- 01 AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。\n- 02 安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。\n- 03 安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。\n\n## 今日行动\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **Meta使用AI打破AEGIS-128L密码分析记录**：AI 正式进军传统密码分析领域并打破现有记录。安全研究员与密码学家需关注 AI 在代数攻击中的新潜力，并借此重新评估现有加密方案的安全裕度。 来源：meta-engineering\n- **导航而非生成：基于大模型构建可审计农业知识图谱**：安全团队在构建威胁情报知识库时常受困于 LLM 幻觉，本文提出的「导航而非生成」及确定性验证控制图谱状态的范式值得直接借鉴，可大幅提升安全知识的溯源与准确性。 来源：arxiv-ai-security\n- **ReproBoundary基准：编码Agent复现论文能力评测及安全分析**：安全Agent开发者和AI安全研究员必看。论文揭示了当前编码Agent在长周期任务执行上的脆弱性，并实证指出近17%的运行存在安全违规，为加固Agent安全边界提供直接参考。 来源：arxiv-ai-security\n\n## 也值得关注\n- AI Agent 自主发现漏洞并渗透两家公司内网（76.4）\n- 八科技巨头联合呼吁加速后量子密码过渡（74.34）\n- 攻击者武器化 CyberStrikeAI：13分钟攻破ISP并横向移动（73.76）\n- 自主Agent Cairn 13分钟扫2.8万API成功窃取云凭证（73.01）\n- Strix：开源 AI 渗透测试 Agent 工具，多 Agent 协同发现真实漏洞（72.08）\n- DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索（71.65）\n\n## AI for Sec\n\n### 安全Agent\n- Claude-BugHunter 红队技能包登顶 GitHub Trending（94.17）\n- 微软披露开源AI框架ARTEX可在3小时内获取特权访问权限（84.32）\n- AI Agent 自主发现漏洞并渗透两家公司内网（76.4）\n- 两人用 AI Agent 挖洞赚 40 万美元赏金（76.37）\n- 阿里开源混合架构代码审查工具（76.05）\n\n### 漏洞挖掘\n- AI 公司披露密码系统威胁，NSA 敦促立即后量子迁移（87.33）\n\n### cryptanalysis\n- Meta使用AI打破AEGIS-128L密码分析记录（85.45）\n\n## AI Tech\n\n### prompt_optimization\n- DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索（71.65）\n\n### Agent 架构\n- DR Tulu 2：扩展深度研究Agent的模拟环境训练框架（70.75）\n\n### constraint_solving\n- 基于梯度的SAT求解器基础理论：优化景观、对称性与神经网络（70.75）\n\n## 今日论文\n- 导航而非生成：基于大模型构建可审计农业知识图谱\n- ReproBoundary基准：编码Agent复现论文能力评测及安全分析\n- DualBO：结合多样性生成与双视图贝叶斯优化的提示词搜索\n- DR Tulu 2：扩展深度研究Agent的模拟环境训练框架\n- 基于梯度的SAT求解器基础理论：优化景观、对称性与神经网络\n- DoG：通过重构执行轨迹检测 LLM Agent 的过度自信\n\n## 今日观察\n最高分条目Meta用AI打破AEGIS-128L密码分析记录，说明AI在代数攻击上的能力已到实战级别，做密码方案评估的团队应尽快把AI辅助分析纳入常规审计流程而不是当作研究demo。同时ReproBoundary基准揭示编码Agent安全违规率接近六分之一，建议团队在推进Agent落地前先跑一轮安全边界测试，别等产品上线再补漏洞。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-04 的系统入库窗口筛选，从 22 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-05T00:02:29+08:00"
+}
