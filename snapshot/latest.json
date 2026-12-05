@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:29:37+08:00",
+  "updated_at": "2026-12-06T05:30:20+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -63,6 +63,26 @@
       "published_at": "2026-12-04T05:00:00",
       "first_seen_at": "2026-12-05T15:23:28.020562",
       "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 39284,
+      "title": "GenWebSec：利用攻防LLM Agent协同进化实现WAF自动化加固",
+      "original_title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+      "summary": "提出 GenWebSec 框架，通过 LLM 攻击与防御 Agent 在 WAF 加固循环中的协同进化，实现自动化生成和精简 WAF 规则，有效防御 SQLi 和 XSS 攻击。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 85.15,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "对于负责WAF运营和自动化防御的安全团队，这项研究展示了如何用LLM Agent自动对抗生成攻击payload并精简防护规则，值得借鉴其攻防闭环设计。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.04641",
+      "reader_url": "https://arxiv.org/pdf/2612.04641",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-04T05:00:00",
+      "first_seen_at": "2026-12-05T21:23:51.514620",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 39328,
@@ -143,26 +163,6 @@
       "published_at": "2026-12-05T18:13:53",
       "first_seen_at": "2026-12-05T18:26:55.009591",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39352,
-      "title": "LLM 辅助数字取证中的认知漂移评估",
-      "original_title": "Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics",
-      "summary": "本文提出评估 LLM 辅助数字取证可靠性的三级框架，指出模型常产生超出证据支持的结论（认知漂移），并发现 Schema-only one-shot 提示能有效抑制此类现象。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_benchmark",
-      "score_total": 79.7,
-      "include_status": "highlight",
-      "item_type": "paper",
-      "recommendation_reason": "将 LLM 引入取证或安全分析时，别只看它能不能复现证据工件，更要警惕它把未证实的事件说得言之凿凿。团队在落地自动化分析时，须补充声明级证据校验以防过度推断。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.04853",
-      "reader_url": "https://arxiv.org/pdf/2612.04853",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-04T05:00:00",
-      "first_seen_at": "2026-12-05T15:23:28.020562",
-      "sub_category_label": "安全评测与Benchmark"
     }
   ]
 }
