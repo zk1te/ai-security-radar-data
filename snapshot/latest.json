@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:27:55+08:00",
+  "updated_at": "2026-12-05T19:28:13+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -74,6 +74,56 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 39088,
+      "title": "Chrome 预告 2027 年弃用 P-256 CA 密钥，因担忧 AI 密码破解能力",
+      "original_title": "‼️ BREAKING — Google Chrome will distrust P-256 CA keys from March 15, 2027, amid U.S. government concerns over AI-driven cryptographic discoveries.  The affected CA keys signed 17",
+      "summary": "Google Chrome 宣布将于 2027 年 3 月不信任 P-256 CA 密钥，此举源于美国政府对 AI 驱动的密码学破解的担忧，将影响上亿 TLS 证书。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "crypto_analysis",
+      "score_total": 73.27,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这标志着 AI 密码分析能力已达到迫使行业重塑 PKI 信任链的临界点。安全团队需尽早评估现有证书资产，将密钥迁移至抗量子或更高强度的椭圆曲线算法。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2128791726135357681",
+      "reader_url": "https://x.com/TheHackersNews/status/2128791726135357681",
+      "image_url": "https://pbs.twimg.com/media/HYr8yWlbYAALrn6.jpg",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-04T10:01:13",
+      "first_seen_at": "2026-12-05T11:16:01.603571",
+      "sub_category_label": null
+    },
+    {
+      "id": 39070,
+      "title": "Anthropic AI 测试发现 macOS、Linux 和 Rust 未公开漏洞",
+      "original_title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust - https://t.co/RI1uqHt1e2 - @AnthropicAI @claudeai #AgenticAI #BugHunting #CodeReview #LLMs #",
+      "summary": "Anthropic 利用 AI 进行漏洞挖掘测试，成功在 macOS、Linux 和 Rust 中发现此前未公开的漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 73.21,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "漏洞挖掘团队需关注，大模型在真实代码审计中发掘未公开漏洞的能力已获验证，是评估将其接入工作流的好机会。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/helpnetsecurity/status/2128783176407679398",
+      "reader_url": "https://x.com/helpnetsecurity/status/2128783176407679398",
+      "image_url": "https://pbs.twimg.com/media/HYr1AnhXoAAwrqJ.jpg",
+      "author": {
+        "username": "helpnetsecurity",
+        "name": "Help Net Security",
+        "avatar_url": null,
+        "followers_count": 60218
+      },
+      "published_at": "2026-12-04T09:27:14",
+      "first_seen_at": "2026-12-05T11:16:01.603571",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 39251,
       "title": "Decepticon：面向红队的自主黑客 Agent",
       "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 28 stars today",
@@ -117,56 +167,6 @@
       "published_at": "2026-12-05T08:09:43",
       "first_seen_at": "2026-12-05T08:26:57.664037",
       "sub_category_label": null
-    },
-    {
-      "id": 39002,
-      "title": "渗透测试 harness 设计反思：别让 LLM 干不需要推理的活",
-      "original_title": "It seems like a lot of people are building pentest harnesses off a prompt of “build me a pentest harness” instead of putting much thought into which parts of the workflow should be",
-      "summary": "作者指出当前安全团队构建渗透测试 Agent 时，常盲目让 LLM 接管全流程，而未区分哪些步骤应保持确定性执行，导致无谓的 token 消耗与不稳定性。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 65.31,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做安全 Agent 别只会堆 prompt。落地时必须拆解工作流，把文件读写、命令执行等死逻辑交给传统代码，LLM 只留给关键决策。这样能省 token 还能提精度。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2128685825760297160",
-      "reader_url": "https://x.com/HackingLZ/status/2128685825760297160",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-04T03:00:24",
-      "first_seen_at": "2026-12-05T03:15:30.734114",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 38747,
-      "title": "AI攻击Agent的隐蔽性与上下文收集两难",
-      "original_title": "I’ll still argue that part of what makes models good at offense is that they can grind away at a target. Even a failed attempt can give them more context for the next one. Once you",
-      "summary": "讨论AI攻击Agent在红队任务中需持续收集目标上下文以提高成功率，但为隐蔽性增加行为限制会导致操作瘫痪，且环境差异带来额外挑战。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 65.26,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "红队和渗透从业者应看：AI agent 攻击效能极度依赖上下文收集，强行限制行为求隐蔽可能使其陷入操作瘫痪，实战部署需谨慎权衡。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2128578342001446993",
-      "reader_url": "https://x.com/HackingLZ/status/2128578342001446993",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-03T19:53:18",
-      "first_seen_at": "2026-12-04T23:14:47.967988",
-      "sub_category_label": "安全Agent"
     }
   ]
 }
