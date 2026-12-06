@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T20:38:14+08:00",
+  "updated_at": "2026-12-06T21:08:17+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 10,
+  "item_count": 8,
   "items": [
     {
       "id": 39593,
@@ -168,56 +168,6 @@
       "published_at": "2026-12-06T05:32:34",
       "first_seen_at": "2026-12-06T05:37:24.567817",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39565,
-      "title": "AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构",
-      "original_title": "AI frontier models independently identified mathematical weaknesses in ECDSA P-256 and related public-key systems — not through a software flaw, but through classical cryptanalysis",
-      "summary": "前沿 AI 模型独立发现 ECDSA P-256 密码算法的数学弱点，攻击者可借此从 TLS 握手中恢复私钥，伪造服务身份并突破零信任边界。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 62.96,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "若属实，这标志着 AI 在密码分析上的重大突破。安全团队需立刻关注 TRC 分析，评估现有 ECDSA P-256 零信任架构风险。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
-      "reader_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-05T23:57:29",
-      "first_seen_at": "2026-12-06T01:01:36.848562",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39564,
-      "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
-      "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
-      "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
-      "primary_category": "AI for Sec",
-      "sub_category": "cryptanalysis",
-      "score_total": 62.96,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
-      "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-05T23:57:25",
-      "first_seen_at": "2026-12-06T01:01:34.648640",
-      "sub_category_label": null
     },
     {
       "id": 39267,
