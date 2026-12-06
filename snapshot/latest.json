@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:09:09+08:00",
+  "updated_at": "2026-12-07T01:39:49+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -140,6 +140,56 @@
       "sub_category_label": null
     },
     {
+      "id": 39646,
+      "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
+      "original_title": "Use LLMs for vulnerability research (@ZephrFish)  MCP: https://t.co/MT4LbPOVGU Harness: https://t.co/Boa1uD5BQu  #infosec #llm https://t.co/ENMSouztRc",
+      "summary": "@ZephrFish 在推文中分享了使用大模型进行漏洞研究的工具链，包含 MCP 链接和测试 Harness 代码库。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 71.48,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "直接给出了用 LLM 做漏洞挖掘的 MCP 协议和 Harness 资源，做安全 Agent 和自动化漏洞挖掘的同学可以直接拿去搭原型，避开从零造轮子的坑。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "reader_url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "image_url": "https://pbs.twimg.com/media/HY3w4eyWUAAYpt9.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-06T17:04:37",
+      "first_seen_at": "2026-12-06T17:35:24.876660",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39445,
+      "title": "基于 MLIR 的二进制提升工具 Kraftwerk 发布",
+      "original_title": "RT @Blips_and_Chitz: After 15 years of fighting LLVM IR for binary lifting, I built Kraftwerk on MLIR — native (x86-64/ARM), DEX, JS, VM de…",
+      "summary": "作者放弃了使用15年的 LLVM IR，基于 MLIR 构建了 Kraftwerk，支持 x86-64/ARM、DEX、JS 等多种格式的二进制提升。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 67.6,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做二进制分析和 AI 辅助反编译的兄弟得看，MLIR 正在取代 LLVM IR 成为多架构 lifter 的新底座，这工具直接覆盖原生和 VM 字节码，值得拉进工具链测一测。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/viperbjk/status/2129230717812900056",
+      "reader_url": "https://x.com/viperbjk/status/2129230717812900056",
+      "image_url": null,
+      "author": {
+        "username": "viperbjk",
+        "name": "Bjoern Kerler",
+        "avatar_url": null,
+        "followers_count": 3223
+      },
+      "published_at": "2026-12-05T15:05:36",
+      "first_seen_at": "2026-12-06T17:19:06.799005",
+      "sub_category_label": "二进制安全"
+    },
+    {
       "id": 39602,
       "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
       "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
@@ -162,31 +212,6 @@
       },
       "published_at": "2026-12-06T08:59:32",
       "first_seen_at": "2026-12-06T10:57:10.717950",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39584,
-      "title": "用 LLM 狩猎 CVE：走进 0day 机器",
-      "original_title": "RT @Dinosn: Step Inside The 0day Machine - Hunting CVEs with LLMs https://t.co/vV5czD1PaH",
-      "summary": "介绍使用大语言模型（LLM）进行 CVE 漏洞挖掘的自动化方法或工具实践。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 65.19,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "用 LLM 挖 0day 是 AI for Sec 的核心落地场景。安全研究员应关注此类工具的实际效果与能力边界，评估能否接入现有漏洞挖掘工作流。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/soaphornseuo/status/2129448894648197585",
-      "reader_url": "https://x.com/soaphornseuo/status/2129448894648197585",
-      "image_url": null,
-      "author": {
-        "username": "soaphornseuo",
-        "name": "soaphorn seuo",
-        "avatar_url": null,
-        "followers_count": 2488
-      },
-      "published_at": "2026-12-06T05:32:34",
-      "first_seen_at": "2026-12-06T05:37:24.567817",
       "sub_category_label": "漏洞挖掘"
     },
     {
@@ -213,31 +238,6 @@
       "published_at": "2026-12-05T13:19:51",
       "first_seen_at": "2026-12-06T15:18:40.000975",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39635,
-      "title": "DeepSeek配合自研Harness在安全测试中媲美Mythos与Opus",
-      "original_title": "RT @0xAsm0d3us: oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them som…",
-      "summary": "安全研究员指出，在自研测试工具链的配合下，DeepSeek-v4.1-flash 的安全能力可与 Astra、Claude Opus 和 Mythos 相当甚至更优，凸显了 harness 在 AI 安全任务中的重要性。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_benchmark",
-      "score_total": 64.02,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做 AI 漏洞挖掘的同行必须看：别只迷信大模型，自研 harness 加小模型也能打出顶配效果。现在就该动手调优自己的测试脚手架，而不是干等模型升级。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xAsm0d3us/status/2129600712598565305",
-      "reader_url": "https://x.com/0xAsm0d3us/status/2129600712598565305",
-      "image_url": null,
-      "author": {
-        "username": "0xAsm0d3us",
-        "name": "devansh ⚡️",
-        "avatar_url": null,
-        "followers_count": 17983
-      },
-      "published_at": "2026-12-06T15:35:50",
-      "first_seen_at": "2026-12-06T15:53:26.500724",
-      "sub_category_label": "安全评测与Benchmark"
     }
   ]
 }
