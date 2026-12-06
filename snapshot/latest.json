@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:40:29+08:00",
+  "updated_at": "2026-12-07T06:40:34+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -28,31 +28,6 @@
       "published_at": "2026-12-05T18:29:49",
       "first_seen_at": "2026-12-06T21:19:47.420808",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39598,
-      "title": "Anthropic 开源 Claude Code 漏洞挖掘 Harness",
-      "original_title": "RT @mirku21: Anthropic open-sourced their autonomous bug-hunting harness for Claude Code  Run it on Claude Fable 5.2, Mythos 5.2, and Opus…",
-      "summary": "Anthropic 开源了专为 Claude Code 设计的自主漏洞挖掘 harness，支持在 Mythos 5.2 等模型上运行。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 75.7,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/soaphornseuo/status/2129492487639294276",
-      "reader_url": "https://x.com/soaphornseuo/status/2129492487639294276",
-      "image_url": null,
-      "author": {
-        "username": "soaphornseuo",
-        "name": "soaphorn seuo",
-        "avatar_url": null,
-        "followers_count": 2488
-      },
-      "published_at": "2026-12-06T08:25:47",
-      "first_seen_at": "2026-12-06T10:25:08.237751",
-      "sub_category_label": "安全Agent"
     },
     {
       "id": 39622,
@@ -248,6 +223,31 @@
       "published_at": "2026-12-06T15:35:50",
       "first_seen_at": "2026-12-06T15:53:26.500724",
       "sub_category_label": "安全评测与Benchmark"
+    },
+    {
+      "id": 39648,
+      "title": "AI审计工具Shinigami以15美元成本挖出多个高危漏洞",
+      "original_title": "A VC backed company recently audited this project, and posted on X. I pointed shinigami at the project with $15 budget and ~15min later, it popped multiple high-sev findings.  Disc",
+      "summary": "安全研究员使用AI工具Shinigami在15分钟内发现了某项目多个高危漏洞，此前该项目已被VC背景的公司审计过，漏洞细节即将披露。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 63.88,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI漏洞挖掘工具成本和效率正在快速下降，15美元就复现甚至超越了专业审计团队的工作。安全团队应密切关注后续披露细节，评估将其引入自身代码审计流程的可行性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+      "reader_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+      "image_url": "https://pbs.twimg.com/media/HY38fuCacAA-Lnm.jpg",
+      "author": {
+        "username": "0xAsm0d3us",
+        "name": "devansh ⚡️",
+        "avatar_url": null,
+        "followers_count": 17983
+      },
+      "published_at": "2026-12-06T17:55:25",
+      "first_seen_at": "2026-12-06T18:17:32.173079",
+      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
