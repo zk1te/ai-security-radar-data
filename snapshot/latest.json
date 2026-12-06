@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:38:03+08:00",
+  "updated_at": "2026-12-06T19:08:08+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -144,6 +144,31 @@
       "sub_category_label": null
     },
     {
+      "id": 39602,
+      "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
+      "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
+      "summary": "作者称其基于DeepSeek和swarm架构的漏洞挖掘harness在召回率上已与Astra/Opus/Mythos相当，并预告近期将发布在真实重要代码库上的挖掘成果。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 66.61,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI漏洞挖掘实战派动态。作者展示了通过test-time compute和swarm架构弥补模型能力差距的思路，且即将发布真实代码库漏洞，安全团队应持续关注其进展。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+      "reader_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+      "image_url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg",
+      "author": {
+        "username": "0xAsm0d3us",
+        "name": "devansh ⚡️",
+        "avatar_url": null,
+        "followers_count": 17983
+      },
+      "published_at": "2026-12-06T08:59:32",
+      "first_seen_at": "2026-12-06T10:57:10.717950",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 39584,
       "title": "用 LLM 狩猎 CVE：走进 0day 机器",
       "original_title": "RT @Dinosn: Step Inside The 0day Machine - Hunting CVEs with LLMs https://t.co/vV5czD1PaH",
@@ -192,31 +217,6 @@
       "published_at": "2026-12-05T23:57:29",
       "first_seen_at": "2026-12-06T01:01:36.848562",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39564,
-      "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
-      "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
-      "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
-      "primary_category": "AI for Sec",
-      "sub_category": "cryptanalysis",
-      "score_total": 62.96,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
-      "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-05T23:57:25",
-      "first_seen_at": "2026-12-06T01:01:34.648640",
-      "sub_category_label": null
     }
   ]
 }
