@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T19:08:08+08:00",
+  "updated_at": "2026-12-06T20:38:14+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 10,
   "items": [
     {
       "id": 39593,
@@ -93,30 +93,6 @@
       "published_at": "2026-12-06T08:25:47",
       "first_seen_at": "2026-12-06T10:25:08.237751",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 39533,
-      "title": "OpenAI 发布 mcpfs 扩展 Agent 文件系统操作能力",
-      "original_title": "HN Hot Discussion: OpenAI mcpfs: MCP Filesystem Tools",
-      "summary": "OpenAI 在 GitHub 开源 mcpfs，提供基于 Model Context Protocol (MCP) 的文件系统工具，允许 AI Agent 执行文件读写等操作。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security | agent_architecture",
-      "score_total": 73.91,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "给做安全 Agent 的开发者看：OpenAI 官方下场做 MCP 文件系统工具，明确了 Agent 操纵本地文件的接口形态。安全团队可借此评估 Agent 沙箱边界与文件越权风险，为构建安全自动化工具链提供参考。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50773105&hn_hot_date=2026-12-06",
-      "reader_url": "https://news.ycombinator.com/item?id=50773105&hn_hot_date=2026-12-06",
-      "image_url": null,
-      "author": {
-        "username": "tosh",
-        "name": "tosh",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-05T13:06:08",
-      "first_seen_at": "2026-12-06T00:14:54.172010",
-      "sub_category_label": null
     },
     {
       "id": 39400,
@@ -217,6 +193,56 @@
       "published_at": "2026-12-05T23:57:29",
       "first_seen_at": "2026-12-06T01:01:36.848562",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39564,
+      "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
+      "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
+      "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
+      "primary_category": "AI for Sec",
+      "sub_category": "cryptanalysis",
+      "score_total": 62.96,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-05T23:57:25",
+      "first_seen_at": "2026-12-06T01:01:34.648640",
+      "sub_category_label": null
+    },
+    {
+      "id": 39267,
+      "title": "AgentDoG2 护栏模型发布，ATBench-Pro 上击败 GPT-6.1-Sol",
+      "original_title": "AgentDoG2: efficient alignment for long-horizon agents  New guardrail family (0.8B–9B) beats GPT-6.1-Sol on ATBench-Pro with ~100x speedup over AgentDoG1.5. Models and benchmarks a",
+      "summary": "开源 Agent 护栏模型系列 AgentDoG2 发布，提供 0.8B-9B 参数版本，在 ATBench-Pro 基准上超越 GPT-6.1-Sol 且推理速度较前代提升百倍。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security | model_evaluation",
+      "score_total": 60.4,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 安全防御的同行可以关注这系列开源护栏模型，体积小速度快，方便直接集成到现有 Agent 架构中做安全过滤。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HuggingPapers/status/2129007038000738499",
+      "reader_url": "https://x.com/HuggingPapers/status/2129007038000738499",
+      "image_url": "https://pbs.twimg.com/media/HYvAnkCXUAAu63x.jpg",
+      "author": {
+        "username": "HuggingPapers",
+        "name": "DailyPapers",
+        "avatar_url": null,
+        "followers_count": 21406
+      },
+      "published_at": "2026-12-05T00:16:47",
+      "first_seen_at": "2026-12-06T03:17:09.821548",
+      "sub_category_label": null
     }
   ]
 }
