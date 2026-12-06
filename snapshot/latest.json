@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T14:31:30+08:00",
+  "updated_at": "2026-12-06T16:01:54+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 7,
+  "item_count": 8,
   "items": [
     {
       "id": 39284,
@@ -70,6 +70,26 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 39591,
+      "title": "Claude-BugHunter: 基于Claude Code的漏洞挖掘技能包",
+      "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 0 stars today",
+      "summary": "开源项目 Claude-BugHunter 提供了 85 个技能和 16 个命令，利用 Claude Code 进行漏洞挖掘和红队工作，包含 681 个已披露报告模式。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 81.2,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "红队和漏洞挖掘人员可直接关注该开源技能包，将其作为 Claude Code 的安全工作流扩展，利用内置漏洞模式提升挖掘效率。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-06&since=weekly",
+      "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-06&since=weekly",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-06T07:46:27.893095",
+      "first_seen_at": "2026-12-06T07:46:57.756912",
+      "sub_category_label": "安全Agent"
+    },
+    {
       "id": 39281,
       "title": "Hyenas：基于协同Agent的代码仓库级漏洞发现系统",
       "original_title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
@@ -87,6 +107,31 @@
       "author": null,
       "published_at": "2026-12-04T05:00:00",
       "first_seen_at": "2026-12-05T21:23:51.514620",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39590,
+      "title": "OpenAI 与 Anthropic 宣布发现密码学数学弱点",
+      "original_title": "RT @TheHackersNews: ‼️ BREAKING — OpenAI and Anthropic confirm their researchers discovered mathematical weaknesses in cryptography that pr…",
+      "summary": "OpenAI 和 Anthropic 的研究人员发现了密码学中存在的数学弱点，相关细节尚未完全披露。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 77.2,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "前沿大模型厂商研究人员介入密码学弱点发现，标志 AI 辅助安全研究能力扩展到深层密码分析。安全团队需密切关注其披露的细节及对现有加密体系的潜在威胁。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2129465337947075023",
+      "reader_url": "https://x.com/TheHackersNews/status/2129465337947075023",
+      "image_url": null,
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-06T06:37:54",
+      "first_seen_at": "2026-12-06T07:41:18.455950",
       "sub_category_label": "漏洞挖掘"
     },
     {
@@ -131,26 +176,6 @@
       },
       "published_at": "2026-12-05T13:06:08",
       "first_seen_at": "2026-12-06T00:14:54.172010",
-      "sub_category_label": null
-    },
-    {
-      "id": 39282,
-      "title": "SPRINT：基于索引邻居树的可扩展隐私向量检索框架",
-      "original_title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "summary": "论文提出 SPRINT 隐私检索框架，通过固定大小检索步骤和 PIR 技术保护 RAG 系统中的查询隐私，解决了现有方法计算量大和检索质量差的问题。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "rag_security",
-      "score_total": 71.75,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "RAG 查询向量易泄露用户敏感意图。SPRINT 框架利用 PIR 技术在不暴露查询路径前提下实现高效检索，适合关注 AI 数据隐私与 RAG 安全的架构师参考。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.04567",
-      "reader_url": "https://arxiv.org/pdf/2612.04567",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-04T05:00:00",
-      "first_seen_at": "2026-12-05T21:23:51.514620",
       "sub_category_label": null
     }
   ]
