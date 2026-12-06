@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:01:54+08:00",
+  "updated_at": "2026-12-06T16:33:24+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -68,6 +68,26 @@
       "published_at": "2026-12-05T18:16:50",
       "first_seen_at": "2026-12-05T22:00:08.348694",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39593,
+      "title": "OpenAI与Anthropic联合：AI模型发现互联网密码学弱点",
+      "original_title": "刚刚，OpenAI、Anthropic罕见联手官宣：未发布的AI模型，发现互联网密码学弱点",
+      "summary": "OpenAI 和 Anthropic 罕见联合宣布，利用尚未发布的 AI 模型成功发现了真实互联网环境中的密码学弱点，展示了大模型在复杂漏洞挖掘方面的前沿能力。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "vuln_discovery",
+      "score_total": 81.8,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "前沿大模型已具备发现真实世界密码学漏洞的能力，这标志着 AI 驱动的漏洞挖掘正从理论研究走向实战。安全团队需密切关注大模型在攻防两端的实际落地进展，评估现有密码学基础设施的暴露风险。",
+      "source_id": "jiqizhixin-rss",
+      "canonical_url": "https://www.jiqizhixin.com/articles/2026-12-06-2?source=rss",
+      "reader_url": "https://www.jiqizhixin.com/articles/2026-12-06-2?source=rss",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-06T07:27:25",
+      "first_seen_at": "2026-12-06T08:07:45.827537",
+      "sub_category_label": null
     },
     {
       "id": 39591,
@@ -152,30 +172,6 @@
       "author": null,
       "published_at": "2026-12-04T05:00:00",
       "first_seen_at": "2026-12-05T21:23:51.514620",
-      "sub_category_label": null
-    },
-    {
-      "id": 39533,
-      "title": "OpenAI 发布 mcpfs 扩展 Agent 文件系统操作能力",
-      "original_title": "HN Hot Discussion: OpenAI mcpfs: MCP Filesystem Tools",
-      "summary": "OpenAI 在 GitHub 开源 mcpfs，提供基于 Model Context Protocol (MCP) 的文件系统工具，允许 AI Agent 执行文件读写等操作。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security | agent_architecture",
-      "score_total": 73.91,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "给做安全 Agent 的开发者看：OpenAI 官方下场做 MCP 文件系统工具，明确了 Agent 操纵本地文件的接口形态。安全团队可借此评估 Agent 沙箱边界与文件越权风险，为构建安全自动化工具链提供参考。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50773105&hn_hot_date=2026-12-06",
-      "reader_url": "https://news.ycombinator.com/item?id=50773105&hn_hot_date=2026-12-06",
-      "image_url": null,
-      "author": {
-        "username": "tosh",
-        "name": "tosh",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-05T13:06:08",
-      "first_seen_at": "2026-12-06T00:14:54.172010",
       "sub_category_label": null
     }
   ]
