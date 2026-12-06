@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:39:49+08:00",
+  "updated_at": "2026-12-07T03:40:08+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -140,6 +140,56 @@
       "sub_category_label": null
     },
     {
+      "id": 39468,
+      "title": "CyberStrikeAI框架实现13分钟全链路自动化入侵",
+      "original_title": "Agentic offensive frameworks like CyberStrikeAI compressed a full intrusion lifecycle — reconnaissance, web shell deployment, and lateral movement across three ISP servers — into 1",
+      "summary": "CyberStrikeAI 等 Agentic 攻击框架在13分钟内完成了侦察、部署 Webshell 和横向移动等完整入侵流程，凸显扁平网络在机器速度攻击前的脆弱性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.46,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "给红蓝队看：自动化攻击框架已实现分钟级全链路入侵，防御方须落实内网分段以减缓机器级横向移动，红队可研究其自动化路径规划能力。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-05T17:27:31",
+      "first_seen_at": "2026-12-06T19:19:24.562252",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 39480,
+      "title": "支持 AI 逆向 Agent 的模拟执行框架发布",
+      "original_title": "It was annonced for several months, now here it is: https://t.co/r1WYYioddE  An emulation framework that can be used with AI RE-agents using rpc. Supports pointer-auth and float ex",
+      "summary": "作者发布了一个基于 Unicorn 的模拟执行框架，支持 Pointer-Auth 和浮点扩展，可通过 RPC 与 AI 逆向 Agent 联动，并集成 IDA、Binary Ninja 和 Ghidra。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 71.85,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做二进制安全和 AI 自动化逆向的兄弟必看。这个框架直接补齐了 AI Agent 与反汇编工具联动时的环境模拟短板，立即下架测试它对复杂指令集的支撑效果。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/viperbjk/status/2129280664423854238",
+      "reader_url": "https://x.com/viperbjk/status/2129280664423854238",
+      "image_url": null,
+      "author": {
+        "username": "viperbjk",
+        "name": "Bjoern Kerler",
+        "avatar_url": null,
+        "followers_count": 3223
+      },
+      "published_at": "2026-12-05T18:24:05",
+      "first_seen_at": "2026-12-06T19:19:24.562252",
+      "sub_category_label": "二进制安全"
+    },
+    {
       "id": 39646,
       "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
       "original_title": "Use LLMs for vulnerability research (@ZephrFish)  MCP: https://t.co/MT4LbPOVGU Harness: https://t.co/Boa1uD5BQu  #infosec #llm https://t.co/ENMSouztRc",
@@ -188,56 +238,6 @@
       "published_at": "2026-12-05T15:05:36",
       "first_seen_at": "2026-12-06T17:19:06.799005",
       "sub_category_label": "二进制安全"
-    },
-    {
-      "id": 39602,
-      "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
-      "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
-      "summary": "作者称其基于DeepSeek和swarm架构的漏洞挖掘harness在召回率上已与Astra/Opus/Mythos相当，并预告近期将发布在真实重要代码库上的挖掘成果。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 66.61,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI漏洞挖掘实战派动态。作者展示了通过test-time compute和swarm架构弥补模型能力差距的思路，且即将发布真实代码库漏洞，安全团队应持续关注其进展。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
-      "reader_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
-      "image_url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg",
-      "author": {
-        "username": "0xAsm0d3us",
-        "name": "devansh ⚡️",
-        "avatar_url": null,
-        "followers_count": 17983
-      },
-      "published_at": "2026-12-06T08:59:32",
-      "first_seen_at": "2026-12-06T10:57:10.717950",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39432,
-      "title": "ZephrFish 分享 AI 辅助 0day 挖掘 Pipeline 的新迭代",
-      "original_title": "RT @ZephrFish: I had some requests for writing another post about how I find 0days with my pipeline, so here's the next iteration in the se…",
-      "summary": "ZephrFish 预告将发布新文章，分享其利用个人自动化 Pipeline 挖掘 0day 漏洞的最新迭代方法与实践经验。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 64.15,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全研究员与红队人员应重点关注此文章，了解当前个人研究员如何利用自动化 Pipeline 挖掘 0day，并可借鉴其工作流思路优化现有工具与流程。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2129204102731284665",
-      "reader_url": "https://x.com/HackingLZ/status/2129204102731284665",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-05T13:19:51",
-      "first_seen_at": "2026-12-06T15:18:40.000975",
-      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
