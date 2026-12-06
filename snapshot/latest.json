@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:40:34+08:00",
+  "updated_at": "2026-12-07T07:10:38+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -150,31 +150,6 @@
       "sub_category_label": "二进制安全"
     },
     {
-      "id": 39602,
-      "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
-      "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
-      "summary": "作者称其基于DeepSeek和swarm架构的漏洞挖掘harness在召回率上已与Astra/Opus/Mythos相当，并预告近期将发布在真实重要代码库上的挖掘成果。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 66.61,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI漏洞挖掘实战派动态。作者展示了通过test-time compute和swarm架构弥补模型能力差距的思路，且即将发布真实代码库漏洞，安全团队应持续关注其进展。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
-      "reader_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
-      "image_url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg",
-      "author": {
-        "username": "0xAsm0d3us",
-        "name": "devansh ⚡️",
-        "avatar_url": null,
-        "followers_count": 17983
-      },
-      "published_at": "2026-12-06T08:59:32",
-      "first_seen_at": "2026-12-06T10:57:10.717950",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 39432,
       "title": "ZephrFish 分享 AI 辅助 0day 挖掘 Pipeline 的新迭代",
       "original_title": "RT @ZephrFish: I had some requests for writing another post about how I find 0days with my pipeline, so here's the next iteration in the se…",
@@ -247,6 +222,31 @@
       },
       "published_at": "2026-12-06T17:55:25",
       "first_seen_at": "2026-12-06T18:17:32.173079",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39651,
+      "title": "推文评论：AI 正促成大规模单点 Web 漏洞挖掘",
+      "original_title": "What you’re seeing now is what the world would have looked like if attackers had spent all these years actively hunting for vulnerabilities in individual web applications at scale ",
+      "summary": "推文指出当前安全现状犹如攻击者一直在规模化狩猎单个 Web 应用的漏洞，而非仅关注通用框架的批量漏洞，暗示 AI 大规模挖洞时代已来。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 62.05,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "暗示 AI 扫洞时代的到来。安全团队需警惕长尾 Web 漏洞被 AI 批量发现，防守重心应从通用组件向自有业务代码倾斜。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2129625314288676971",
+      "reader_url": "https://x.com/HackingLZ/status/2129625314288676971",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-06T17:13:36",
+      "first_seen_at": "2026-12-06T19:00:20.331337",
       "sub_category_label": "漏洞挖掘"
     }
   ]
