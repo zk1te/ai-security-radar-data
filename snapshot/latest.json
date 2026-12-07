@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T14:12:00+08:00",
+  "updated_at": "2026-12-07T15:12:05+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 10,
   "items": [
     {
       "id": 39490,
@@ -48,6 +48,26 @@
       "published_at": "2026-12-07T00:07:08",
       "first_seen_at": "2026-12-07T00:10:13.080494",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 39758,
+      "title": "ProgramGen：面向长程编程 Agent 的可扩展环境构建",
+      "original_title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "summary": "论文提出 ProgramGen 管道，将真实代码库转化为包含正向和逆向工程的训练环境，显著提升了编程 Agent 在多个 SWE 评测基准上的表现并已开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 77.25,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.03336",
+      "reader_url": "https://arxiv.org/pdf/2612.03336",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:43:22.958755",
+      "sub_category_label": "Agent 架构"
     },
     {
       "id": 39685,
@@ -188,6 +208,26 @@
       "published_at": "2026-12-07T05:19:00",
       "first_seen_at": "2026-12-07T05:43:12.493996",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39764,
+      "title": "ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力",
+      "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "ORGWorld 提出了包含 56 个模拟公司环境的 Benchmark，测试 AI Agent 执行全天组织工作的可靠性。结果显示，即使是最强的 Claude Fable 5.2 也仅完成 69.6% 的任务，多数模型低于 20%，揭示了当前 Agent 自主执行复杂协作任务的巨大差距。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 69.5,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "如果你计划让 Agent 接管安全运营或自动化任务编排，这份 Benchmark 能帮你校准对 Agent 可靠性的预期，别盲目信任当前模型的多步自主执行能力。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.04464",
+      "reader_url": "https://arxiv.org/pdf/2612.04464",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:44:13.696049",
+      "sub_category_label": "模型评测"
     }
   ]
 }
