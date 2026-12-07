@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T01:44:23+08:00",
+  "updated_at": "2026-12-08T02:44:28+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 7,
   "items": [
     {
       "id": 39598,
@@ -28,26 +28,6 @@
       "published_at": "2026-12-06T08:25:47",
       "first_seen_at": "2026-12-07T11:21:51.036916",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 39758,
-      "title": "ProgramGen：面向长程编程 Agent 的可扩展环境构建",
-      "original_title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "summary": "论文提出 ProgramGen 管道，将真实代码库转化为包含正向和逆向工程的训练环境，显著提升了编程 Agent 在多个 SWE 评测基准上的表现并已开源。",
-      "primary_category": "AI Tech",
-      "sub_category": "agent_architecture",
-      "score_total": 77.25,
-      "include_status": "highlight",
-      "item_type": "paper",
-      "recommendation_reason": "该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.03336",
-      "reader_url": "https://arxiv.org/pdf/2612.03336",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-07T00:00:00",
-      "first_seen_at": "2026-12-07T06:43:22.958755",
-      "sub_category_label": "Agent 架构"
     },
     {
       "id": 39590,
@@ -150,26 +130,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 39764,
-      "title": "ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力",
-      "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "summary": "ORGWorld 提出了包含 56 个模拟公司环境的 Benchmark，测试 AI Agent 执行全天组织工作的可靠性。结果显示，即使是最强的 Claude Fable 5.2 也仅完成 69.6% 的任务，多数模型低于 20%，揭示了当前 Agent 自主执行复杂协作任务的巨大差距。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 69.5,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "如果你计划让 Agent 接管安全运营或自动化任务编排，这份 Benchmark 能帮你校准对 Agent 可靠性的预期，别盲目信任当前模型的多步自主执行能力。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.04464",
-      "reader_url": "https://arxiv.org/pdf/2612.04464",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-07T00:00:00",
-      "first_seen_at": "2026-12-07T06:44:13.696049",
-      "sub_category_label": "模型评测"
-    },
-    {
       "id": 39635,
       "title": "DeepSeek配合自研Harness在安全测试中媲美Mythos与Opus",
       "original_title": "RT @0xAsm0d3us: oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them som…",
@@ -195,24 +155,29 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
-      "id": 39763,
-      "title": "小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型",
-      "original_title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
-      "summary": "小米提出 34B 参数自回归模型 Xiaomi-Robotics-U1，支持通过语言指令进行机器人多视图图像编辑与生成，显著提升真实机器人任务的泛化成功率。",
-      "primary_category": "AI Tech",
-      "sub_category": "llm_architecture",
-      "score_total": 69.15,
+      "id": 39793,
+      "title": "AI 缩短漏洞武器化时间，PlexTrac 推 AI 验证 Agent 加速渗透重测",
+      "original_title": "🚨 AI has cut vulnerability weaponization from days to hours. Yet security teams still wait weeks to verify fixes.  @PlexTrac founder Dan DeCloss explains how AI validation agents c",
+      "summary": "AI 使漏洞武器化缩短至数小时，但修复验证仍需数周。PlexTrac 创始人介绍 AI 验证 Agent 如何通过按需人工批准的漏洞测试消除渗透测试重测瓶颈。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 62.4,
       "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "前沿多模态模型结合 VLM-rewarded GRPO 在机器人控制中的落地，展示了视觉理解与强化的新范式。安全团队可关注此类大模型在复杂物理环境中的泛化与对齐表现。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.01730",
-      "reader_url": "https://arxiv.org/pdf/2612.01730",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-07T00:00:00",
-      "first_seen_at": "2026-12-07T06:44:13.453104",
-      "sub_category_label": "LLM 架构"
+      "item_type": "news",
+      "recommendation_reason": "攻防不对称性加剧：攻击侧已用 AI 提速，防御侧必须用 AI validation agents 自动化重测才能跟上节奏。红蓝对抗人员和甲方安全负责人可参考此方向优化渗透测试流程。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2129840751303708967",
+      "reader_url": "https://x.com/TheHackersNews/status/2129840751303708967",
+      "image_url": "https://pbs.twimg.com/media/HY623uJbkAAnH8y.png",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-07T07:29:40",
+      "first_seen_at": "2026-12-07T09:32:58.949712",
+      "sub_category_label": "安全Agent"
     }
   ]
 }
