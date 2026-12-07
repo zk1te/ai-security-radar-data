@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T02:44:28+08:00",
+  "updated_at": "2026-12-08T03:45:01+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 7,
+  "item_count": 8,
   "items": [
     {
       "id": 39598,
@@ -52,6 +52,31 @@
       },
       "published_at": "2026-12-06T06:37:54",
       "first_seen_at": "2026-12-07T09:21:39.604551",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39646,
+      "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
+      "original_title": "Use LLMs for vulnerability research (@ZephrFish)  MCP: https://t.co/MT4LbPOVGU Harness: https://t.co/Boa1uD5BQu  #infosec #llm https://t.co/ENMSouztRc",
+      "summary": "@ZephrFish 在推文中分享了使用大模型进行漏洞研究的工具链，包含 MCP 链接和测试 Harness 代码库。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 75.98,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "直接给出了用 LLM 做漏洞挖掘的 MCP 协议和 Harness 资源，做安全 Agent 和自动化漏洞挖掘的同学可以直接拿去搭原型，避开从零造轮子的坑。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "reader_url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "image_url": "https://pbs.twimg.com/media/HY3w4eyWUAAYpt9.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-06T17:04:37",
+      "first_seen_at": "2026-12-07T19:23:03.312886",
       "sub_category_label": "漏洞挖掘"
     },
     {
@@ -105,28 +130,28 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 39584,
-      "title": "用 LLM 狩猎 CVE：走进 0day 机器",
-      "original_title": "RT @Dinosn: Step Inside The 0day Machine - Hunting CVEs with LLMs https://t.co/vV5czD1PaH",
-      "summary": "介绍使用大语言模型（LLM）进行 CVE 漏洞挖掘的自动化方法或工具实践。",
+      "id": 39648,
+      "title": "AI审计工具Shinigami以15美元成本挖出多个高危漏洞",
+      "original_title": "A VC backed company recently audited this project, and posted on X. I pointed shinigami at the project with $15 budget and ~15min later, it popped multiple high-sev findings.  Disc",
+      "summary": "安全研究员使用AI工具Shinigami在15分钟内发现了某项目多个高危漏洞，此前该项目已被VC背景的公司审计过，漏洞细节即将披露。",
       "primary_category": "AI for Sec",
       "sub_category": "vuln_discovery",
-      "score_total": 70.44,
+      "score_total": 70.63,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "用 LLM 挖 0day 是 AI for Sec 的核心落地场景。安全研究员应关注此类工具的实际效果与能力边界，评估能否接入现有漏洞挖掘工作流。",
+      "recommendation_reason": "AI漏洞挖掘工具成本和效率正在快速下降，15美元就复现甚至超越了专业审计团队的工作。安全团队应密切关注后续披露细节，评估将其引入自身代码审计流程的可行性。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/soaphornseuo/status/2129448894648197585",
-      "reader_url": "https://x.com/soaphornseuo/status/2129448894648197585",
-      "image_url": null,
+      "canonical_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+      "reader_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+      "image_url": "https://pbs.twimg.com/media/HY38fuCacAA-Lnm.jpg",
       "author": {
-        "username": "soaphornseuo",
-        "name": "soaphorn seuo",
+        "username": "0xAsm0d3us",
+        "name": "devansh ⚡️",
         "avatar_url": null,
-        "followers_count": 2488
+        "followers_count": 17983
       },
-      "published_at": "2026-12-06T05:32:34",
-      "first_seen_at": "2026-12-07T07:21:39.208393",
+      "published_at": "2026-12-06T17:55:25",
+      "first_seen_at": "2026-12-07T19:23:03.312886",
       "sub_category_label": "漏洞挖掘"
     },
     {
@@ -155,28 +180,28 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
-      "id": 39793,
-      "title": "AI 缩短漏洞武器化时间，PlexTrac 推 AI 验证 Agent 加速渗透重测",
-      "original_title": "🚨 AI has cut vulnerability weaponization from days to hours. Yet security teams still wait weeks to verify fixes.  @PlexTrac founder Dan DeCloss explains how AI validation agents c",
-      "summary": "AI 使漏洞武器化缩短至数小时，但修复验证仍需数周。PlexTrac 创始人介绍 AI 验证 Agent 如何通过按需人工批准的漏洞测试消除渗透测试重测瓶颈。",
+      "id": 39650,
+      "title": "AI 进攻性代理时代：TTPs 没消亡，归因面临新挑战",
+      "original_title": "Everyone keeps talking about the death of TTPs, but I think that’s greatly overstated when it comes to offensive agents.  Tactics: Largely unchanged.  Techniques: Existing ones rem",
+      "summary": "作者认为 AI 进攻性代理不会终结 TTPs，战术与技术变化不大，但因能动态生成工具，程序层面将发生巨变，带来归因难题。",
       "primary_category": "AI for Sec",
       "sub_category": "security_agent",
-      "score_total": 62.4,
+      "score_total": 65.18,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "攻防不对称性加剧：攻击侧已用 AI 提速，防御侧必须用 AI validation agents 自动化重测才能跟上节奏。红蓝对抗人员和甲方安全负责人可参考此方向优化渗透测试流程。",
+      "recommendation_reason": "蓝队和威胁情报人员必看：别被「TTPs 已死」带偏节奏。AI 代理虽不改变战术，但动态生成工具会让溯源归因失效，情报团队需尽早调整基于固定特征的检测策略。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/TheHackersNews/status/2129840751303708967",
-      "reader_url": "https://x.com/TheHackersNews/status/2129840751303708967",
-      "image_url": "https://pbs.twimg.com/media/HY623uJbkAAnH8y.png",
+      "canonical_url": "https://x.com/HackingLZ/status/2129623262405562819",
+      "reader_url": "https://x.com/HackingLZ/status/2129623262405562819",
+      "image_url": null,
       "author": {
-        "username": "TheHackersNews",
-        "name": "The Hacker News",
+        "username": "HackingLZ",
+        "name": "Justin Elze",
         "avatar_url": null,
-        "followers_count": 2351119
+        "followers_count": 73559
       },
-      "published_at": "2026-12-07T07:29:40",
-      "first_seen_at": "2026-12-07T09:32:58.949712",
+      "published_at": "2026-12-06T17:05:26",
+      "first_seen_at": "2026-12-07T19:23:03.312886",
       "sub_category_label": "安全Agent"
     }
   ]
