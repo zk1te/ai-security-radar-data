@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T08:41:06+08:00",
+  "updated_at": "2026-12-07T09:41:23+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
     {
       "id": 39490,
@@ -165,29 +165,54 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 39445,
-      "title": "基于 MLIR 的二进制提升工具 Kraftwerk 发布",
-      "original_title": "RT @Blips_and_Chitz: After 15 years of fighting LLVM IR for binary lifting, I built Kraftwerk on MLIR — native (x86-64/ARM), DEX, JS, VM de…",
-      "summary": "作者放弃了使用15年的 LLVM IR，基于 MLIR 构建了 Kraftwerk，支持 x86-64/ARM、DEX、JS 等多种格式的二进制提升。",
+      "id": 39565,
+      "title": "AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构",
+      "original_title": "AI frontier models independently identified mathematical weaknesses in ECDSA P-256 and related public-key systems — not through a software flaw, but through classical cryptanalysis",
+      "summary": "前沿 AI 模型独立发现 ECDSA P-256 密码算法的数学弱点，攻击者可借此从 TLS 握手中恢复私钥，伪造服务身份并突破零信任边界。",
       "primary_category": "AI for Sec",
-      "sub_category": "binary_security",
-      "score_total": 67.6,
+      "sub_category": "vuln_discovery",
+      "score_total": 71.21,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "做二进制分析和 AI 辅助反编译的兄弟得看，MLIR 正在取代 LLVM IR 成为多架构 lifter 的新底座，这工具直接覆盖原生和 VM 字节码，值得拉进工具链测一测。",
+      "recommendation_reason": "若属实，这标志着 AI 在密码分析上的重大突破。安全团队需立刻关注 TRC 分析，评估现有 ECDSA P-256 零信任架构风险。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/viperbjk/status/2129230717812900056",
-      "reader_url": "https://x.com/viperbjk/status/2129230717812900056",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
       "image_url": null,
       "author": {
-        "username": "viperbjk",
-        "name": "Bjoern Kerler",
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
         "avatar_url": null,
-        "followers_count": 3223
+        "followers_count": 1977
       },
-      "published_at": "2026-12-05T15:05:36",
-      "first_seen_at": "2026-12-06T17:19:06.799005",
-      "sub_category_label": "二进制安全"
+      "published_at": "2026-12-05T23:57:29",
+      "first_seen_at": "2026-12-07T01:20:41.267683",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39564,
+      "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
+      "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
+      "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
+      "primary_category": "AI for Sec",
+      "sub_category": "cryptanalysis",
+      "score_total": 70.46,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-05T23:57:25",
+      "first_seen_at": "2026-12-07T01:20:41.267683",
+      "sub_category_label": null
     }
   ]
 }
