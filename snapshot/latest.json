@@ -1,34 +1,9 @@
 {
-  "updated_at": "2026-12-08T06:45:25+08:00",
+  "updated_at": "2026-12-08T07:45:52+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 7,
   "items": [
-    {
-      "id": 39598,
-      "title": "Anthropic 开源 Claude Code 漏洞挖掘 Harness",
-      "original_title": "RT @mirku21: Anthropic open-sourced their autonomous bug-hunting harness for Claude Code  Run it on Claude Fable 5.2, Mythos 5.2, and Opus…",
-      "summary": "Anthropic 开源了专为 Claude Code 设计的自主漏洞挖掘 harness，支持在 Mythos 5.2 等模型上运行。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 83.2,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/soaphornseuo/status/2129492487639294276",
-      "reader_url": "https://x.com/soaphornseuo/status/2129492487639294276",
-      "image_url": null,
-      "author": {
-        "username": "soaphornseuo",
-        "name": "soaphorn seuo",
-        "avatar_url": null,
-        "followers_count": 2488
-      },
-      "published_at": "2026-12-06T08:25:47",
-      "first_seen_at": "2026-12-07T11:21:51.036916",
-      "sub_category_label": "安全Agent"
-    },
     {
       "id": 39646,
       "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
@@ -105,31 +80,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 39602,
-      "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
-      "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
-      "summary": "作者称其基于DeepSeek和swarm架构的漏洞挖掘harness在召回率上已与Astra/Opus/Mythos相当，并预告近期将发布在真实重要代码库上的挖掘成果。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 72.61,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI漏洞挖掘实战派动态。作者展示了通过test-time compute和swarm架构弥补模型能力差距的思路，且即将发布真实代码库漏洞，安全团队应持续关注其进展。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
-      "reader_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
-      "image_url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg",
-      "author": {
-        "username": "0xAsm0d3us",
-        "name": "devansh ⚡️",
-        "avatar_url": null,
-        "followers_count": 17983
-      },
-      "published_at": "2026-12-06T08:59:32",
-      "first_seen_at": "2026-12-07T11:21:51.036916",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 39648,
       "title": "AI审计工具Shinigami以15美元成本挖出多个高危漏洞",
       "original_title": "A VC backed company recently audited this project, and posted on X. I pointed shinigami at the project with $15 budget and ~15min later, it popped multiple high-sev findings.  Disc",
@@ -203,6 +153,31 @@
       "published_at": "2026-12-06T17:05:26",
       "first_seen_at": "2026-12-07T19:23:03.312886",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 39907,
+      "title": "众人狂轰滥炸同一代码：AI漏洞挖掘的内卷与隐患",
+      "original_title": "Seems like a problem when everyone on earth is pointing every model and harness they can get their hands on at the same code.  https://t.co/6cAbc5OKSV",
+      "summary": "有安全研究者指出，当前无数团队将各类大模型和测试工具同时指向同一段代码进行漏洞挖掘，这种趋同现象可能带来新隐患。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 63.21,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和代码审计的团队该看：当所有人都在用同质化 AI 工具扫同一段代码时，避免重复造轮子，需多关注漏洞去重与盲区探索。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2130020866826129777",
+      "reader_url": "https://x.com/HackingLZ/status/2130020866826129777",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-07T19:25:23",
+      "first_seen_at": "2026-12-07T19:39:08.511750",
+      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
