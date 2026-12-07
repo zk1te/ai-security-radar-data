@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:41:23+08:00",
+  "updated_at": "2026-12-07T10:41:28+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -47,26 +47,6 @@
       "author": null,
       "published_at": "2026-12-07T00:07:08",
       "first_seen_at": "2026-12-07T00:10:13.080494",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 39622,
-      "title": "开源红队Agent「Decepticon」热度攀升",
-      "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 73 stars today",
-      "summary": "开源自主红队渗透测试 Agent Decepticon 获得关注，项目主语言为 Python，基于 Langchain 和 Langgraph 构建。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 75.09,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "红队和渗透测试从业者应重点关注，它基于 Langgraph 实现自主化漏洞利用，值得拉取代码评估其真实自动化能力与实战价值。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-06&since=daily",
-      "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-06&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-06T14:34:09",
-      "first_seen_at": "2026-12-06T14:37:16.262650",
       "sub_category_label": "安全Agent"
     },
     {
@@ -213,6 +193,31 @@
       "published_at": "2026-12-05T23:57:25",
       "first_seen_at": "2026-12-07T01:20:41.267683",
       "sub_category_label": null
+    },
+    {
+      "id": 39445,
+      "title": "基于 MLIR 的二进制提升工具 Kraftwerk 发布",
+      "original_title": "RT @Blips_and_Chitz: After 15 years of fighting LLVM IR for binary lifting, I built Kraftwerk on MLIR — native (x86-64/ARM), DEX, JS, VM de…",
+      "summary": "作者放弃了使用15年的 LLVM IR，基于 MLIR 构建了 Kraftwerk，支持 x86-64/ARM、DEX、JS 等多种格式的二进制提升。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 67.6,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做二进制分析和 AI 辅助反编译的兄弟得看，MLIR 正在取代 LLVM IR 成为多架构 lifter 的新底座，这工具直接覆盖原生和 VM 字节码，值得拉进工具链测一测。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/viperbjk/status/2129230717812900056",
+      "reader_url": "https://x.com/viperbjk/status/2129230717812900056",
+      "image_url": null,
+      "author": {
+        "username": "viperbjk",
+        "name": "Bjoern Kerler",
+        "avatar_url": null,
+        "followers_count": 3223
+      },
+      "published_at": "2026-12-05T15:05:36",
+      "first_seen_at": "2026-12-06T17:19:06.799005",
+      "sub_category_label": "二进制安全"
     }
   ]
 }
