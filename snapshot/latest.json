@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T20:12:57+08:00",
+  "updated_at": "2026-12-07T21:43:22+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 10,
+  "item_count": 9,
   "items": [
     {
       "id": 39598,
@@ -75,6 +75,31 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 39831,
+      "title": "AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认",
+      "original_title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed - https://t.co/dH5gz3ydL7 - @OpenAI @AnthropicAI @NSAGov #DigitalSignature #Encryption #Government #C",
+      "summary": "AI模型成功发现互联网密码学中的缺陷，OpenAI和Anthropic已确认该发现，NSA等相关机构参与关注。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 74.17,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI用于密码学漏洞挖掘的标志性事件，证实了大模型在复杂安全任务中的实战价值。漏洞挖掘团队应密切关注大模型在密码学分析方向的演进与落地。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+      "reader_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+      "image_url": "https://pbs.twimg.com/media/HY8CZ_LXUAElq1m.jpg",
+      "author": {
+        "username": "helpnetsecurity",
+        "name": "Help Net Security",
+        "avatar_url": null,
+        "followers_count": 60218
+      },
+      "published_at": "2026-12-07T12:59:40",
+      "first_seen_at": "2026-12-07T13:36:35.964162",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 39602,
       "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
       "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
@@ -98,56 +123,6 @@
       "published_at": "2026-12-06T08:59:32",
       "first_seen_at": "2026-12-07T11:21:51.036916",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39565,
-      "title": "AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构",
-      "original_title": "AI frontier models independently identified mathematical weaknesses in ECDSA P-256 and related public-key systems — not through a software flaw, but through classical cryptanalysis",
-      "summary": "前沿 AI 模型独立发现 ECDSA P-256 密码算法的数学弱点，攻击者可借此从 TLS 握手中恢复私钥，伪造服务身份并突破零信任边界。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 71.21,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "若属实，这标志着 AI 在密码分析上的重大突破。安全团队需立刻关注 TRC 分析，评估现有 ECDSA P-256 零信任架构风险。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
-      "reader_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-05T23:57:29",
-      "first_seen_at": "2026-12-07T01:20:41.267683",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 39564,
-      "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
-      "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
-      "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
-      "primary_category": "AI for Sec",
-      "sub_category": "cryptanalysis",
-      "score_total": 70.46,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
-      "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-05T23:57:25",
-      "first_seen_at": "2026-12-07T01:20:41.267683",
-      "sub_category_label": null
     },
     {
       "id": 39584,
