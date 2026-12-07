@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:12:05+08:00",
+  "updated_at": "2026-12-07T15:42:32+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -90,56 +90,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 39468,
-      "title": "CyberStrikeAI框架实现13分钟全链路自动化入侵",
-      "original_title": "Agentic offensive frameworks like CyberStrikeAI compressed a full intrusion lifecycle — reconnaissance, web shell deployment, and lateral movement across three ISP servers — into 1",
-      "summary": "CyberStrikeAI 等 Agentic 攻击框架在13分钟内完成了侦察、部署 Webshell 和横向移动等完整入侵流程，凸显扁平网络在机器速度攻击前的脆弱性。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 73.46,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "给红蓝队看：自动化攻击框架已实现分钟级全链路入侵，防御方须落实内网分段以减缓机器级横向移动，红队可研究其自动化路径规划能力。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
-      "reader_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-05T17:27:31",
-      "first_seen_at": "2026-12-06T19:19:24.562252",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 39480,
-      "title": "支持 AI 逆向 Agent 的模拟执行框架发布",
-      "original_title": "It was annonced for several months, now here it is: https://t.co/r1WYYioddE  An emulation framework that can be used with AI RE-agents using rpc. Supports pointer-auth and float ex",
-      "summary": "作者发布了一个基于 Unicorn 的模拟执行框架，支持 Pointer-Auth 和浮点扩展，可通过 RPC 与 AI 逆向 Agent 联动，并集成 IDA、Binary Ninja 和 Ghidra。",
-      "primary_category": "AI for Sec",
-      "sub_category": "binary_security",
-      "score_total": 71.85,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做二进制安全和 AI 自动化逆向的兄弟必看。这个框架直接补齐了 AI Agent 与反汇编工具联动时的环境模拟短板，立即下架测试它对复杂指令集的支撑效果。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/viperbjk/status/2129280664423854238",
-      "reader_url": "https://x.com/viperbjk/status/2129280664423854238",
-      "image_url": null,
-      "author": {
-        "username": "viperbjk",
-        "name": "Bjoern Kerler",
-        "avatar_url": null,
-        "followers_count": 3223
-      },
-      "published_at": "2026-12-05T18:24:05",
-      "first_seen_at": "2026-12-06T19:19:24.562252",
-      "sub_category_label": "二进制安全"
-    },
-    {
       "id": 39565,
       "title": "AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构",
       "original_title": "AI frontier models independently identified mathematical weaknesses in ECDSA P-256 and related public-key systems — not through a software flaw, but through classical cryptanalysis",
@@ -190,6 +140,31 @@
       "sub_category_label": null
     },
     {
+      "id": 39584,
+      "title": "用 LLM 狩猎 CVE：走进 0day 机器",
+      "original_title": "RT @Dinosn: Step Inside The 0day Machine - Hunting CVEs with LLMs https://t.co/vV5czD1PaH",
+      "summary": "介绍使用大语言模型（LLM）进行 CVE 漏洞挖掘的自动化方法或工具实践。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 70.44,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "用 LLM 挖 0day 是 AI for Sec 的核心落地场景。安全研究员应关注此类工具的实际效果与能力边界，评估能否接入现有漏洞挖掘工作流。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/soaphornseuo/status/2129448894648197585",
+      "reader_url": "https://x.com/soaphornseuo/status/2129448894648197585",
+      "image_url": null,
+      "author": {
+        "username": "soaphornseuo",
+        "name": "soaphorn seuo",
+        "avatar_url": null,
+        "followers_count": 2488
+      },
+      "published_at": "2026-12-06T05:32:34",
+      "first_seen_at": "2026-12-07T07:21:39.208393",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 39744,
       "title": "国产安全大模型贯通漏洞发现到利用全链路",
       "original_title": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑",
@@ -228,6 +203,26 @@
       "published_at": "2026-12-07T00:00:00",
       "first_seen_at": "2026-12-07T06:44:13.696049",
       "sub_category_label": "模型评测"
+    },
+    {
+      "id": 39763,
+      "title": "小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型",
+      "original_title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "summary": "小米提出 34B 参数自回归模型 Xiaomi-Robotics-U1，支持通过语言指令进行机器人多视图图像编辑与生成，显著提升真实机器人任务的泛化成功率。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 69.15,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "前沿多模态模型结合 VLM-rewarded GRPO 在机器人控制中的落地，展示了视觉理解与强化的新范式。安全团队可关注此类大模型在复杂物理环境中的泛化与对齐表现。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.01730",
+      "reader_url": "https://arxiv.org/pdf/2612.01730",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:44:13.453104",
+      "sub_category_label": "LLM 架构"
     }
   ]
 }
