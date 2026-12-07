@@ -1,0 +1,1242 @@
+{
+  "date": "2026-12-07",
+  "candidate_count": 22,
+  "selected_count": 3,
+  "cover_title": "Anthropic 开源 Claude Code 漏洞挖掘 Harness",
+  "lead_takeaway": "今天主要信号集中在 AI for Sec, AI Tech, AI Tech | Sec for AI，最高优先级条目是「Anthropic 开源 Claude Code 漏洞挖掘 Harness」，建议按分数先处理前三条。",
+  "digest_points": [
+    "01 代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
+    "02 这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。",
+    "03 该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。"
+  ],
+  "judgement": [
+    "01 代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
+    "02 这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。",
+    "03 该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。"
+  ],
+  "top_items": [
+    {
+      "id": 39598,
+      "title": "Anthropic 开源 Claude Code 漏洞挖掘 Harness",
+      "original_title": "RT @mirku21: Anthropic open-sourced their autonomous bug-hunting harness for Claude Code  Run it on Claude Fable 5.2, Mythos 5.2, and Opus…",
+      "summary": "Anthropic 开源了专为 Claude Code 设计的自主漏洞挖掘 harness，支持在 Mythos 5.2 等模型上运行。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 83.2,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/soaphornseuo/status/2129492487639294276",
+      "reader_url": "https://x.com/soaphornseuo/status/2129492487639294276",
+      "image_url": null,
+      "author": {
+        "username": "soaphornseuo",
+        "name": "soaphorn seuo",
+        "avatar_url": null,
+        "followers_count": 2488
+      },
+      "published_at": "2026-12-06T08:25:47",
+      "first_seen_at": "2026-12-07T11:21:51.036916",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 39490,
+      "title": "OpenAI与Anthropic确认未发布AI模型发现互联网密码学弱点",
+      "original_title": "‼️ OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography  Details: https://t.co/OeL1mHuWrT  OpenAI and Anthropic confirmed that researchers at the t",
+      "summary": "OpenAI 和 Anthropic 研究人员在测试未发布 AI 模型时，独立发现了现有互联网密码学底层数学中存在的弱点，目前已报告美国政府但未公开具体算法和发现过程。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 79.15,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/The_Cyber_News/status/2129282109605077288",
+      "reader_url": "https://x.com/The_Cyber_News/status/2129282109605077288",
+      "image_url": "https://pbs.twimg.com/media/HYy6k-SboAApe1m.jpg",
+      "author": {
+        "username": "The_Cyber_News",
+        "name": "Cyber Security News",
+        "avatar_url": null,
+        "followers_count": 73656
+      },
+      "published_at": "2026-12-05T18:29:49",
+      "first_seen_at": "2026-12-06T21:19:47.420808",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39758,
+      "title": "ProgramGen：面向长程编程 Agent 的可扩展环境构建",
+      "original_title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "summary": "论文提出 ProgramGen 管道，将真实代码库转化为包含正向和逆向工程的训练环境，显著提升了编程 Agent 在多个 SWE 评测基准上的表现并已开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 77.25,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.03336",
+      "reader_url": "https://arxiv.org/pdf/2612.03336",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:43:22.958755",
+      "sub_category_label": "Agent 架构"
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 39831,
+      "title": "AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认",
+      "original_title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed - https://t.co/dH5gz3ydL7 - @OpenAI @AnthropicAI @NSAGov #DigitalSignature #Encryption #Government #C",
+      "summary": "AI模型成功发现互联网密码学中的缺陷，OpenAI和Anthropic已确认该发现，NSA等相关机构参与关注。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 74.17,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI用于密码学漏洞挖掘的标志性事件，证实了大模型在复杂安全任务中的实战价值。漏洞挖掘团队应密切关注大模型在密码学分析方向的演进与落地。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+      "reader_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+      "image_url": "https://pbs.twimg.com/media/HY8CZ_LXUAElq1m.jpg",
+      "author": {
+        "username": "helpnetsecurity",
+        "name": "Help Net Security",
+        "avatar_url": null,
+        "followers_count": 60218
+      },
+      "published_at": "2026-12-07T12:59:40",
+      "first_seen_at": "2026-12-07T13:36:35.964162",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39480,
+      "title": "支持 AI 逆向 Agent 的模拟执行框架发布",
+      "original_title": "It was annonced for several months, now here it is: https://t.co/r1WYYioddE  An emulation framework that can be used with AI RE-agents using rpc. Supports pointer-auth and float ex",
+      "summary": "作者发布了一个基于 Unicorn 的模拟执行框架，支持 Pointer-Auth 和浮点扩展，可通过 RPC 与 AI 逆向 Agent 联动，并集成 IDA、Binary Ninja 和 Ghidra。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 71.85,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做二进制安全和 AI 自动化逆向的兄弟必看。这个框架直接补齐了 AI Agent 与反汇编工具联动时的环境模拟短板，立即下架测试它对复杂指令集的支撑效果。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/viperbjk/status/2129280664423854238",
+      "reader_url": "https://x.com/viperbjk/status/2129280664423854238",
+      "image_url": null,
+      "author": {
+        "username": "viperbjk",
+        "name": "Bjoern Kerler",
+        "avatar_url": null,
+        "followers_count": 3223
+      },
+      "published_at": "2026-12-05T18:24:05",
+      "first_seen_at": "2026-12-06T19:19:24.562252",
+      "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 39646,
+      "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
+      "original_title": "Use LLMs for vulnerability research (@ZephrFish)  MCP: https://t.co/MT4LbPOVGU Harness: https://t.co/Boa1uD5BQu  #infosec #llm https://t.co/ENMSouztRc",
+      "summary": "@ZephrFish 在推文中分享了使用大模型进行漏洞研究的工具链，包含 MCP 链接和测试 Harness 代码库。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 71.48,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "直接给出了用 LLM 做漏洞挖掘的 MCP 协议和 Harness 资源，做安全 Agent 和自动化漏洞挖掘的同学可以直接拿去搭原型，避开从零造轮子的坑。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "reader_url": "https://x.com/0xor0ne/status/2129623054800019625",
+      "image_url": "https://pbs.twimg.com/media/HY3w4eyWUAAYpt9.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-06T17:04:37",
+      "first_seen_at": "2026-12-06T17:35:24.876660",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39565,
+      "title": "AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构",
+      "original_title": "AI frontier models independently identified mathematical weaknesses in ECDSA P-256 and related public-key systems — not through a software flaw, but through classical cryptanalysis",
+      "summary": "前沿 AI 模型独立发现 ECDSA P-256 密码算法的数学弱点，攻击者可借此从 TLS 握手中恢复私钥，伪造服务身份并突破零信任边界。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 71.21,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "若属实，这标志着 AI 在密码分析上的重大突破。安全团队需立刻关注 TRC 分析，评估现有 ECDSA P-256 零信任架构风险。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-05T23:57:29",
+      "first_seen_at": "2026-12-07T01:20:41.267683",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39564,
+      "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
+      "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
+      "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
+      "primary_category": "AI for Sec",
+      "sub_category": "cryptanalysis",
+      "score_total": 70.46,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-05T23:57:25",
+      "first_seen_at": "2026-12-07T01:20:41.267683",
+      "sub_category_label": null
+    },
+    {
+      "id": 39584,
+      "title": "用 LLM 狩猎 CVE：走进 0day 机器",
+      "original_title": "RT @Dinosn: Step Inside The 0day Machine - Hunting CVEs with LLMs https://t.co/vV5czD1PaH",
+      "summary": "介绍使用大语言模型（LLM）进行 CVE 漏洞挖掘的自动化方法或工具实践。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 70.44,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "用 LLM 挖 0day 是 AI for Sec 的核心落地场景。安全研究员应关注此类工具的实际效果与能力边界，评估能否接入现有漏洞挖掘工作流。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/soaphornseuo/status/2129448894648197585",
+      "reader_url": "https://x.com/soaphornseuo/status/2129448894648197585",
+      "image_url": null,
+      "author": {
+        "username": "soaphornseuo",
+        "name": "soaphorn seuo",
+        "avatar_url": null,
+        "followers_count": 2488
+      },
+      "published_at": "2026-12-06T05:32:34",
+      "first_seen_at": "2026-12-07T07:21:39.208393",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 39744,
+      "title": "国产安全大模型贯通漏洞发现到利用全链路",
+      "original_title": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑",
+      "summary": "机器之心报道某国产安全大模型在漏洞发现与利用全链路上的能力突破，强调其跨越了从发现到利用的难题。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.65,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "漏洞挖掘与攻防团队值得关注：国产安全大模型在漏洞发现到利用全链路的能力进展值得跟踪对比。但正文缺失，需核实原文是否有具体评测数据和可复现细节。",
+      "source_id": "jiqizhixin-rss",
+      "canonical_url": "https://www.jiqizhixin.com/articles/2026-12-07-6?source=rss",
+      "reader_url": "https://www.jiqizhixin.com/articles/2026-12-07-6?source=rss",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T05:19:00",
+      "first_seen_at": "2026-12-07T05:43:12.493996",
+      "sub_category_label": "漏洞挖掘"
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 39598,
+        "title": "Anthropic 开源 Claude Code 漏洞挖掘 Harness",
+        "original_title": "RT @mirku21: Anthropic open-sourced their autonomous bug-hunting harness for Claude Code  Run it on Claude Fable 5.2, Mythos 5.2, and Opus…",
+        "summary": "Anthropic 开源了专为 Claude Code 设计的自主漏洞挖掘 harness，支持在 Mythos 5.2 等模型上运行。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 83.2,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/soaphornseuo/status/2129492487639294276",
+        "reader_url": "https://x.com/soaphornseuo/status/2129492487639294276",
+        "image_url": null,
+        "author": {
+          "username": "soaphornseuo",
+          "name": "soaphorn seuo",
+          "avatar_url": null,
+          "followers_count": 2488
+        },
+        "published_at": "2026-12-06T08:25:47",
+        "first_seen_at": "2026-12-07T11:21:51.036916",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 39490,
+        "title": "OpenAI与Anthropic确认未发布AI模型发现互联网密码学弱点",
+        "original_title": "‼️ OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography  Details: https://t.co/OeL1mHuWrT  OpenAI and Anthropic confirmed that researchers at the t",
+        "summary": "OpenAI 和 Anthropic 研究人员在测试未发布 AI 模型时，独立发现了现有互联网密码学底层数学中存在的弱点，目前已报告美国政府但未公开具体算法和发现过程。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 79.15,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/The_Cyber_News/status/2129282109605077288",
+        "reader_url": "https://x.com/The_Cyber_News/status/2129282109605077288",
+        "image_url": "https://pbs.twimg.com/media/HYy6k-SboAApe1m.jpg",
+        "author": {
+          "username": "The_Cyber_News",
+          "name": "Cyber Security News",
+          "avatar_url": null,
+          "followers_count": 73656
+        },
+        "published_at": "2026-12-05T18:29:49",
+        "first_seen_at": "2026-12-06T21:19:47.420808",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 39692,
+        "title": "开源自主红队 Agent Decepticon 登上 GitHub Trending",
+        "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 73 stars today",
+        "summary": "基于 LangChain 与 LangGraph 构建的开源自主红队渗透测试 Agent 项目「Decepticon」近期受关注，单日新增 73 颗 star。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 78.14,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "红队和渗透测试从业者值得关注的开源自主红队 Agent 项目，可克隆评估大模型在自动化攻击链和漏洞利用中的实际效果与安全边界。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-07&since=daily",
+        "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-07&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-07T00:07:08",
+        "first_seen_at": "2026-12-07T00:10:13.080494",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 39831,
+        "title": "AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认",
+        "original_title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed - https://t.co/dH5gz3ydL7 - @OpenAI @AnthropicAI @NSAGov #DigitalSignature #Encryption #Government #C",
+        "summary": "AI模型成功发现互联网密码学中的缺陷，OpenAI和Anthropic已确认该发现，NSA等相关机构参与关注。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 74.17,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "AI用于密码学漏洞挖掘的标志性事件，证实了大模型在复杂安全任务中的实战价值。漏洞挖掘团队应密切关注大模型在密码学分析方向的演进与落地。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+        "reader_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+        "image_url": "https://pbs.twimg.com/media/HY8CZ_LXUAElq1m.jpg",
+        "author": {
+          "username": "helpnetsecurity",
+          "name": "Help Net Security",
+          "avatar_url": null,
+          "followers_count": 60218
+        },
+        "published_at": "2026-12-07T12:59:40",
+        "first_seen_at": "2026-12-07T13:36:35.964162",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 39685,
+        "title": "Claude-BugHunter：基于 Claude Code 的漏洞狩猎技能包冲上 GitHub Trending",
+        "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 0 stars today",
+        "summary": "该项目为 Claude Code 提供 85 个安全技能、16 个斜杠命令和 681 个已披露漏洞报告模式，覆盖 24 个核心漏洞类别，支持企业身份与基础设施攻击矩阵，专用于漏洞赏金与外部红队作业。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 73.9,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "红队和漏洞赏金猎人可直接拿来增强 Claude Code 的安全测试能力，681 个真实漏洞报告模式是现成的知识库。值得关注的是它如何将 Claude Code 从通用助手转变为专业安全工具。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-07&since=weekly",
+        "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-07&since=weekly",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-06T04:27:17",
+        "first_seen_at": "2026-12-07T00:08:48.615929",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 39468,
+        "title": "CyberStrikeAI框架实现13分钟全链路自动化入侵",
+        "original_title": "Agentic offensive frameworks like CyberStrikeAI compressed a full intrusion lifecycle — reconnaissance, web shell deployment, and lateral movement across three ISP servers — into 1",
+        "summary": "CyberStrikeAI 等 Agentic 攻击框架在13分钟内完成了侦察、部署 Webshell 和横向移动等完整入侵流程，凸显扁平网络在机器速度攻击前的脆弱性。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 73.46,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "给红蓝队看：自动化攻击框架已实现分钟级全链路入侵，防御方须落实内网分段以减缓机器级横向移动，红队可研究其自动化路径规划能力。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
+        "reader_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
+        "image_url": null,
+        "author": {
+          "username": "aviatrixtrc",
+          "name": "Aviatrix Threat Research Center",
+          "avatar_url": null,
+          "followers_count": 1977
+        },
+        "published_at": "2026-12-05T17:27:31",
+        "first_seen_at": "2026-12-06T19:19:24.562252",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 39602,
+        "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
+        "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
+        "summary": "作者称其基于DeepSeek和swarm架构的漏洞挖掘harness在召回率上已与Astra/Opus/Mythos相当，并预告近期将发布在真实重要代码库上的挖掘成果。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 72.61,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "AI漏洞挖掘实战派动态。作者展示了通过test-time compute和swarm架构弥补模型能力差距的思路，且即将发布真实代码库漏洞，安全团队应持续关注其进展。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+        "reader_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+        "image_url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg",
+        "author": {
+          "username": "0xAsm0d3us",
+          "name": "devansh ⚡️",
+          "avatar_url": null,
+          "followers_count": 17983
+        },
+        "published_at": "2026-12-06T08:59:32",
+        "first_seen_at": "2026-12-07T11:21:51.036916",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 39480,
+        "title": "支持 AI 逆向 Agent 的模拟执行框架发布",
+        "original_title": "It was annonced for several months, now here it is: https://t.co/r1WYYioddE  An emulation framework that can be used with AI RE-agents using rpc. Supports pointer-auth and float ex",
+        "summary": "作者发布了一个基于 Unicorn 的模拟执行框架，支持 Pointer-Auth 和浮点扩展，可通过 RPC 与 AI 逆向 Agent 联动，并集成 IDA、Binary Ninja 和 Ghidra。",
+        "primary_category": "AI for Sec",
+        "sub_category": "binary_security",
+        "score_total": 71.85,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做二进制安全和 AI 自动化逆向的兄弟必看。这个框架直接补齐了 AI Agent 与反汇编工具联动时的环境模拟短板，立即下架测试它对复杂指令集的支撑效果。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/viperbjk/status/2129280664423854238",
+        "reader_url": "https://x.com/viperbjk/status/2129280664423854238",
+        "image_url": null,
+        "author": {
+          "username": "viperbjk",
+          "name": "Bjoern Kerler",
+          "avatar_url": null,
+          "followers_count": 3223
+        },
+        "published_at": "2026-12-05T18:24:05",
+        "first_seen_at": "2026-12-06T19:19:24.562252",
+        "sub_category_label": "二进制安全"
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 39758,
+        "title": "ProgramGen：面向长程编程 Agent 的可扩展环境构建",
+        "original_title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+        "summary": "论文提出 ProgramGen 管道，将真实代码库转化为包含正向和逆向工程的训练环境，显著提升了编程 Agent 在多个 SWE 评测基准上的表现并已开源。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 77.25,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.03336",
+        "reader_url": "https://arxiv.org/pdf/2612.03336",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-07T00:00:00",
+        "first_seen_at": "2026-12-07T06:43:22.958755",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 39764,
+        "title": "ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力",
+        "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "summary": "ORGWorld 提出了包含 56 个模拟公司环境的 Benchmark，测试 AI Agent 执行全天组织工作的可靠性。结果显示，即使是最强的 Claude Fable 5.2 也仅完成 69.6% 的任务，多数模型低于 20%，揭示了当前 Agent 自主执行复杂协作任务的巨大差距。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 69.5,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "如果你计划让 Agent 接管安全运营或自动化任务编排，这份 Benchmark 能帮你校准对 Agent 可靠性的预期，别盲目信任当前模型的多步自主执行能力。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.04464",
+        "reader_url": "https://arxiv.org/pdf/2612.04464",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-07T00:00:00",
+        "first_seen_at": "2026-12-07T06:44:13.696049",
+        "sub_category_label": "模型评测"
+      },
+      {
+        "id": 39763,
+        "title": "小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型",
+        "original_title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+        "summary": "小米提出 34B 参数自回归模型 Xiaomi-Robotics-U1，支持通过语言指令进行机器人多视图图像编辑与生成，显著提升真实机器人任务的泛化成功率。",
+        "primary_category": "AI Tech",
+        "sub_category": "llm_architecture",
+        "score_total": 69.15,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "前沿多模态模型结合 VLM-rewarded GRPO 在机器人控制中的落地，展示了视觉理解与强化的新范式。安全团队可关注此类大模型在复杂物理环境中的泛化与对齐表现。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.01730",
+        "reader_url": "https://arxiv.org/pdf/2612.01730",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-07T00:00:00",
+        "first_seen_at": "2026-12-07T06:44:13.453104",
+        "sub_category_label": "LLM 架构"
+      }
+    ],
+    "AI Tech | Sec for AI": [
+      {
+        "id": 39694,
+        "title": "Anthropic 探讨衡量模型能力以控制前沿发展",
+        "original_title": "HN Hot Discussion: Measuring model capabilities for pacing the frontier",
+        "summary": "Anthropic 发布文章探讨如何通过衡量前沿模型能力来决定发布节奏，涉及能力评估与安全政策的结合。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "model_evaluation",
+        "score_total": 64.65,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "前沿模型能力评估方法的演进直接影响安全团队的测试方向。关注头部厂商的评估动态，可提前预判未来的安全评测基线和潜在风险节点。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50765700&hn_hot_date=2026-12-07",
+        "reader_url": "https://news.ycombinator.com/item?id=50765700&hn_hot_date=2026-12-07",
+        "image_url": null,
+        "author": {
+          "username": "georgehill",
+          "name": "georgehill",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-04T19:32:35",
+        "first_seen_at": "2026-12-07T00:16:14.045320",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 39598,
+            "title": "Anthropic 开源 Claude Code 漏洞挖掘 Harness",
+            "original_title": "RT @mirku21: Anthropic open-sourced their autonomous bug-hunting harness for Claude Code  Run it on Claude Fable 5.2, Mythos 5.2, and Opus…",
+            "summary": "Anthropic 开源了专为 Claude Code 设计的自主漏洞挖掘 harness，支持在 Mythos 5.2 等模型上运行。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 83.2,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/soaphornseuo/status/2129492487639294276",
+            "reader_url": "https://x.com/soaphornseuo/status/2129492487639294276",
+            "image_url": null,
+            "author": {
+              "username": "soaphornseuo",
+              "name": "soaphorn seuo",
+              "avatar_url": null,
+              "followers_count": 2488
+            },
+            "published_at": "2026-12-06T08:25:47",
+            "first_seen_at": "2026-12-07T11:21:51.036916",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 39692,
+            "title": "开源自主红队 Agent Decepticon 登上 GitHub Trending",
+            "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 73 stars today",
+            "summary": "基于 LangChain 与 LangGraph 构建的开源自主红队渗透测试 Agent 项目「Decepticon」近期受关注，单日新增 73 颗 star。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 78.14,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "红队和渗透测试从业者值得关注的开源自主红队 Agent 项目，可克隆评估大模型在自动化攻击链和漏洞利用中的实际效果与安全边界。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-07&since=daily",
+            "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-07&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-07T00:07:08",
+            "first_seen_at": "2026-12-07T00:10:13.080494",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 39685,
+            "title": "Claude-BugHunter：基于 Claude Code 的漏洞狩猎技能包冲上 GitHub Trending",
+            "original_title": "GitHub Trending: elementalsouls/Claude-BugHunter gained 0 stars today",
+            "summary": "该项目为 Claude Code 提供 85 个安全技能、16 个斜杠命令和 681 个已披露漏洞报告模式，覆盖 24 个核心漏洞类别，支持企业身份与基础设施攻击矩阵，专用于漏洞赏金与外部红队作业。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 73.9,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "红队和漏洞赏金猎人可直接拿来增强 Claude Code 的安全测试能力，681 个真实漏洞报告模式是现成的知识库。值得关注的是它如何将 Claude Code 从通用助手转变为专业安全工具。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-07&since=weekly",
+            "reader_url": "https://github.com/elementalsouls/Claude-BugHunter?github_trending_date=2026-12-07&since=weekly",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-06T04:27:17",
+            "first_seen_at": "2026-12-07T00:08:48.615929",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 39468,
+            "title": "CyberStrikeAI框架实现13分钟全链路自动化入侵",
+            "original_title": "Agentic offensive frameworks like CyberStrikeAI compressed a full intrusion lifecycle — reconnaissance, web shell deployment, and lateral movement across three ISP servers — into 1",
+            "summary": "CyberStrikeAI 等 Agentic 攻击框架在13分钟内完成了侦察、部署 Webshell 和横向移动等完整入侵流程，凸显扁平网络在机器速度攻击前的脆弱性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 73.46,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "给红蓝队看：自动化攻击框架已实现分钟级全链路入侵，防御方须落实内网分段以减缓机器级横向移动，红队可研究其自动化路径规划能力。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
+            "reader_url": "https://x.com/aviatrixtrc/status/2129266431472570482",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-05T17:27:31",
+            "first_seen_at": "2026-12-06T19:19:24.562252",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 39719,
+            "title": "AI攻击框架ARTEX实现攻击生命周期全自动压缩至分钟级",
+            "original_title": "ARTEX, an AI-powered attack framework, autonomously compresses the full attack lifecycle—credential spraying, privilege escalation, lateral movement—from days to minutes with minim",
+            "summary": "AI 驱动的攻击框架 ARTEX 可自主完成凭据喷射、提权和横向移动，将攻击周期从数天压缩至数分钟，已被 FBI 关联至供应链攻击与金融机构入侵事件。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 64.21,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "红队和蓝队都该看：攻击方正用 AI 把后渗透周期压到分钟级，传统应急响应恐来不及。建议立即评估现有端点隔离和横向移动阻断策略能否跟上 AI 速度。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2129728209692315906",
+            "reader_url": "https://x.com/aviatrixtrc/status/2129728209692315906",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-07T00:02:28",
+            "first_seen_at": "2026-12-07T00:30:36.024390",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 39793,
+            "title": "AI 缩短漏洞武器化时间，PlexTrac 推 AI 验证 Agent 加速渗透重测",
+            "original_title": "🚨 AI has cut vulnerability weaponization from days to hours. Yet security teams still wait weeks to verify fixes.  @PlexTrac founder Dan DeCloss explains how AI validation agents c",
+            "summary": "AI 使漏洞武器化缩短至数小时，但修复验证仍需数周。PlexTrac 创始人介绍 AI 验证 Agent 如何通过按需人工批准的漏洞测试消除渗透测试重测瓶颈。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 62.4,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "攻防不对称性加剧：攻击侧已用 AI 提速，防御侧必须用 AI validation agents 自动化重测才能跟上节奏。红蓝对抗人员和甲方安全负责人可参考此方向优化渗透测试流程。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2129840751303708967",
+            "reader_url": "https://x.com/TheHackersNews/status/2129840751303708967",
+            "image_url": "https://pbs.twimg.com/media/HY623uJbkAAnH8y.png",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-07T07:29:40",
+            "first_seen_at": "2026-12-07T09:32:58.949712",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 39490,
+            "title": "OpenAI与Anthropic确认未发布AI模型发现互联网密码学弱点",
+            "original_title": "‼️ OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography  Details: https://t.co/OeL1mHuWrT  OpenAI and Anthropic confirmed that researchers at the t",
+            "summary": "OpenAI 和 Anthropic 研究人员在测试未发布 AI 模型时，独立发现了现有互联网密码学底层数学中存在的弱点，目前已报告美国政府但未公开具体算法和发现过程。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 79.15,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/The_Cyber_News/status/2129282109605077288",
+            "reader_url": "https://x.com/The_Cyber_News/status/2129282109605077288",
+            "image_url": "https://pbs.twimg.com/media/HYy6k-SboAApe1m.jpg",
+            "author": {
+              "username": "The_Cyber_News",
+              "name": "Cyber Security News",
+              "avatar_url": null,
+              "followers_count": 73656
+            },
+            "published_at": "2026-12-05T18:29:49",
+            "first_seen_at": "2026-12-06T21:19:47.420808",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39831,
+            "title": "AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认",
+            "original_title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed - https://t.co/dH5gz3ydL7 - @OpenAI @AnthropicAI @NSAGov #DigitalSignature #Encryption #Government #C",
+            "summary": "AI模型成功发现互联网密码学中的缺陷，OpenAI和Anthropic已确认该发现，NSA等相关机构参与关注。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 74.17,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI用于密码学漏洞挖掘的标志性事件，证实了大模型在复杂安全任务中的实战价值。漏洞挖掘团队应密切关注大模型在密码学分析方向的演进与落地。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+            "reader_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
+            "image_url": "https://pbs.twimg.com/media/HY8CZ_LXUAElq1m.jpg",
+            "author": {
+              "username": "helpnetsecurity",
+              "name": "Help Net Security",
+              "avatar_url": null,
+              "followers_count": 60218
+            },
+            "published_at": "2026-12-07T12:59:40",
+            "first_seen_at": "2026-12-07T13:36:35.964162",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39602,
+            "title": "自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现",
+            "original_title": "oh, harness doesn't matter? My harness with deepseek-v4.1-flash is on par with Astra/Opus/Mythos (and even beating them sometimes) on recall % (precision is still an issue, but a m",
+            "summary": "作者称其基于DeepSeek和swarm架构的漏洞挖掘harness在召回率上已与Astra/Opus/Mythos相当，并预告近期将发布在真实重要代码库上的挖掘成果。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 72.61,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI漏洞挖掘实战派动态。作者展示了通过test-time compute和swarm架构弥补模型能力差距的思路，且即将发布真实代码库漏洞，安全团队应持续关注其进展。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+            "reader_url": "https://x.com/0xAsm0d3us/status/2129500981662810256",
+            "image_url": "https://pbs.twimg.com/media/HY2BjowbkAA_86f.jpg",
+            "author": {
+              "username": "0xAsm0d3us",
+              "name": "devansh ⚡️",
+              "avatar_url": null,
+              "followers_count": 17983
+            },
+            "published_at": "2026-12-06T08:59:32",
+            "first_seen_at": "2026-12-07T11:21:51.036916",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39646,
+            "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
+            "original_title": "Use LLMs for vulnerability research (@ZephrFish)  MCP: https://t.co/MT4LbPOVGU Harness: https://t.co/Boa1uD5BQu  #infosec #llm https://t.co/ENMSouztRc",
+            "summary": "@ZephrFish 在推文中分享了使用大模型进行漏洞研究的工具链，包含 MCP 链接和测试 Harness 代码库。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 71.48,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "直接给出了用 LLM 做漏洞挖掘的 MCP 协议和 Harness 资源，做安全 Agent 和自动化漏洞挖掘的同学可以直接拿去搭原型，避开从零造轮子的坑。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2129623054800019625",
+            "reader_url": "https://x.com/0xor0ne/status/2129623054800019625",
+            "image_url": "https://pbs.twimg.com/media/HY3w4eyWUAAYpt9.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-12-06T17:04:37",
+            "first_seen_at": "2026-12-06T17:35:24.876660",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39565,
+            "title": "AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构",
+            "original_title": "AI frontier models independently identified mathematical weaknesses in ECDSA P-256 and related public-key systems — not through a software flaw, but through classical cryptanalysis",
+            "summary": "前沿 AI 模型独立发现 ECDSA P-256 密码算法的数学弱点，攻击者可借此从 TLS 握手中恢复私钥，伪造服务身份并突破零信任边界。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 71.21,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "若属实，这标志着 AI 在密码分析上的重大突破。安全团队需立刻关注 TRC 分析，评估现有 ECDSA P-256 零信任架构风险。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
+            "reader_url": "https://x.com/aviatrixtrc/status/2129364566798635185",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-05T23:57:29",
+            "first_seen_at": "2026-12-07T01:20:41.267683",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39584,
+            "title": "用 LLM 狩猎 CVE：走进 0day 机器",
+            "original_title": "RT @Dinosn: Step Inside The 0day Machine - Hunting CVEs with LLMs https://t.co/vV5czD1PaH",
+            "summary": "介绍使用大语言模型（LLM）进行 CVE 漏洞挖掘的自动化方法或工具实践。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 70.44,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "用 LLM 挖 0day 是 AI for Sec 的核心落地场景。安全研究员应关注此类工具的实际效果与能力边界，评估能否接入现有漏洞挖掘工作流。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/soaphornseuo/status/2129448894648197585",
+            "reader_url": "https://x.com/soaphornseuo/status/2129448894648197585",
+            "image_url": null,
+            "author": {
+              "username": "soaphornseuo",
+              "name": "soaphorn seuo",
+              "avatar_url": null,
+              "followers_count": 2488
+            },
+            "published_at": "2026-12-06T05:32:34",
+            "first_seen_at": "2026-12-07T07:21:39.208393",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39744,
+            "title": "国产安全大模型贯通漏洞发现到利用全链路",
+            "original_title": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑",
+            "summary": "机器之心报道某国产安全大模型在漏洞发现与利用全链路上的能力突破，强调其跨越了从发现到利用的难题。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 69.65,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "漏洞挖掘与攻防团队值得关注：国产安全大模型在漏洞发现到利用全链路的能力进展值得跟踪对比。但正文缺失，需核实原文是否有具体评测数据和可复现细节。",
+            "source_id": "jiqizhixin-rss",
+            "canonical_url": "https://www.jiqizhixin.com/articles/2026-12-07-6?source=rss",
+            "reader_url": "https://www.jiqizhixin.com/articles/2026-12-07-6?source=rss",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-07T05:19:00",
+            "first_seen_at": "2026-12-07T05:43:12.493996",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 39648,
+            "title": "AI审计工具Shinigami以15美元成本挖出多个高危漏洞",
+            "original_title": "A VC backed company recently audited this project, and posted on X. I pointed shinigami at the project with $15 budget and ~15min later, it popped multiple high-sev findings.  Disc",
+            "summary": "安全研究员使用AI工具Shinigami在15分钟内发现了某项目多个高危漏洞，此前该项目已被VC背景的公司审计过，漏洞细节即将披露。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 63.88,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI漏洞挖掘工具成本和效率正在快速下降，15美元就复现甚至超越了专业审计团队的工作。安全团队应密切关注后续披露细节，评估将其引入自身代码审计流程的可行性。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+            "reader_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
+            "image_url": "https://pbs.twimg.com/media/HY38fuCacAA-Lnm.jpg",
+            "author": {
+              "username": "0xAsm0d3us",
+              "name": "devansh ⚡️",
+              "avatar_url": null,
+              "followers_count": 17983
+            },
+            "published_at": "2026-12-06T17:55:25",
+            "first_seen_at": "2026-12-06T18:17:32.173079",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "binary_security": {
+        "label": "二进制安全",
+        "items": [
+          {
+            "id": 39480,
+            "title": "支持 AI 逆向 Agent 的模拟执行框架发布",
+            "original_title": "It was annonced for several months, now here it is: https://t.co/r1WYYioddE  An emulation framework that can be used with AI RE-agents using rpc. Supports pointer-auth and float ex",
+            "summary": "作者发布了一个基于 Unicorn 的模拟执行框架，支持 Pointer-Auth 和浮点扩展，可通过 RPC 与 AI 逆向 Agent 联动，并集成 IDA、Binary Ninja 和 Ghidra。",
+            "primary_category": "AI for Sec",
+            "sub_category": "binary_security",
+            "score_total": 71.85,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做二进制安全和 AI 自动化逆向的兄弟必看。这个框架直接补齐了 AI Agent 与反汇编工具联动时的环境模拟短板，立即下架测试它对复杂指令集的支撑效果。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/viperbjk/status/2129280664423854238",
+            "reader_url": "https://x.com/viperbjk/status/2129280664423854238",
+            "image_url": null,
+            "author": {
+              "username": "viperbjk",
+              "name": "Bjoern Kerler",
+              "avatar_url": null,
+              "followers_count": 3223
+            },
+            "published_at": "2026-12-05T18:24:05",
+            "first_seen_at": "2026-12-06T19:19:24.562252",
+            "sub_category_label": "二进制安全"
+          },
+          {
+            "id": 39445,
+            "title": "基于 MLIR 的二进制提升工具 Kraftwerk 发布",
+            "original_title": "RT @Blips_and_Chitz: After 15 years of fighting LLVM IR for binary lifting, I built Kraftwerk on MLIR — native (x86-64/ARM), DEX, JS, VM de…",
+            "summary": "作者放弃了使用15年的 LLVM IR，基于 MLIR 构建了 Kraftwerk，支持 x86-64/ARM、DEX、JS 等多种格式的二进制提升。",
+            "primary_category": "AI for Sec",
+            "sub_category": "binary_security",
+            "score_total": 67.6,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做二进制分析和 AI 辅助反编译的兄弟得看，MLIR 正在取代 LLVM IR 成为多架构 lifter 的新底座，这工具直接覆盖原生和 VM 字节码，值得拉进工具链测一测。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/viperbjk/status/2129230717812900056",
+            "reader_url": "https://x.com/viperbjk/status/2129230717812900056",
+            "image_url": null,
+            "author": {
+              "username": "viperbjk",
+              "name": "Bjoern Kerler",
+              "avatar_url": null,
+              "followers_count": 3223
+            },
+            "published_at": "2026-12-05T15:05:36",
+            "first_seen_at": "2026-12-06T17:19:06.799005",
+            "sub_category_label": "二进制安全"
+          }
+        ]
+      },
+      "cryptanalysis": {
+        "label": "cryptanalysis",
+        "items": [
+          {
+            "id": 39564,
+            "title": "AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系",
+            "original_title": "AI-assisted cryptanalysis has broken the math underlying ECC P-256 — the algorithm securing most of today's TLS certificates. Anthropic and OpenAI independently confirmed the findi",
+            "summary": "有消息称AI辅助密码分析已破解保护大多数TLS证书的ECC P-256算法，Anthropic和OpenAI已确认该发现，Google Chrome也计划在2027年前停止信任P-256 CA密钥。",
+            "primary_category": "AI for Sec",
+            "sub_category": "cryptanalysis",
+            "score_total": 70.46,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "若属实，将颠覆现有Web与云原生mTLS信任基石。安全团队需高度警惕，评估内部证书依赖并关注抗AI密码学进展。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+            "reader_url": "https://x.com/aviatrixtrc/status/2129364552630362183",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-05T23:57:25",
+            "first_seen_at": "2026-12-07T01:20:41.267683",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "agent_architecture": {
+        "label": "Agent 架构",
+        "items": [
+          {
+            "id": 39758,
+            "title": "ProgramGen：面向长程编程 Agent 的可扩展环境构建",
+            "original_title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+            "summary": "论文提出 ProgramGen 管道，将真实代码库转化为包含正向和逆向工程的训练环境，显著提升了编程 Agent 在多个 SWE 评测基准上的表现并已开源。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 77.25,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.03336",
+            "reader_url": "https://arxiv.org/pdf/2612.03336",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-07T00:00:00",
+            "first_seen_at": "2026-12-07T06:43:22.958755",
+            "sub_category_label": "Agent 架构"
+          }
+        ]
+      },
+      "model_evaluation": {
+        "label": "模型评测",
+        "items": [
+          {
+            "id": 39764,
+            "title": "ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力",
+            "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+            "summary": "ORGWorld 提出了包含 56 个模拟公司环境的 Benchmark，测试 AI Agent 执行全天组织工作的可靠性。结果显示，即使是最强的 Claude Fable 5.2 也仅完成 69.6% 的任务，多数模型低于 20%，揭示了当前 Agent 自主执行复杂协作任务的巨大差距。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 69.5,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "如果你计划让 Agent 接管安全运营或自动化任务编排，这份 Benchmark 能帮你校准对 Agent 可靠性的预期，别盲目信任当前模型的多步自主执行能力。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.04464",
+            "reader_url": "https://arxiv.org/pdf/2612.04464",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-07T00:00:00",
+            "first_seen_at": "2026-12-07T06:44:13.696049",
+            "sub_category_label": "模型评测"
+          }
+        ]
+      },
+      "llm_architecture": {
+        "label": "LLM 架构",
+        "items": [
+          {
+            "id": 39763,
+            "title": "小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型",
+            "original_title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+            "summary": "小米提出 34B 参数自回归模型 Xiaomi-Robotics-U1，支持通过语言指令进行机器人多视图图像编辑与生成，显著提升真实机器人任务的泛化成功率。",
+            "primary_category": "AI Tech",
+            "sub_category": "llm_architecture",
+            "score_total": 69.15,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "前沿多模态模型结合 VLM-rewarded GRPO 在机器人控制中的落地，展示了视觉理解与强化的新范式。安全团队可关注此类大模型在复杂物理环境中的泛化与对齐表现。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.01730",
+            "reader_url": "https://arxiv.org/pdf/2612.01730",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-07T00:00:00",
+            "first_seen_at": "2026-12-07T06:44:13.453104",
+            "sub_category_label": "LLM 架构"
+          }
+        ]
+      }
+    },
+    "AI Tech | Sec for AI": {
+      "model_evaluation": {
+        "label": "model_evaluation",
+        "items": [
+          {
+            "id": 39694,
+            "title": "Anthropic 探讨衡量模型能力以控制前沿发展",
+            "original_title": "HN Hot Discussion: Measuring model capabilities for pacing the frontier",
+            "summary": "Anthropic 发布文章探讨如何通过衡量前沿模型能力来决定发布节奏，涉及能力评估与安全政策的结合。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "model_evaluation",
+            "score_total": 64.65,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "前沿模型能力评估方法的演进直接影响安全团队的测试方向。关注头部厂商的评估动态，可提前预判未来的安全评测基线和潜在风险节点。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50765700&hn_hot_date=2026-12-07",
+            "reader_url": "https://news.ycombinator.com/item?id=50765700&hn_hot_date=2026-12-07",
+            "image_url": null,
+            "author": {
+              "username": "georgehill",
+              "name": "georgehill",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-04T19:32:35",
+            "first_seen_at": "2026-12-07T00:16:14.045320",
+            "sub_category_label": null
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 39758,
+      "title": "ProgramGen：面向长程编程 Agent 的可扩展环境构建",
+      "original_title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "summary": "论文提出 ProgramGen 管道，将真实代码库转化为包含正向和逆向工程的训练环境，显著提升了编程 Agent 在多个 SWE 评测基准上的表现并已开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 77.25,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.03336",
+      "reader_url": "https://arxiv.org/pdf/2612.03336",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:43:22.958755",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 39764,
+      "title": "ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力",
+      "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "ORGWorld 提出了包含 56 个模拟公司环境的 Benchmark，测试 AI Agent 执行全天组织工作的可靠性。结果显示，即使是最强的 Claude Fable 5.2 也仅完成 69.6% 的任务，多数模型低于 20%，揭示了当前 Agent 自主执行复杂协作任务的巨大差距。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 69.5,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "如果你计划让 Agent 接管安全运营或自动化任务编排，这份 Benchmark 能帮你校准对 Agent 可靠性的预期，别盲目信任当前模型的多步自主执行能力。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.04464",
+      "reader_url": "https://arxiv.org/pdf/2612.04464",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:44:13.696049",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 39763,
+      "title": "小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型",
+      "original_title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "summary": "小米提出 34B 参数自回归模型 Xiaomi-Robotics-U1，支持通过语言指令进行机器人多视图图像编辑与生成，显著提升真实机器人任务的泛化成功率。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 69.15,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "前沿多模态模型结合 VLM-rewarded GRPO 在机器人控制中的落地，展示了视觉理解与强化的新范式。安全团队可关注此类大模型在复杂物理环境中的泛化与对齐表现。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.01730",
+      "reader_url": "https://arxiv.org/pdf/2612.01730",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-07T00:00:00",
+      "first_seen_at": "2026-12-07T06:44:13.453104",
+      "sub_category_label": "LLM 架构"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 22,
+    "highlight_count": 1,
+    "paper_count": 3,
+    "source_count": 5,
+    "top_score": 83,
+    "category_count": {
+      "AI for Sec": 18,
+      "AI Tech": 3,
+      "AI Tech | Sec for AI": 1
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 6
+        },
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 9
+        },
+        "binary_security": {
+          "label": "二进制安全",
+          "count": 2
+        },
+        "cryptanalysis": {
+          "label": "cryptanalysis",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "agent_architecture": {
+          "label": "Agent 架构",
+          "count": 1
+        },
+        "model_evaluation": {
+          "label": "模型评测",
+          "count": 1
+        },
+        "llm_architecture": {
+          "label": "LLM 架构",
+          "count": 1
+        }
+      },
+      "AI Tech | Sec for AI": {
+        "model_evaluation": {
+          "label": "model_evaluation",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "把训练数据来源、LoRA/adapter 入库扫描列为今天的检查项。",
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 18,
+      "top_score": 83,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 3,
+      "top_score": 77,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "今天的主线集中在 AI for Sec, AI Tech, AI Tech | Sec for AI。最高优先级条目是「Anthropic 开源 Claude Code 漏洞挖掘 Harness」。如果团队正在接入外部模型、微调适配器或 Agent 工具，这类信号应该进入本周的安全评审，而不是只当论文新闻看。",
+  "method_note": "按北京时间 2026-12-07 的系统入库窗口筛选，从 22 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "github-ai-security",
+    "hn-ai-tech",
+    "huggingface-daily-papers",
+    "jiqizhixin-rss",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# Anthropic 开源 Claude Code 漏洞挖掘 Harness\n\n顶部图：未生成\n\n## 今日概览\n- 今天主要信号集中在 AI for Sec, AI Tech, AI Tech | Sec for AI，最高优先级条目是「Anthropic 开源 Claude Code 漏洞挖掘 Harness」，建议按分数先处理前三条。\n- 01 代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。\n- 02 这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。\n- 03 该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。\n\n## 今日行动\n- 把训练数据来源、LoRA/adapter 入库扫描列为今天的检查项。\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **Anthropic 开源 Claude Code 漏洞挖掘 Harness**：代码审计和漏洞挖掘从业者必看。开源 harness 可直接测试前沿大模型的实战找洞能力，评估将其接入安全工具链的可行性。 来源：x-manual-ai-security\n- **OpenAI与Anthropic确认未发布AI模型发现互联网密码学弱点**：这是 AI 模型在高级密码分析领域取得实质性突破的重要信号。安全团队应密切关注后续披露细节，评估 AI 辅助破解对现有加密体系的长期威胁。 来源：x-manual-ai-security\n- **ProgramGen：面向长程编程 Agent 的可扩展环境构建**：该研究开源了大量轨迹和评测环境，对于需要训练或微调代码修复 Agent 的安全团队极具参考价值，可直接复用其环境验证安全相关任务。 来源：huggingface-daily-papers\n\n## 也值得关注\n- AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认（74.17）\n- 支持 AI 逆向 Agent 的模拟执行框架发布（71.85）\n- @ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness（71.48）\n- AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构（71.21）\n- AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系（70.46）\n- 用 LLM 狩猎 CVE：走进 0day 机器（70.44）\n\n## AI for Sec\n\n### 安全Agent\n- Anthropic 开源 Claude Code 漏洞挖掘 Harness（83.2）\n- 开源自主红队 Agent Decepticon 登上 GitHub Trending（78.14）\n- Claude-BugHunter：基于 Claude Code 的漏洞狩猎技能包冲上 GitHub Trending（73.9）\n- CyberStrikeAI框架实现13分钟全链路自动化入侵（73.46）\n- AI攻击框架ARTEX实现攻击生命周期全自动压缩至分钟级（64.21）\n\n### 漏洞挖掘\n- OpenAI与Anthropic确认未发布AI模型发现互联网密码学弱点（79.15）\n- AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认（74.17）\n- 自研swarm系统召回率比肩Mythos，预告真实代码库漏洞发现（72.61）\n- @ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness（71.48）\n- AI 模型发现 ECDSA P-256 数学弱点，威胁零信任架构（71.21）\n\n### 二进制安全\n- 支持 AI 逆向 Agent 的模拟执行框架发布（71.85）\n- 基于 MLIR 的二进制提升工具 Kraftwerk 发布（67.6）\n\n### cryptanalysis\n- AI辅助密码分析宣称破解ECC P-256，或危及TLS信任体系（70.46）\n\n## AI Tech\n\n### Agent 架构\n- ProgramGen：面向长程编程 Agent 的可扩展环境构建（77.25）\n\n### 模型评测\n- ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力（69.5）\n\n### LLM 架构\n- 小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型（69.15）\n\n## 今日论文\n- ProgramGen：面向长程编程 Agent 的可扩展环境构建\n- ORGWorld：评测 AI Agent 在模拟公司环境中的协作能力\n- 小米发布 Xiaomi-Robotics-U1 具身智能多视图编辑模型\n\n## 今日观察\n今天的主线集中在 AI for Sec, AI Tech, AI Tech | Sec for AI。最高优先级条目是「Anthropic 开源 Claude Code 漏洞挖掘 Harness」。如果团队正在接入外部模型、微调适配器或 Agent 工具，这类信号应该进入本周的安全评审，而不是只当论文新闻看。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-07 的系统入库窗口筛选，从 22 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-08T00:00:12+08:00"
+}
