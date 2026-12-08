@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:17:01+08:00",
+  "updated_at": "2026-12-08T17:17:09+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -22,6 +22,26 @@
       "author": null,
       "published_at": "2026-12-07T20:41:45",
       "first_seen_at": "2026-12-08T00:44:42.447892",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40248,
+      "title": "phone-harness：让 AI Agent 直接操控真机的自动化工具",
+      "original_title": "推荐一款手机自动化神器：phone-harness",
+      "summary": "phone-harness 是一款开源手机自动化工具，通过截屏和 OCR/adb 将真机屏幕交由 Claude Code 等 Agent 控制，无需越狱或装客户端即可完成复杂移动端操作。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 77.55,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "安全团队做端上验证、验证码处理或 Push 测试时可借鉴此思路。它免去了给 App 埋点和装测试客户端的改造，直接用 Agent 操作原生真机，是一个理想的安全自动化 Agent 底座。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7714226668316803122",
+      "reader_url": "https://juejin.cn/post/7714226668316803122",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-02T00:47:39",
+      "first_seen_at": "2026-12-08T09:06:25.469070",
       "sub_category_label": "安全Agent"
     },
     {
@@ -212,31 +232,6 @@
       "published_at": "2026-12-07T23:57:32",
       "first_seen_at": "2026-12-08T01:17:02.354060",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40182,
-      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
-      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
-      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 62.96,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-08T00:13:45",
-      "first_seen_at": "2026-12-08T01:18:34.829817",
-      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
