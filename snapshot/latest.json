@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-09T05:19:39+08:00",
+  "updated_at": "2026-12-09T05:49:53+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
   "items": [
+    {
+      "id": 40537,
+      "title": "OpenAI 用 Codex 协调漏洞响应与防御测试",
+      "original_title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "OpenAI 分享其使用 Codex 模型协调漏洞响应、评估产品风险并在补丁发布前测试防御措施的实践。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 80.3,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。",
+      "source_id": "openai-news",
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "reader_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T18:00:00",
+      "first_seen_at": "2026-12-08T21:28:28.377435",
+      "sub_category_label": "安全Agent"
+    },
     {
       "id": 39831,
       "title": "AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认",
@@ -178,31 +198,6 @@
       "published_at": "2026-12-08T08:58:53",
       "first_seen_at": "2026-12-08T10:04:50.651645",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40271,
-      "title": "AI漏洞发现在Windows构建管线中的应用",
-      "original_title": "AI vulnerability discovery runs inside the Windows build pipeline - https://t.co/VCXf5rNqIX - @MSFTResearch @UCSanDiego #CyberSecurity #InfoSec #AI #Microsoft #VulnerabilityManagem",
-      "summary": "微软研究院与UCSD展示了在Windows构建管线中运行AI漏洞发现，表明AI辅助漏洞挖掘已进入产业级软件交付流程。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 65.72,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "关注AI安全工具产业落地的团队必看。这是AI漏洞挖掘从实验室走向大型工程流水线的关键信号，可据此评估在CI/CD中集成的可行性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/helpnetsecurity/status/2130240986957943063",
-      "reader_url": "https://x.com/helpnetsecurity/status/2130240986957943063",
-      "image_url": "https://pbs.twimg.com/media/HY_6qdgXoAAKYbH.jpg",
-      "author": {
-        "username": "helpnetsecurity",
-        "name": "Help Net Security",
-        "avatar_url": null,
-        "followers_count": 60218
-      },
-      "published_at": "2026-12-08T10:00:03",
-      "first_seen_at": "2026-12-08T10:38:13.492756",
-      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
