@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T08:45:57+08:00",
+  "updated_at": "2026-12-08T09:46:10+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
     {
       "id": 40146,
@@ -70,31 +70,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 39831,
-      "title": "AI模型发现互联网密码学缺陷，OpenAI与Anthropic确认",
-      "original_title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed - https://t.co/dH5gz3ydL7 - @OpenAI @AnthropicAI @NSAGov #DigitalSignature #Encryption #Government #C",
-      "summary": "AI模型成功发现互联网密码学中的缺陷，OpenAI和Anthropic已确认该发现，NSA等相关机构参与关注。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 74.17,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI用于密码学漏洞挖掘的标志性事件，证实了大模型在复杂安全任务中的实战价值。漏洞挖掘团队应密切关注大模型在密码学分析方向的演进与落地。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
-      "reader_url": "https://x.com/helpnetsecurity/status/2129923799424364956",
-      "image_url": "https://pbs.twimg.com/media/HY8CZ_LXUAElq1m.jpg",
-      "author": {
-        "username": "helpnetsecurity",
-        "name": "Help Net Security",
-        "avatar_url": null,
-        "followers_count": 60218
-      },
-      "published_at": "2026-12-07T12:59:40",
-      "first_seen_at": "2026-12-07T13:36:35.964162",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 39936,
       "title": "发布安全 Agent 运营实践：实现告警分诊与漏洞补丁",
       "original_title": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.  Agents now perform nearly all our security operations work, with human approval en",
@@ -117,6 +92,56 @@
       },
       "published_at": "2026-12-07T21:37:58",
       "first_seen_at": "2026-12-07T22:22:49.082663",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 39719,
+      "title": "AI攻击框架ARTEX实现攻击生命周期全自动压缩至分钟级",
+      "original_title": "ARTEX, an AI-powered attack framework, autonomously compresses the full attack lifecycle—credential spraying, privilege escalation, lateral movement—from days to minutes with minim",
+      "summary": "AI 驱动的攻击框架 ARTEX 可自主完成凭据喷射、提权和横向移动，将攻击周期从数天压缩至数分钟，已被 FBI 关联至供应链攻击与金融机构入侵事件。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 71.71,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "红队和蓝队都该看：攻击方正用 AI 把后渗透周期压到分钟级，传统应急响应恐来不及。建议立即评估现有端点隔离和横向移动阻断策略能否跟上 AI 速度。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129728209692315906",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129728209692315906",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-07T00:02:28",
+      "first_seen_at": "2026-12-08T01:23:31.306379",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 39718,
+      "title": "AI攻击框架ARTEX将完整入侵链压缩至分钟级",
+      "original_title": "AI-driven attackers compressed the full compromise lifecycle—recon to exfiltration—into minutes. The ARTEX framework autonomously escalated privileges via shared root containers, p",
+      "summary": "ARTEX框架利用AI自主完成从侦察到数据窃取的完整攻击生命周期，通过共享root容器提权和API滥用横移，在数分钟内建立加密C2通道。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 70.96,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "红队和云安全团队必看。AI自动化攻击链已压缩到分钟级，传统应急响应时间窗口失效，防御侧需立刻检查云环境的工作负载隔离和出站流量管控。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2129726957235372390",
+      "reader_url": "https://x.com/aviatrixtrc/status/2129726957235372390",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-06T23:57:29",
+      "first_seen_at": "2026-12-08T01:23:31.306379",
       "sub_category_label": "安全Agent"
     },
     {
