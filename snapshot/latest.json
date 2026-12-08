@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:16:43+08:00",
+  "updated_at": "2026-12-08T15:46:55+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -43,31 +43,6 @@
       "published_at": "2026-12-07T04:31:43",
       "first_seen_at": "2026-12-08T00:43:06.783226",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 39646,
-      "title": "@ZephrFish 分享用 LLM 做漏洞研究的 MCP 与 Harness",
-      "original_title": "Use LLMs for vulnerability research (@ZephrFish)  MCP: https://t.co/MT4LbPOVGU Harness: https://t.co/Boa1uD5BQu  #infosec #llm https://t.co/ENMSouztRc",
-      "summary": "@ZephrFish 在推文中分享了使用大模型进行漏洞研究的工具链，包含 MCP 链接和测试 Harness 代码库。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 75.98,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "直接给出了用 LLM 做漏洞挖掘的 MCP 协议和 Harness 资源，做安全 Agent 和自动化漏洞挖掘的同学可以直接拿去搭原型，避开从零造轮子的坑。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xor0ne/status/2129623054800019625",
-      "reader_url": "https://x.com/0xor0ne/status/2129623054800019625",
-      "image_url": "https://pbs.twimg.com/media/HY3w4eyWUAAYpt9.jpg",
-      "author": {
-        "username": "0xor0ne",
-        "name": "0xor0ne",
-        "avatar_url": null,
-        "followers_count": 93861
-      },
-      "published_at": "2026-12-06T17:04:37",
-      "first_seen_at": "2026-12-07T19:23:03.312886",
-      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 39936,
@@ -165,31 +140,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 39648,
-      "title": "AI审计工具Shinigami以15美元成本挖出多个高危漏洞",
-      "original_title": "A VC backed company recently audited this project, and posted on X. I pointed shinigami at the project with $15 budget and ~15min later, it popped multiple high-sev findings.  Disc",
-      "summary": "安全研究员使用AI工具Shinigami在15分钟内发现了某项目多个高危漏洞，此前该项目已被VC背景的公司审计过，漏洞细节即将披露。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 70.63,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI漏洞挖掘工具成本和效率正在快速下降，15美元就复现甚至超越了专业审计团队的工作。安全团队应密切关注后续披露细节，评估将其引入自身代码审计流程的可行性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
-      "reader_url": "https://x.com/0xAsm0d3us/status/2129635838426587154",
-      "image_url": "https://pbs.twimg.com/media/HY38fuCacAA-Lnm.jpg",
-      "author": {
-        "username": "0xAsm0d3us",
-        "name": "devansh ⚡️",
-        "avatar_url": null,
-        "followers_count": 17983
-      },
-      "published_at": "2026-12-06T17:55:25",
-      "first_seen_at": "2026-12-07T19:23:03.312886",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 40127,
       "title": "Anthropic 与 OpenAI 联合发布密码学最新进展声明",
       "original_title": "HN Hot Discussion: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -212,6 +162,56 @@
       "published_at": "2026-12-05T17:22:31",
       "first_seen_at": "2026-12-08T00:41:43.557971",
       "sub_category_label": null
+    },
+    {
+      "id": 39733,
+      "title": "项目方不堪 Xbow AI 海量报告骚扰，宣布停止奖励",
+      "original_title": "a program has got so fed up of Xbow bombarding them with tons of support cases that they decided to stop rewarding them #bugbounty to them 👀  Fair?",
+      "summary": "某 Bug Bounty 项目因 AI 安全公司 Xbow 提交大量报告而不胜其烦，决定停止对其奖励，引发关于 AI 自动化漏洞挖掘质量的讨论。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 63.74,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI for Sec 从业者必看：AI 漏洞挖掘 Agent 不只是技术问题，更是运营问题。工具产出的海量噪音会直接导致甲方反感并拉黑，做安全 Agent 必须平衡自动化速度与报告质量。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/payloadartist/status/2129785366832128079",
+      "reader_url": "https://x.com/payloadartist/status/2129785366832128079",
+      "image_url": null,
+      "author": {
+        "username": "payloadartist",
+        "name": "payloadartist",
+        "avatar_url": null,
+        "followers_count": 46166
+      },
+      "published_at": "2026-12-07T03:49:35",
+      "first_seen_at": "2026-12-08T05:23:50.931597",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40174,
+      "title": "LLM引导攻击者利用Apereo CAS SpEL注入漏洞窃取大量凭证",
+      "original_title": "An LLM-guided attacker exploited a SpEL injection flaw in Apereo CAS — no credentials required — and drained ~9,000 TOTP seeds, Kerberos keytabs, and SAML signing keys across three",
+      "summary": "攻击者利用大模型引导，无需凭证即利用 Apereo CAS 的 SpEL 注入漏洞，在不到一周内攻破三家企业的约9000个 TOTP 种子、Kerberos 密钥和 SAML 签名密钥。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 63.46,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这是一个罕见的在野利用 LLM 引导攻击的真实案例。安全团队应关注 LLM 如何加速攻击链演进，并检查 Apereo CAS 的 SpEL 注入漏洞及内网横向移动防御。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130089356270477591",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130089356270477591",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-07T23:57:32",
+      "first_seen_at": "2026-12-08T01:17:02.354060",
+      "sub_category_label": "安全Agent"
     }
   ]
 }
