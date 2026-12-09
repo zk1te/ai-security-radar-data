@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T07:50:18+08:00",
+  "updated_at": "2026-12-09T08:20:22+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 9,
+  "item_count": 10,
   "items": [
     {
       "id": 40537,
@@ -22,6 +22,26 @@
       "author": null,
       "published_at": "2026-12-08T18:00:00",
       "first_seen_at": "2026-12-08T21:28:28.377435",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40584,
+      "title": "Decepticon：BitterSecurity开源红队自主黑客代理登顶GitHub Trending",
+      "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 714 stars today",
+      "summary": "名为 Decepticon 的自主红队黑客代理在 GitHub Trending 日榜获得超 700 星，该项目由 BitterSecurity 开源，当前星标总数接近万。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 80.18,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "红队和渗透测试人员需重点关注。Decepticon 作为自主红队代理近期在 GitHub 爆发式增长，建议立即克隆源码评估其自动化攻击能力与检测规避机制。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
+      "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T00:07:34.595549",
+      "first_seen_at": "2026-12-09T00:09:43.099394",
       "sub_category_label": "安全Agent"
     },
     {
@@ -160,6 +180,26 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 40587,
+      "title": "OpenCLI：为 AI Agent 提供登录态浏览器自动化工具",
+      "original_title": "GitHub Trending: jackwener/OpenCLI gained 575 stars today",
+      "summary": "OpenCLI 可将任意网站转为 CLI，让 Claude Code 等 AI Agent 自动化操作已登录的 Chrome 浏览器，内置 170+ 站点适配器与浏览器原语。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 71.2,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "AI 自动操作登录态浏览器是 Agent 安全的核心风险点，安全团队可借此评估 Agent 浏览器操作能力和潜在凭据泄露风险，并关注相应的隔离与防御策略。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
+      "reader_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T00:07:34.921305",
+      "first_seen_at": "2026-12-09T00:10:53.570164",
+      "sub_category_label": null
+    },
+    {
       "id": 40531,
       "title": "Agent Harness 工程实战：从缓存省钱到提示注入纵深防御",
       "original_title": "当 Harness 标准化后，工程师还剩什么？",
@@ -177,26 +217,6 @@
       "author": null,
       "published_at": "2026-12-03T13:32:24",
       "first_seen_at": "2026-12-08T21:10:12.164103",
-      "sub_category_label": null
-    },
-    {
-      "id": 40170,
-      "title": "去相关测试揭示大模型内省假象与提示注入影响",
-      "original_title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-      "summary": "研究通过去相关测试和因果消融发现，语言模型在标准训练下能准确报告内部状态，但当输入冲突时表现崩溃，表明高准确率不代表真正的内省能力；而在面向安全的提示注入实验中观察到特定因果效应。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "model_security",
-      "score_total": 70.05,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "对研究模型可解释性和提示注入防御的人员有高参考价值。文章提出的去相关干预和因果消融方法，可作为检验大模型安全对齐与状态报告真实性的有效测试手段。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.07921",
-      "reader_url": "https://arxiv.org/pdf/2612.07921",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-07T05:00:00",
-      "first_seen_at": "2026-12-08T15:30:07.934697",
       "sub_category_label": null
     }
   ]
