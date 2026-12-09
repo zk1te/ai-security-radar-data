@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:55:43+08:00",
+  "updated_at": "2026-12-09T21:25:49+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -80,30 +80,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 40613,
-      "title": "学者批评限制 LLM 用于密码学研究的做法",
-      "original_title": "HN Hot Discussion: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "密歇根大学学者发文呼吁不应限制大模型在密码学研究中的使用，该观点在 Hacker News 引发热议。",
-      "primary_category": "AI for Sec | AI Tech",
-      "sub_category": "cryptography_research",
-      "score_total": 73.42,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全团队应关注此讨论，了解大模型在密码学等高门槛研究领域面临的合规阻力与社区态度，这反映了 AI 辅助安全研究的可行性边界。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
-      "reader_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
-      "image_url": null,
-      "author": {
-        "username": "tptacek",
-        "name": "tptacek",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-08T19:57:30",
-      "first_seen_at": "2026-12-09T01:22:51.575797",
-      "sub_category_label": null
-    },
-    {
       "id": 40682,
       "title": "Codex 辅助发现 .NET Framework 严重漏洞并获微软修复",
       "original_title": "RT @OpenAI: Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Day…",
@@ -179,31 +155,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 40182,
-      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
-      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
-      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.71,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-08T00:13:45",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 40175,
       "title": "AI 驱动的入侵框架 ARTEX 将完整攻击链压缩至 3 小时内",
       "original_title": "AI-powered intrusion frameworks like ARTEX are compressing the full kill chain—from Exchange zero-day exploitation to privileged cloud exfiltration—into under three hours. Stolen I",
@@ -229,6 +180,31 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 40182,
+      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
+      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
+      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.71,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-08T00:13:45",
+      "first_seen_at": "2026-12-09T01:26:55.097232",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 40743,
       "title": "Shinigami 漏洞挖掘系统测试：DeepSeek 达成 8/8 漏洞发现",
       "original_title": "some shinigami wins from this week, finding vulnerabilities in an already audited code.   - Astra (max) found 4/8  - Sol 5.6 (max) found 3/8 - shinigami with deepseek-v4.1-flash fo",
@@ -252,6 +228,26 @@
       "published_at": "2026-12-09T11:23:59",
       "first_seen_at": "2026-12-09T12:53:21.654375",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 40725,
+      "title": "ECOS：探索校准的在线策略自蒸馏方法",
+      "original_title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "summary": "提出 ECOS 方法解决 on-policy 自蒸馏训练中因奖励外推导致的不稳定问题，通过重新校准目标对生成熵的影响，避免模型输出退化崩溃。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 66.25,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "针对 LLM 蒸馏训练不稳定的修复方案，对理解大模型底层能力演进和训练稳定性有参考价值，值得 AI 安全团队跟踪基础模型训练方法的改进。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.09310",
+      "reader_url": "https://arxiv.org/pdf/2612.09310",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T00:00:00",
+      "first_seen_at": "2026-12-09T11:21:23.908376",
+      "sub_category_label": "LLM 架构"
     }
   ]
 }
