@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:52:55+08:00",
+  "updated_at": "2026-12-09T15:53:13+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -164,6 +164,31 @@
       "sub_category_label": null
     },
     {
+      "id": 40682,
+      "title": "Codex 辅助发现 .NET Framework 严重漏洞并获微软修复",
+      "original_title": "RT @OpenAI: Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Day…",
+      "summary": "OpenAI 官方宣布，研究员 SLCyberSec 使用 Codex 发现了 .NET Framework 上的一个严重漏洞，微软已发布补丁修复。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 72.87,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这是 OpenAI 主动放出来的真实世界 AI 辅助漏洞挖掘案例，不是演示也不是刷榜。AI for Sec 团队该立刻看：LLM 已经能挖到厂商级高危漏洞，是时候评估把 Codex 纳入代码审计和漏洞发现流程了。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/ITSecurityguard/status/2130566353157607516",
+      "reader_url": "https://x.com/ITSecurityguard/status/2130566353157607516",
+      "image_url": null,
+      "author": {
+        "username": "ITSecurityguard",
+        "name": "Patrik Grobshäuser",
+        "avatar_url": null,
+        "followers_count": 31778
+      },
+      "published_at": "2026-12-09T07:32:57",
+      "first_seen_at": "2026-12-09T07:48:03.062182",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 40587,
       "title": "OpenCLI：为 AI Agent 提供登录态浏览器自动化工具",
       "original_title": "GitHub Trending: jackwener/OpenCLI gained 575 stars today",
@@ -207,26 +232,6 @@
       "published_at": "2026-12-07T23:57:32",
       "first_seen_at": "2026-12-09T01:26:55.097232",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40531,
-      "title": "Agent Harness 工程实战：从缓存省钱到提示注入纵深防御",
-      "original_title": "当 Harness 标准化后，工程师还剩什么？",
-      "summary": "文章以 Terminal Bench 2.0 真实数据切入，系统拆解 Agent 生产化中的四类核心决策——成本、正确性、权限安全、长期记忆，给出前缀缓存优化、工具契约设计、三层提示注入纵深防御和记忆投毒防护的具体工程方案。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security | agent_architecture",
-      "score_total": 70.1,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做安全 Agent 或准备把 Agent 推上生产的人必看。提示注入的三层纵深（隔离标签→命令分级审批→沙盒硬边界）、凭据 Vault Proxy 脱敏、记忆投毒来源标记这几块，都是能直接落进代码的红线设计，不是空谈。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7715045210581221416",
-      "reader_url": "https://juejin.cn/post/7715045210581221416",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-03T13:32:24",
-      "first_seen_at": "2026-12-08T21:10:12.164103",
-      "sub_category_label": null
     }
   ]
 }
