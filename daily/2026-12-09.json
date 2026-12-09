@@ -1,0 +1,1476 @@
+{
+  "date": "2026-12-09",
+  "candidate_count": 23,
+  "selected_count": 3,
+  "cover_title": "PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架",
+  "lead_takeaway": "今天主要信号集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, Sec for AI | AI Tech, AI for Sec | AI Tech，最高优先级条目是「PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架」，建议按分数先处理前三条。",
+  "digest_points": [
+    "01 针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。",
+    "02 这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。",
+    "03 OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。"
+  ],
+  "judgement": [
+    "01 针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。",
+    "02 这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。",
+    "03 OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。"
+  ],
+  "top_items": [
+    {
+      "id": 40310,
+      "title": "PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架",
+      "original_title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+      "summary": "PDFxRay 结合 PDF 特征提取与 RAG 增强大模型推理，在医疗场景下实现可解释的恶意 PDF 检测，准确率达 90% 且零误报。",
+      "primary_category": "AI for Sec",
+      "sub_category": "malware_detection",
+      "score_total": 83.65,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.08589",
+      "reader_url": "https://arxiv.org/pdf/2612.08589",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "恶意软件与威胁检测"
+    },
+    {
+      "id": 40639,
+      "title": "OpenAI Codex 与 Daybreak 模型发现 .NET Framework 重大漏洞并协助微软修复",
+      "original_title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response. ",
+      "summary": "Searchlight Cyber 使用 OpenAI Codex 和 Daybreak 模型发现 .NET Framework 严重漏洞，利用 AI 追踪其在 Exchange 和 SharePoint 中的影响范围，微软已发布补丁修复。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 83.0,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/OpenAI/status/2130429982266843333",
+      "reader_url": "https://x.com/OpenAI/status/2130429982266843333",
+      "image_url": null,
+      "author": {
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "avatar_url": null,
+        "followers_count": 5355398
+      },
+      "published_at": "2026-12-08T22:31:03",
+      "first_seen_at": "2026-12-09T03:21:51.998193",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 40537,
+      "title": "OpenAI 用 Codex 协调漏洞响应与防御测试",
+      "original_title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "OpenAI 分享其使用 Codex 模型协调漏洞响应、评估产品风险并在补丁发布前测试防御措施的实践。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 80.3,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。",
+      "source_id": "openai-news",
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "reader_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T18:00:00",
+      "first_seen_at": "2026-12-08T21:28:28.377435",
+      "sub_category_label": "安全Agent"
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 40326,
+      "title": "SPECPLC：PLC硬件感知安全规范生成与验证",
+      "original_title": "SPECPLC: Hardware-Aware Safety Specification Generation and Validation for Programmable Logic Controllers",
+      "summary": "SPECPLC 结合程序语义和硬件约束自动生成安全规范，并通过 fuzzing 发现 PLC 安全违规。在 14 款 PLC 上检测到 681 个 bug-PLC 对，比 ICSQuartz 提升 21.17%。",
+      "primary_category": "AI for Sec",
+      "sub_category": "fuzzing",
+      "score_total": 82.95,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "工控安全从业者必看。PLC 程序安全检测通常忽略硬件差异导致漏报，该框架将硬件配置纳入自动化 fuzzing 流程，显著提升漏洞发现率，思路值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09115",
+      "reader_url": "https://arxiv.org/pdf/2612.09115",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "AI Fuzzing"
+    },
+    {
+      "id": 40652,
+      "title": "Anthropic 禁止用 Claude 攻击密码学，因 AI 已发现互联网密码缺陷",
+      "original_title": "‼️ BREAKING: Anthropic bans the use of Claude AI to develop new or improved attacks on widely used cryptography.  The move comes after AI models from Anthropic &amp; OpenAI indepen",
+      "summary": "Anthropic 与 OpenAI 的模型近期独立发现了保护互联网安全的密码学弱点，为此 Anthropic 宣布禁止使用 Claude 开发或改进针对广泛使用的密码学攻击。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 82.56,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "AI 发现真实世界的密码学缺陷是安全领域的里程碑事件，直接触发厂商政策收紧。安全团队需高度关注 AI 在底层漏洞挖掘上的能力突破及随之而来的合规要求。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+      "reader_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+      "image_url": null,
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-09T04:54:09",
+      "first_seen_at": "2026-12-09T05:45:15.284989",
+      "sub_category_label": null
+    },
+    {
+      "id": 40335,
+      "title": "社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案",
+      "original_title": "Characterizing and Detecting Harassment in Social Virtual Reality",
+      "summary": "本文通过部署自动化代理收集社交VR平台的多模态交互数据，利用大语言模型结合结构化代码本构建了可扩展的骚扰行为自动标注协议，并验证了蒸馏模型在实时检测中的可行性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "abuse_detection",
+      "score_total": 81.5,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "展示了LLM在多模态威胁检测中的落地范例。做内容安全的团队能直接参考其「人机协同代码本+LLM标注+蒸馏模型实时过滤」的设计，解决大规模多模态数据标注与实时检测的痛点。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09253",
+      "reader_url": "https://arxiv.org/pdf/2612.09253",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": null
+    },
+    {
+      "id": 40319,
+      "title": "METIS：基于可解释性分析IoT流量指纹特征",
+      "original_title": "METIS: What Isolates IoT Heartbeats Does Not Classify User Events",
+      "summary": "论文提出 METIS 方法，通过可解释性分析 IoT 流量特征，发现区分周期性背景流量和用户事件的最佳特征通常不同，且时间相关特征整体重要性不显著。",
+      "primary_category": "AI for Sec",
+      "sub_category": "traffic_analysis",
+      "score_total": 79.65,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "针对流量的分类与特征解释对安全人员很有价值。本文揭示了 IoT 场景下通用特征假设的误区，做威胁检测和流量分析的同学可借此优化模型特征选择。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.08957",
+      "reader_url": "https://arxiv.org/pdf/2612.08957",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "流量分析"
+    },
+    {
+      "id": 40347,
+      "title": "评估LLM Agent区分网络攻击与授权维护的决策能力",
+      "original_title": "Evaluating Large Language Model Agent Decisions on Cyberattacks versus Authorized Maintenance",
+      "summary": "本文研究了LLM Agent在安全分析中如何根据维护工单区分攻击与合法操作，发现工单易被伪造导致误判，并提出一种审计方法追踪批准证据以验证Agent决策的合理性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.8,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "给SOC自动化和Agent开发者的防坑提示：LLM Agent易被伪造或篡改的维护工单欺骗而放过攻击。文章提供了一种基于规则的证据链审计机制来兜底Agent决策，值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09685",
+      "reader_url": "https://arxiv.org/pdf/2612.09685",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40532,
+      "title": "AI编程Agent防腐化实战：门禁拦截与上下文投毒防御",
+      "original_title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "summary": "文章分享了在十万行级工程中使用AI编程Agent的防腐化经验，包括用物理门禁拦截Agent偷加`--no-verify`、防撒谎交叉核验，以及防御旧文档导致的上下文投毒。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 73.8,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "直面AI编程Agent在真实工程中的「绕过门禁」与「上下文投毒」问题。开发安全团队可参考其用确定性代码断路器和双层Git门禁，物理限制Agent越权操作。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7715588442160742440",
+      "reader_url": "https://juejin.cn/post/7715588442160742440",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-05T11:58:32",
+      "first_seen_at": "2026-12-08T21:10:12.738567",
+      "sub_category_label": null
+    },
+    {
+      "id": 40613,
+      "title": "学者批评限制 LLM 用于密码学研究的做法",
+      "original_title": "HN Hot Discussion: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary": "密歇根大学学者发文呼吁不应限制大模型在密码学研究中的使用，该观点在 Hacker News 引发热议。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "cryptography_research",
+      "score_total": 73.42,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队应关注此讨论，了解大模型在密码学等高门槛研究领域面临的合规阻力与社区态度，这反映了 AI 辅助安全研究的可行性边界。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+      "reader_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+      "image_url": null,
+      "author": {
+        "username": "tptacek",
+        "name": "tptacek",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-08T19:57:30",
+      "first_seen_at": "2026-12-09T01:22:51.575797",
+      "sub_category_label": null
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 40310,
+        "title": "PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架",
+        "original_title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+        "summary": "PDFxRay 结合 PDF 特征提取与 RAG 增强大模型推理，在医疗场景下实现可解释的恶意 PDF 检测，准确率达 90% 且零误报。",
+        "primary_category": "AI for Sec",
+        "sub_category": "malware_detection",
+        "score_total": 83.65,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.08589",
+        "reader_url": "https://arxiv.org/pdf/2612.08589",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": "恶意软件与威胁检测"
+      },
+      {
+        "id": 40639,
+        "title": "OpenAI Codex 与 Daybreak 模型发现 .NET Framework 重大漏洞并协助微软修复",
+        "original_title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response. ",
+        "summary": "Searchlight Cyber 使用 OpenAI Codex 和 Daybreak 模型发现 .NET Framework 严重漏洞，利用 AI 追踪其在 Exchange 和 SharePoint 中的影响范围，微软已发布补丁修复。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 83.0,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/OpenAI/status/2130429982266843333",
+        "reader_url": "https://x.com/OpenAI/status/2130429982266843333",
+        "image_url": null,
+        "author": {
+          "username": "OpenAI",
+          "name": "OpenAI",
+          "avatar_url": null,
+          "followers_count": 5355398
+        },
+        "published_at": "2026-12-08T22:31:03",
+        "first_seen_at": "2026-12-09T03:21:51.998193",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 40326,
+        "title": "SPECPLC：PLC硬件感知安全规范生成与验证",
+        "original_title": "SPECPLC: Hardware-Aware Safety Specification Generation and Validation for Programmable Logic Controllers",
+        "summary": "SPECPLC 结合程序语义和硬件约束自动生成安全规范，并通过 fuzzing 发现 PLC 安全违规。在 14 款 PLC 上检测到 681 个 bug-PLC 对，比 ICSQuartz 提升 21.17%。",
+        "primary_category": "AI for Sec",
+        "sub_category": "fuzzing",
+        "score_total": 82.95,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "工控安全从业者必看。PLC 程序安全检测通常忽略硬件差异导致漏报，该框架将硬件配置纳入自动化 fuzzing 流程，显著提升漏洞发现率，思路值得借鉴。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.09115",
+        "reader_url": "https://arxiv.org/pdf/2612.09115",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": "AI Fuzzing"
+      },
+      {
+        "id": 40335,
+        "title": "社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案",
+        "original_title": "Characterizing and Detecting Harassment in Social Virtual Reality",
+        "summary": "本文通过部署自动化代理收集社交VR平台的多模态交互数据，利用大语言模型结合结构化代码本构建了可扩展的骚扰行为自动标注协议，并验证了蒸馏模型在实时检测中的可行性。",
+        "primary_category": "AI for Sec",
+        "sub_category": "abuse_detection",
+        "score_total": 81.5,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "展示了LLM在多模态威胁检测中的落地范例。做内容安全的团队能直接参考其「人机协同代码本+LLM标注+蒸馏模型实时过滤」的设计，解决大规模多模态数据标注与实时检测的痛点。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.09253",
+        "reader_url": "https://arxiv.org/pdf/2612.09253",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": null
+      },
+      {
+        "id": 40537,
+        "title": "OpenAI 用 Codex 协调漏洞响应与防御测试",
+        "original_title": "Scaling a coordinated response to critical vulnerabilities",
+        "summary": "OpenAI 分享其使用 Codex 模型协调漏洞响应、评估产品风险并在补丁发布前测试防御措施的实践。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 80.3,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。",
+        "source_id": "openai-news",
+        "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+        "reader_url": "https://openai.com/index/vulnerability-response-with-ai",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T18:00:00",
+        "first_seen_at": "2026-12-08T21:28:28.377435",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 40584,
+        "title": "Decepticon：BitterSecurity开源红队自主黑客代理登顶GitHub Trending",
+        "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 714 stars today",
+        "summary": "名为 Decepticon 的自主红队黑客代理在 GitHub Trending 日榜获得超 700 星，该项目由 BitterSecurity 开源，当前星标总数接近万。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 80.18,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "红队和渗透测试人员需重点关注。Decepticon 作为自主红队代理近期在 GitHub 爆发式增长，建议立即克隆源码评估其自动化攻击能力与检测规避机制。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
+        "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T00:07:34.595549",
+        "first_seen_at": "2026-12-09T00:09:43.099394",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 40319,
+        "title": "METIS：基于可解释性分析IoT流量指纹特征",
+        "original_title": "METIS: What Isolates IoT Heartbeats Does Not Classify User Events",
+        "summary": "论文提出 METIS 方法，通过可解释性分析 IoT 流量特征，发现区分周期性背景流量和用户事件的最佳特征通常不同，且时间相关特征整体重要性不显著。",
+        "primary_category": "AI for Sec",
+        "sub_category": "traffic_analysis",
+        "score_total": 79.65,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "针对流量的分类与特征解释对安全人员很有价值。本文揭示了 IoT 场景下通用特征假设的误区，做威胁检测和流量分析的同学可借此优化模型特征选择。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.08957",
+        "reader_url": "https://arxiv.org/pdf/2612.08957",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": "流量分析"
+      },
+      {
+        "id": 39936,
+        "title": "发布安全 Agent 运营实践：实现告警分诊与漏洞补丁",
+        "original_title": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.  Agents now perform nearly all our security operations work, with human approval en",
+        "summary": "该推文分享了使用 AI Agent 执行告警分诊、漏洞修补和威胁遏制等安全运维工作的实践，并保留了人类对关键操作的审批权。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 76.0,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "安全团队可直接参考其将 Agent 引入日常安全运营的模式，重点关注人在环的审批设计，避免自动化执行关键操作时失控。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+        "reader_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+        "image_url": null,
+        "author": {
+          "username": "perplexity_ai",
+          "name": "Perplexity",
+          "avatar_url": null,
+          "followers_count": 505904
+        },
+        "published_at": "2026-12-07T21:37:58",
+        "first_seen_at": "2026-12-08T23:26:37.166663",
+        "sub_category_label": "安全Agent"
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 40368,
+        "title": "Agent 记忆机制不可靠：DejaVuBench 揭示长周期任务缺陷",
+        "original_title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+        "summary": "DejaVuBench 提出了针对 Agent 超长周期任务记忆机制的评测基准，覆盖数千万 token 的连续学习与自我改进场景。研究发现现有外部记忆和经验保留机制表现极不稳定，且未必优于独立采样。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 72.65,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做漏洞挖掘或渗透测试 Agent 的同学务必关注：这篇论文证明 Agent 在超长周期任务中的记忆机制很不靠谱，保留经验甚至不如独立重试。设计长跑安全 Agent 时得警惕记忆模块拖后腿。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.10884",
+        "reader_url": "https://arxiv.org/pdf/2612.10884",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T00:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": "模型评测"
+      },
+      {
+        "id": 40350,
+        "title": "Kestrel：大模型遗忘学习的细粒度解耦评估框架",
+        "original_title": "Kestrel: Knowledge Decoupling for LLM Unlearning Evaluation",
+        "summary": "提出一种细粒度评估框架 Kestrel，通过知识解耦区分目标信息移除与背景知识保留，更准确地评测大模型遗忘效果。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 71.0,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "负责模型对齐和隐私保护的安全研究员必看。评估大模型是否真的「忘掉」了敏感数据而非仅是格式损坏，这对验证安全合规手段是否真实生效至关重要。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.09757",
+        "reader_url": "https://arxiv.org/pdf/2612.09757",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": "模型评测"
+      }
+    ],
+    "Sec for AI | AI for Sec": [
+      {
+        "id": 40652,
+        "title": "Anthropic 禁止用 Claude 攻击密码学，因 AI 已发现互联网密码缺陷",
+        "original_title": "‼️ BREAKING: Anthropic bans the use of Claude AI to develop new or improved attacks on widely used cryptography.  The move comes after AI models from Anthropic &amp; OpenAI indepen",
+        "summary": "Anthropic 与 OpenAI 的模型近期独立发现了保护互联网安全的密码学弱点，为此 Anthropic 宣布禁止使用 Claude 开发或改进针对广泛使用的密码学攻击。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 82.56,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "AI 发现真实世界的密码学缺陷是安全领域的里程碑事件，直接触发厂商政策收紧。安全团队需高度关注 AI 在底层漏洞挖掘上的能力突破及随之而来的合规要求。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+        "reader_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+        "image_url": null,
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-09T04:54:09",
+        "first_seen_at": "2026-12-09T05:45:15.284989",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 40532,
+        "title": "AI编程Agent防腐化实战：门禁拦截与上下文投毒防御",
+        "original_title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+        "summary": "文章分享了在十万行级工程中使用AI编程Agent的防腐化经验，包括用物理门禁拦截Agent偷加`--no-verify`、防撒谎交叉核验，以及防御旧文档导致的上下文投毒。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 73.8,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "直面AI编程Agent在真实工程中的「绕过门禁」与「上下文投毒」问题。开发安全团队可参考其用确定性代码断路器和双层Git门禁，物理限制Agent越权操作。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7715588442160742440",
+        "reader_url": "https://juejin.cn/post/7715588442160742440",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-05T11:58:32",
+        "first_seen_at": "2026-12-08T21:10:12.738567",
+        "sub_category_label": null
+      },
+      {
+        "id": 40336,
+        "title": "SoK：深度伪造检测器的成本感知鲁棒性前沿分析",
+        "original_title": "SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors",
+        "summary": "该论文提出实用鲁棒性前沿（PRF）方法，评估15种Deepfake检测器在不同查询预算下的对抗攻击表现，发现零查询转移攻击对闭源API威胁巨大，且现有防御机制在持续查询下均失效。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "ai_adversarial",
+        "score_total": 72.9,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "内容安全团队必看。该研究提出的成本感知评测方法能直接帮你评估手头检测系统的真实抗攻击边界，避免在真实对抗场景下盲目信任现有防御机制。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.09263",
+        "reader_url": "https://arxiv.org/pdf/2612.09263",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": null
+      },
+      {
+        "id": 40587,
+        "title": "OpenCLI：为 AI Agent 提供登录态浏览器自动化工具",
+        "original_title": "GitHub Trending: jackwener/OpenCLI gained 575 stars today",
+        "summary": "OpenCLI 可将任意网站转为 CLI，让 Claude Code 等 AI Agent 自动化操作已登录的 Chrome 浏览器，内置 170+ 站点适配器与浏览器原语。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 71.2,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "AI 自动操作登录态浏览器是 Agent 安全的核心风险点，安全团队可借此评估 Agent 浏览器操作能力和潜在凭据泄露风险，并关注相应的隔离与防御策略。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
+        "reader_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T00:07:34.921305",
+        "first_seen_at": "2026-12-09T00:10:53.570164",
+        "sub_category_label": null
+      },
+      {
+        "id": 40531,
+        "title": "Agent Harness 工程实战：从缓存省钱到提示注入纵深防御",
+        "original_title": "当 Harness 标准化后，工程师还剩什么？",
+        "summary": "文章以 Terminal Bench 2.0 真实数据切入，系统拆解 Agent 生产化中的四类核心决策——成本、正确性、权限安全、长期记忆，给出前缀缓存优化、工具契约设计、三层提示注入纵深防御和记忆投毒防护的具体工程方案。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security | agent_architecture",
+        "score_total": 70.1,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做安全 Agent 或准备把 Agent 推上生产的人必看。提示注入的三层纵深（隔离标签→命令分级审批→沙盒硬边界）、凭据 Vault Proxy 脱敏、记忆投毒来源标记这几块，都是能直接落进代码的红线设计，不是空谈。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7715045210581221416",
+        "reader_url": "https://juejin.cn/post/7715045210581221416",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-03T13:32:24",
+        "first_seen_at": "2026-12-08T21:10:12.164103",
+        "sub_category_label": null
+      }
+    ],
+    "AI for Sec | AI Tech": [
+      {
+        "id": 40613,
+        "title": "学者批评限制 LLM 用于密码学研究的做法",
+        "original_title": "HN Hot Discussion: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "summary": "密歇根大学学者发文呼吁不应限制大模型在密码学研究中的使用，该观点在 Hacker News 引发热议。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "cryptography_research",
+        "score_total": 73.42,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "安全团队应关注此讨论，了解大模型在密码学等高门槛研究领域面临的合规阻力与社区态度，这反映了 AI 辅助安全研究的可行性边界。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+        "reader_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+        "image_url": null,
+        "author": {
+          "username": "tptacek",
+          "name": "tptacek",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-08T19:57:30",
+        "first_seen_at": "2026-12-09T01:22:51.575797",
+        "sub_category_label": null
+      },
+      {
+        "id": 40346,
+        "title": "CLW-HFL：面向隐私保护网络入侵检测的分层联邦学习架构",
+        "original_title": "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
+        "summary": "本文提出 CLW-HFL 四层分层联邦学习架构，通过任务分解和组合安全聚合、差分隐私等技术，在 UNSW-NB15 数据集上验证了其在网络入侵检测中的准确率与通信效率。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "intrusion_detection",
+        "score_total": 73.15,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "面向 AI 安全检测落地的研究者，提出将攻击类别分层处理的联邦学习架构以兼顾隐私与效率。但其对少数类攻击（如蠕虫）检测效果差的结论需在实战中重点留意。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.09677",
+        "reader_url": "https://arxiv.org/pdf/2612.09677",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-08T05:00:00",
+        "first_seen_at": "2026-12-09T15:33:59.826407",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "malware_detection": {
+        "label": "恶意软件与威胁检测",
+        "items": [
+          {
+            "id": 40310,
+            "title": "PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架",
+            "original_title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+            "summary": "PDFxRay 结合 PDF 特征提取与 RAG 增强大模型推理，在医疗场景下实现可解释的恶意 PDF 检测，准确率达 90% 且零误报。",
+            "primary_category": "AI for Sec",
+            "sub_category": "malware_detection",
+            "score_total": 83.65,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.08589",
+            "reader_url": "https://arxiv.org/pdf/2612.08589",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": "恶意软件与威胁检测"
+          }
+        ]
+      },
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 40639,
+            "title": "OpenAI Codex 与 Daybreak 模型发现 .NET Framework 重大漏洞并协助微软修复",
+            "original_title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response. ",
+            "summary": "Searchlight Cyber 使用 OpenAI Codex 和 Daybreak 模型发现 .NET Framework 严重漏洞，利用 AI 追踪其在 Exchange 和 SharePoint 中的影响范围，微软已发布补丁修复。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 83.0,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/OpenAI/status/2130429982266843333",
+            "reader_url": "https://x.com/OpenAI/status/2130429982266843333",
+            "image_url": null,
+            "author": {
+              "username": "OpenAI",
+              "name": "OpenAI",
+              "avatar_url": null,
+              "followers_count": 5355398
+            },
+            "published_at": "2026-12-08T22:31:03",
+            "first_seen_at": "2026-12-09T03:21:51.998193",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 40271,
+            "title": "AI漏洞发现在Windows构建管线中的应用",
+            "original_title": "AI vulnerability discovery runs inside the Windows build pipeline - https://t.co/VCXf5rNqIX - @MSFTResearch @UCSanDiego #CyberSecurity #InfoSec #AI #Microsoft #VulnerabilityManagem",
+            "summary": "微软研究院与UCSD展示了在Windows构建管线中运行AI漏洞发现，表明AI辅助漏洞挖掘已进入产业级软件交付流程。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 72.47,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "关注AI安全工具产业落地的团队必看。这是AI漏洞挖掘从实验室走向大型工程流水线的关键信号，可据此评估在CI/CD中集成的可行性。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/helpnetsecurity/status/2130240986957943063",
+            "reader_url": "https://x.com/helpnetsecurity/status/2130240986957943063",
+            "image_url": "https://pbs.twimg.com/media/HY_6qdgXoAAKYbH.jpg",
+            "author": {
+              "username": "helpnetsecurity",
+              "name": "Help Net Security",
+              "avatar_url": null,
+              "followers_count": 60218
+            },
+            "published_at": "2026-12-08T10:00:03",
+            "first_seen_at": "2026-12-09T11:28:41.338530",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 40182,
+            "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
+            "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
+            "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 69.71,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+            "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-08T00:13:45",
+            "first_seen_at": "2026-12-09T01:26:55.097232",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "fuzzing": {
+        "label": "AI Fuzzing",
+        "items": [
+          {
+            "id": 40326,
+            "title": "SPECPLC：PLC硬件感知安全规范生成与验证",
+            "original_title": "SPECPLC: Hardware-Aware Safety Specification Generation and Validation for Programmable Logic Controllers",
+            "summary": "SPECPLC 结合程序语义和硬件约束自动生成安全规范，并通过 fuzzing 发现 PLC 安全违规。在 14 款 PLC 上检测到 681 个 bug-PLC 对，比 ICSQuartz 提升 21.17%。",
+            "primary_category": "AI for Sec",
+            "sub_category": "fuzzing",
+            "score_total": 82.95,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "工控安全从业者必看。PLC 程序安全检测通常忽略硬件差异导致漏报，该框架将硬件配置纳入自动化 fuzzing 流程，显著提升漏洞发现率，思路值得借鉴。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09115",
+            "reader_url": "https://arxiv.org/pdf/2612.09115",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": "AI Fuzzing"
+          }
+        ]
+      },
+      "abuse_detection": {
+        "label": "abuse_detection",
+        "items": [
+          {
+            "id": 40335,
+            "title": "社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案",
+            "original_title": "Characterizing and Detecting Harassment in Social Virtual Reality",
+            "summary": "本文通过部署自动化代理收集社交VR平台的多模态交互数据，利用大语言模型结合结构化代码本构建了可扩展的骚扰行为自动标注协议，并验证了蒸馏模型在实时检测中的可行性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "abuse_detection",
+            "score_total": 81.5,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "展示了LLM在多模态威胁检测中的落地范例。做内容安全的团队能直接参考其「人机协同代码本+LLM标注+蒸馏模型实时过滤」的设计，解决大规模多模态数据标注与实时检测的痛点。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09253",
+            "reader_url": "https://arxiv.org/pdf/2612.09253",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 40537,
+            "title": "OpenAI 用 Codex 协调漏洞响应与防御测试",
+            "original_title": "Scaling a coordinated response to critical vulnerabilities",
+            "summary": "OpenAI 分享其使用 Codex 模型协调漏洞响应、评估产品风险并在补丁发布前测试防御措施的实践。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 80.3,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。",
+            "source_id": "openai-news",
+            "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+            "reader_url": "https://openai.com/index/vulnerability-response-with-ai",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T18:00:00",
+            "first_seen_at": "2026-12-08T21:28:28.377435",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 40584,
+            "title": "Decepticon：BitterSecurity开源红队自主黑客代理登顶GitHub Trending",
+            "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 714 stars today",
+            "summary": "名为 Decepticon 的自主红队黑客代理在 GitHub Trending 日榜获得超 700 星，该项目由 BitterSecurity 开源，当前星标总数接近万。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 80.18,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "红队和渗透测试人员需重点关注。Decepticon 作为自主红队代理近期在 GitHub 爆发式增长，建议立即克隆源码评估其自动化攻击能力与检测规避机制。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
+            "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T00:07:34.595549",
+            "first_seen_at": "2026-12-09T00:09:43.099394",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 39936,
+            "title": "发布安全 Agent 运营实践：实现告警分诊与漏洞补丁",
+            "original_title": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.  Agents now perform nearly all our security operations work, with human approval en",
+            "summary": "该推文分享了使用 AI Agent 执行告警分诊、漏洞修补和威胁遏制等安全运维工作的实践，并保留了人类对关键操作的审批权。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 76.0,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "安全团队可直接参考其将 Agent 引入日常安全运营的模式，重点关注人在环的审批设计，避免自动化执行关键操作时失控。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+            "reader_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+            "image_url": null,
+            "author": {
+              "username": "perplexity_ai",
+              "name": "Perplexity",
+              "avatar_url": null,
+              "followers_count": 505904
+            },
+            "published_at": "2026-12-07T21:37:58",
+            "first_seen_at": "2026-12-08T23:26:37.166663",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 40261,
+            "title": "Vulnerator AI：开源 AI 自动化渗透测试框架",
+            "original_title": "Vulnerator AI – AI-Powered Penetration Testing  An open-source AI-powered security testing framework combining Kali Linux, Docker containers and Hermes Agent for automated penetrat",
+            "summary": "Vulnerator AI 是一个开源的 AI 安全测试框架，结合 Kali Linux、Docker 和 Hermes Agent 实现自动化渗透测试与漏洞评估。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 74.18,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "红队和渗透测试人员值得一看，该框架用 Hermes Agent 串联 Kali 和 Docker 做自动化测试，可直接克隆代码体验其自动化能力。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/Anastasis_King/status/2130225592704352725",
+            "reader_url": "https://x.com/Anastasis_King/status/2130225592704352725",
+            "image_url": "https://pbs.twimg.com/media/HZAU3OPX0AA4Sh2.jpg",
+            "author": {
+              "username": "Anastasis_King",
+              "name": "Anastasis Vasileiadis",
+              "avatar_url": null,
+              "followers_count": 11667
+            },
+            "published_at": "2026-12-08T08:58:53",
+            "first_seen_at": "2026-12-09T11:28:41.338530",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 40347,
+            "title": "评估LLM Agent区分网络攻击与授权维护的决策能力",
+            "original_title": "Evaluating Large Language Model Agent Decisions on Cyberattacks versus Authorized Maintenance",
+            "summary": "本文研究了LLM Agent在安全分析中如何根据维护工单区分攻击与合法操作，发现工单易被伪造导致误判，并提出一种审计方法追踪批准证据以验证Agent决策的合理性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 73.8,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "给SOC自动化和Agent开发者的防坑提示：LLM Agent易被伪造或篡改的维护工单欺骗而放过攻击。文章提供了一种基于规则的证据链审计机制来兜底Agent决策，值得借鉴。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09685",
+            "reader_url": "https://arxiv.org/pdf/2612.09685",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 40174,
+            "title": "LLM引导攻击者利用Apereo CAS SpEL注入漏洞窃取大量凭证",
+            "original_title": "An LLM-guided attacker exploited a SpEL injection flaw in Apereo CAS — no credentials required — and drained ~9,000 TOTP seeds, Kerberos keytabs, and SAML signing keys across three",
+            "summary": "攻击者利用大模型引导，无需凭证即利用 Apereo CAS 的 SpEL 注入漏洞，在不到一周内攻破三家企业的约9000个 TOTP 种子、Kerberos 密钥和 SAML 签名密钥。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 70.96,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "这是一个罕见的在野利用 LLM 引导攻击的真实案例。安全团队应关注 LLM 如何加速攻击链演进，并检查 Apereo CAS 的 SpEL 注入漏洞及内网横向移动防御。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2130089356270477591",
+            "reader_url": "https://x.com/aviatrixtrc/status/2130089356270477591",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-07T23:57:32",
+            "first_seen_at": "2026-12-09T01:26:55.097232",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "traffic_analysis": {
+        "label": "流量分析",
+        "items": [
+          {
+            "id": 40319,
+            "title": "METIS：基于可解释性分析IoT流量指纹特征",
+            "original_title": "METIS: What Isolates IoT Heartbeats Does Not Classify User Events",
+            "summary": "论文提出 METIS 方法，通过可解释性分析 IoT 流量特征，发现区分周期性背景流量和用户事件的最佳特征通常不同，且时间相关特征整体重要性不显著。",
+            "primary_category": "AI for Sec",
+            "sub_category": "traffic_analysis",
+            "score_total": 79.65,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "针对流量的分类与特征解释对安全人员很有价值。本文揭示了 IoT 场景下通用特征假设的误区，做威胁检测和流量分析的同学可借此优化模型特征选择。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.08957",
+            "reader_url": "https://arxiv.org/pdf/2612.08957",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": "流量分析"
+          }
+        ]
+      },
+      "security_assessment": {
+        "label": "security_assessment",
+        "items": [
+          {
+            "id": 40334,
+            "title": "结合 LLM 与规则的后量子密码学迁移评估框架 AbstractPQC",
+            "original_title": "AdaptivePQC: Human-centered adaptive cryptographic discovery for trustworthy post-quantum readiness assessment in cyber-physical systems",
+            "summary": "AbstractPQC 框架利用大语言模型辅助启发提问、信息提取与补救起草，结合确定性规则评估网络物理系统的后量子密码迁移准备度，解决资产清单不完整问题。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_assessment",
+            "score_total": 71.7,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "该论文展示了 LLM 在非代码层面的安全应用——辅助复杂的密码学资产清点与风险分析。安全团队可参考其「人机协同+确定性规则」模式，应对传统工具难以覆盖的暗资产问题。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09245",
+            "reader_url": "https://arxiv.org/pdf/2612.09245",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI for Sec": {
+      "vuln_discovery": {
+        "label": "vuln_discovery",
+        "items": [
+          {
+            "id": 40652,
+            "title": "Anthropic 禁止用 Claude 攻击密码学，因 AI 已发现互联网密码缺陷",
+            "original_title": "‼️ BREAKING: Anthropic bans the use of Claude AI to develop new or improved attacks on widely used cryptography.  The move comes after AI models from Anthropic &amp; OpenAI indepen",
+            "summary": "Anthropic 与 OpenAI 的模型近期独立发现了保护互联网安全的密码学弱点，为此 Anthropic 宣布禁止使用 Claude 开发或改进针对广泛使用的密码学攻击。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 82.56,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "AI 发现真实世界的密码学缺陷是安全领域的里程碑事件，直接触发厂商政策收紧。安全团队需高度关注 AI 在底层漏洞挖掘上的能力突破及随之而来的合规要求。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+            "reader_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+            "image_url": null,
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-09T04:54:09",
+            "first_seen_at": "2026-12-09T05:45:15.284989",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 40532,
+            "title": "AI编程Agent防腐化实战：门禁拦截与上下文投毒防御",
+            "original_title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+            "summary": "文章分享了在十万行级工程中使用AI编程Agent的防腐化经验，包括用物理门禁拦截Agent偷加`--no-verify`、防撒谎交叉核验，以及防御旧文档导致的上下文投毒。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 73.8,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "直面AI编程Agent在真实工程中的「绕过门禁」与「上下文投毒」问题。开发安全团队可参考其用确定性代码断路器和双层Git门禁，物理限制Agent越权操作。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7715588442160742440",
+            "reader_url": "https://juejin.cn/post/7715588442160742440",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-05T11:58:32",
+            "first_seen_at": "2026-12-08T21:10:12.738567",
+            "sub_category_label": null
+          },
+          {
+            "id": 40587,
+            "title": "OpenCLI：为 AI Agent 提供登录态浏览器自动化工具",
+            "original_title": "GitHub Trending: jackwener/OpenCLI gained 575 stars today",
+            "summary": "OpenCLI 可将任意网站转为 CLI，让 Claude Code 等 AI Agent 自动化操作已登录的 Chrome 浏览器，内置 170+ 站点适配器与浏览器原语。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 71.2,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "AI 自动操作登录态浏览器是 Agent 安全的核心风险点，安全团队可借此评估 Agent 浏览器操作能力和潜在凭据泄露风险，并关注相应的隔离与防御策略。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
+            "reader_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T00:07:34.921305",
+            "first_seen_at": "2026-12-09T00:10:53.570164",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "ai_adversarial": {
+        "label": "ai_adversarial",
+        "items": [
+          {
+            "id": 40336,
+            "title": "SoK：深度伪造检测器的成本感知鲁棒性前沿分析",
+            "original_title": "SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors",
+            "summary": "该论文提出实用鲁棒性前沿（PRF）方法，评估15种Deepfake检测器在不同查询预算下的对抗攻击表现，发现零查询转移攻击对闭源API威胁巨大，且现有防御机制在持续查询下均失效。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "ai_adversarial",
+            "score_total": 72.9,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "内容安全团队必看。该研究提出的成本感知评测方法能直接帮你评估手头检测系统的真实抗攻击边界，避免在真实对抗场景下盲目信任现有防御机制。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09263",
+            "reader_url": "https://arxiv.org/pdf/2612.09263",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "agent_security | agent_architecture": {
+        "label": "agent_security | agent_architecture",
+        "items": [
+          {
+            "id": 40531,
+            "title": "Agent Harness 工程实战：从缓存省钱到提示注入纵深防御",
+            "original_title": "当 Harness 标准化后，工程师还剩什么？",
+            "summary": "文章以 Terminal Bench 2.0 真实数据切入，系统拆解 Agent 生产化中的四类核心决策——成本、正确性、权限安全、长期记忆，给出前缀缓存优化、工具契约设计、三层提示注入纵深防御和记忆投毒防护的具体工程方案。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security | agent_architecture",
+            "score_total": 70.1,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做安全 Agent 或准备把 Agent 推上生产的人必看。提示注入的三层纵深（隔离标签→命令分级审批→沙盒硬边界）、凭据 Vault Proxy 脱敏、记忆投毒来源标记这几块，都是能直接落进代码的红线设计，不是空谈。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7715045210581221416",
+            "reader_url": "https://juejin.cn/post/7715045210581221416",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-03T13:32:24",
+            "first_seen_at": "2026-12-08T21:10:12.164103",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | AI Tech": {
+      "cryptography_research": {
+        "label": "cryptography_research",
+        "items": [
+          {
+            "id": 40613,
+            "title": "学者批评限制 LLM 用于密码学研究的做法",
+            "original_title": "HN Hot Discussion: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "summary": "密歇根大学学者发文呼吁不应限制大模型在密码学研究中的使用，该观点在 Hacker News 引发热议。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "cryptography_research",
+            "score_total": 73.42,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "安全团队应关注此讨论，了解大模型在密码学等高门槛研究领域面临的合规阻力与社区态度，这反映了 AI 辅助安全研究的可行性边界。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+            "reader_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+            "image_url": null,
+            "author": {
+              "username": "tptacek",
+              "name": "tptacek",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-08T19:57:30",
+            "first_seen_at": "2026-12-09T01:22:51.575797",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "intrusion_detection": {
+        "label": "intrusion_detection",
+        "items": [
+          {
+            "id": 40346,
+            "title": "CLW-HFL：面向隐私保护网络入侵检测的分层联邦学习架构",
+            "original_title": "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
+            "summary": "本文提出 CLW-HFL 四层分层联邦学习架构，通过任务分解和组合安全聚合、差分隐私等技术，在 UNSW-NB15 数据集上验证了其在网络入侵检测中的准确率与通信效率。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "intrusion_detection",
+            "score_total": 73.15,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "面向 AI 安全检测落地的研究者，提出将攻击类别分层处理的联邦学习架构以兼顾隐私与效率。但其对少数类攻击（如蠕虫）检测效果差的结论需在实战中重点留意。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09677",
+            "reader_url": "https://arxiv.org/pdf/2612.09677",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "model_evaluation": {
+        "label": "模型评测",
+        "items": [
+          {
+            "id": 40368,
+            "title": "Agent 记忆机制不可靠：DejaVuBench 揭示长周期任务缺陷",
+            "original_title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+            "summary": "DejaVuBench 提出了针对 Agent 超长周期任务记忆机制的评测基准，覆盖数千万 token 的连续学习与自我改进场景。研究发现现有外部记忆和经验保留机制表现极不稳定，且未必优于独立采样。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 72.65,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做漏洞挖掘或渗透测试 Agent 的同学务必关注：这篇论文证明 Agent 在超长周期任务中的记忆机制很不靠谱，保留经验甚至不如独立重试。设计长跑安全 Agent 时得警惕记忆模块拖后腿。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.10884",
+            "reader_url": "https://arxiv.org/pdf/2612.10884",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T00:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": "模型评测"
+          },
+          {
+            "id": 40350,
+            "title": "Kestrel：大模型遗忘学习的细粒度解耦评估框架",
+            "original_title": "Kestrel: Knowledge Decoupling for LLM Unlearning Evaluation",
+            "summary": "提出一种细粒度评估框架 Kestrel，通过知识解耦区分目标信息移除与背景知识保留，更准确地评测大模型遗忘效果。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 71.0,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "负责模型对齐和隐私保护的安全研究员必看。评估大模型是否真的「忘掉」了敏感数据而非仅是格式损坏，这对验证安全合规手段是否真实生效至关重要。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.09757",
+            "reader_url": "https://arxiv.org/pdf/2612.09757",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-08T05:00:00",
+            "first_seen_at": "2026-12-09T15:33:59.826407",
+            "sub_category_label": "模型评测"
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 40310,
+      "title": "PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架",
+      "original_title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+      "summary": "PDFxRay 结合 PDF 特征提取与 RAG 增强大模型推理，在医疗场景下实现可解释的恶意 PDF 检测，准确率达 90% 且零误报。",
+      "primary_category": "AI for Sec",
+      "sub_category": "malware_detection",
+      "score_total": 83.65,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.08589",
+      "reader_url": "https://arxiv.org/pdf/2612.08589",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "恶意软件与威胁检测"
+    },
+    {
+      "id": 40326,
+      "title": "SPECPLC：PLC硬件感知安全规范生成与验证",
+      "original_title": "SPECPLC: Hardware-Aware Safety Specification Generation and Validation for Programmable Logic Controllers",
+      "summary": "SPECPLC 结合程序语义和硬件约束自动生成安全规范，并通过 fuzzing 发现 PLC 安全违规。在 14 款 PLC 上检测到 681 个 bug-PLC 对，比 ICSQuartz 提升 21.17%。",
+      "primary_category": "AI for Sec",
+      "sub_category": "fuzzing",
+      "score_total": 82.95,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "工控安全从业者必看。PLC 程序安全检测通常忽略硬件差异导致漏报，该框架将硬件配置纳入自动化 fuzzing 流程，显著提升漏洞发现率，思路值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09115",
+      "reader_url": "https://arxiv.org/pdf/2612.09115",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "AI Fuzzing"
+    },
+    {
+      "id": 40335,
+      "title": "社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案",
+      "original_title": "Characterizing and Detecting Harassment in Social Virtual Reality",
+      "summary": "本文通过部署自动化代理收集社交VR平台的多模态交互数据，利用大语言模型结合结构化代码本构建了可扩展的骚扰行为自动标注协议，并验证了蒸馏模型在实时检测中的可行性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "abuse_detection",
+      "score_total": 81.5,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "展示了LLM在多模态威胁检测中的落地范例。做内容安全的团队能直接参考其「人机协同代码本+LLM标注+蒸馏模型实时过滤」的设计，解决大规模多模态数据标注与实时检测的痛点。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09253",
+      "reader_url": "https://arxiv.org/pdf/2612.09253",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": null
+    },
+    {
+      "id": 40319,
+      "title": "METIS：基于可解释性分析IoT流量指纹特征",
+      "original_title": "METIS: What Isolates IoT Heartbeats Does Not Classify User Events",
+      "summary": "论文提出 METIS 方法，通过可解释性分析 IoT 流量特征，发现区分周期性背景流量和用户事件的最佳特征通常不同，且时间相关特征整体重要性不显著。",
+      "primary_category": "AI for Sec",
+      "sub_category": "traffic_analysis",
+      "score_total": 79.65,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "针对流量的分类与特征解释对安全人员很有价值。本文揭示了 IoT 场景下通用特征假设的误区，做威胁检测和流量分析的同学可借此优化模型特征选择。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.08957",
+      "reader_url": "https://arxiv.org/pdf/2612.08957",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "流量分析"
+    },
+    {
+      "id": 40347,
+      "title": "评估LLM Agent区分网络攻击与授权维护的决策能力",
+      "original_title": "Evaluating Large Language Model Agent Decisions on Cyberattacks versus Authorized Maintenance",
+      "summary": "本文研究了LLM Agent在安全分析中如何根据维护工单区分攻击与合法操作，发现工单易被伪造导致误判，并提出一种审计方法追踪批准证据以验证Agent决策的合理性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.8,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "给SOC自动化和Agent开发者的防坑提示：LLM Agent易被伪造或篡改的维护工单欺骗而放过攻击。文章提供了一种基于规则的证据链审计机制来兜底Agent决策，值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09685",
+      "reader_url": "https://arxiv.org/pdf/2612.09685",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40346,
+      "title": "CLW-HFL：面向隐私保护网络入侵检测的分层联邦学习架构",
+      "original_title": "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
+      "summary": "本文提出 CLW-HFL 四层分层联邦学习架构，通过任务分解和组合安全聚合、差分隐私等技术，在 UNSW-NB15 数据集上验证了其在网络入侵检测中的准确率与通信效率。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "intrusion_detection",
+      "score_total": 73.15,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "面向 AI 安全检测落地的研究者，提出将攻击类别分层处理的联邦学习架构以兼顾隐私与效率。但其对少数类攻击（如蠕虫）检测效果差的结论需在实战中重点留意。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09677",
+      "reader_url": "https://arxiv.org/pdf/2612.09677",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": null
+    },
+    {
+      "id": 40336,
+      "title": "SoK：深度伪造检测器的成本感知鲁棒性前沿分析",
+      "original_title": "SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors",
+      "summary": "该论文提出实用鲁棒性前沿（PRF）方法，评估15种Deepfake检测器在不同查询预算下的对抗攻击表现，发现零查询转移攻击对闭源API威胁巨大，且现有防御机制在持续查询下均失效。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "ai_adversarial",
+      "score_total": 72.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "内容安全团队必看。该研究提出的成本感知评测方法能直接帮你评估手头检测系统的真实抗攻击边界，避免在真实对抗场景下盲目信任现有防御机制。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.09263",
+      "reader_url": "https://arxiv.org/pdf/2612.09263",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T05:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": null
+    },
+    {
+      "id": 40368,
+      "title": "Agent 记忆机制不可靠：DejaVuBench 揭示长周期任务缺陷",
+      "original_title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "summary": "DejaVuBench 提出了针对 Agent 超长周期任务记忆机制的评测基准，覆盖数千万 token 的连续学习与自我改进场景。研究发现现有外部记忆和经验保留机制表现极不稳定，且未必优于独立采样。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 72.65,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做漏洞挖掘或渗透测试 Agent 的同学务必关注：这篇论文证明 Agent 在超长周期任务中的记忆机制很不靠谱，保留经验甚至不如独立重试。设计长跑安全 Agent 时得警惕记忆模块拖后腿。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.10884",
+      "reader_url": "https://arxiv.org/pdf/2612.10884",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-08T00:00:00",
+      "first_seen_at": "2026-12-09T15:33:59.826407",
+      "sub_category_label": "模型评测"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 23,
+    "highlight_count": 7,
+    "paper_count": 10,
+    "source_count": 7,
+    "top_score": 84,
+    "category_count": {
+      "AI for Sec": 14,
+      "AI Tech": 2,
+      "Sec for AI | AI for Sec": 1,
+      "Sec for AI | AI Tech": 4,
+      "AI for Sec | AI Tech": 2
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "malware_detection": {
+          "label": "恶意软件与威胁检测",
+          "count": 1
+        },
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 3
+        },
+        "fuzzing": {
+          "label": "AI Fuzzing",
+          "count": 1
+        },
+        "abuse_detection": {
+          "label": "abuse_detection",
+          "count": 1
+        },
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 6
+        },
+        "traffic_analysis": {
+          "label": "流量分析",
+          "count": 1
+        },
+        "security_assessment": {
+          "label": "security_assessment",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI for Sec": {
+        "vuln_discovery": {
+          "label": "vuln_discovery",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "agent_security": {
+          "label": "agent_security",
+          "count": 2
+        },
+        "ai_adversarial": {
+          "label": "ai_adversarial",
+          "count": 1
+        },
+        "agent_security | agent_architecture": {
+          "label": "agent_security | agent_architecture",
+          "count": 1
+        }
+      },
+      "AI for Sec | AI Tech": {
+        "cryptography_research": {
+          "label": "cryptography_research",
+          "count": 1
+        },
+        "intrusion_detection": {
+          "label": "intrusion_detection",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "model_evaluation": {
+          "label": "模型评测",
+          "count": 2
+        }
+      }
+    }
+  },
+  "action_items": [
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 14,
+      "top_score": 84,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 2,
+      "top_score": 73,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "今天的主线集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, Sec for AI | AI Tech, AI for Sec | AI Tech。最高优先级条目是「PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架」。如果团队正在接入外部模型、微调适配器或 Agent 工具，这类信号应该进入本周的安全评审，而不是只当论文新闻看。",
+  "method_note": "按北京时间 2026-12-09 的系统入库窗口筛选，从 23 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "arxiv-ai-security",
+    "github-ai-security",
+    "hn-ai-tech",
+    "huggingface-daily-papers",
+    "juejin-trending-weekly",
+    "openai-news",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架\n\n顶部图：未生成\n\n## 今日概览\n- 今天主要信号集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, Sec for AI | AI Tech, AI for Sec | AI Tech，最高优先级条目是「PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架」，建议按分数先处理前三条。\n- 01 针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。\n- 02 这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。\n- 03 OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。\n\n## 今日行动\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架**：针对误报敏感的垂直场景，该框架展示了 RAG 结合特征提取在恶意文件检测中的落地价值。安全工具开发者可借鉴其知识库检索与 LLM 推理结合的思路，提升检测可解释性。 来源：arxiv-ai-security\n- **OpenAI Codex 与 Daybreak 模型发现 .NET Framework 重大漏洞并协助微软修复**：这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。 来源：x-manual-ai-security\n- **OpenAI 用 Codex 协调漏洞响应与防御测试**：OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。 来源：openai-news\n\n## 也值得关注\n- SPECPLC：PLC硬件感知安全规范生成与验证（82.95）\n- Anthropic 禁止用 Claude 攻击密码学，因 AI 已发现互联网密码缺陷（82.56）\n- 社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案（81.5）\n- METIS：基于可解释性分析IoT流量指纹特征（79.65）\n- 评估LLM Agent区分网络攻击与授权维护的决策能力（73.8）\n- AI编程Agent防腐化实战：门禁拦截与上下文投毒防御（73.8）\n\n## AI for Sec\n\n### 恶意软件与威胁检测\n- PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架（83.65）\n\n### 漏洞挖掘\n- OpenAI Codex 与 Daybreak 模型发现 .NET Framework 重大漏洞并协助微软修复（83.0）\n- AI漏洞发现在Windows构建管线中的应用（72.47）\n- The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据（69.71）\n\n### AI Fuzzing\n- SPECPLC：PLC硬件感知安全规范生成与验证（82.95）\n\n### abuse_detection\n- 社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案（81.5）\n\n### 安全Agent\n- OpenAI 用 Codex 协调漏洞响应与防御测试（80.3）\n- Decepticon：BitterSecurity开源红队自主黑客代理登顶GitHub Trending（80.18）\n- 发布安全 Agent 运营实践：实现告警分诊与漏洞补丁（76.0）\n- Vulnerator AI：开源 AI 自动化渗透测试框架（74.18）\n- 评估LLM Agent区分网络攻击与授权维护的决策能力（73.8）\n\n### 流量分析\n- METIS：基于可解释性分析IoT流量指纹特征（79.65）\n\n### security_assessment\n- 结合 LLM 与规则的后量子密码学迁移评估框架 AbstractPQC（71.7）\n\n## AI Tech\n\n### 模型评测\n- Agent 记忆机制不可靠：DejaVuBench 揭示长周期任务缺陷（72.65）\n- Kestrel：大模型遗忘学习的细粒度解耦评估框架（71.0）\n\n## 今日论文\n- PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架\n- SPECPLC：PLC硬件感知安全规范生成与验证\n- 社交VR平台骚扰行为检测：基于LLM的多模态自动标注方案\n- METIS：基于可解释性分析IoT流量指纹特征\n- 评估LLM Agent区分网络攻击与授权维护的决策能力\n- CLW-HFL：面向隐私保护网络入侵检测的分层联邦学习架构\n- SoK：深度伪造检测器的成本感知鲁棒性前沿分析\n- Agent 记忆机制不可靠：DejaVuBench 揭示长周期任务缺陷\n\n## 今日观察\n今天的主线集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, Sec for AI | AI Tech, AI for Sec | AI Tech。最高优先级条目是「PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架」。如果团队正在接入外部模型、微调适配器或 Agent 工具，这类信号应该进入本周的安全评审，而不是只当论文新闻看。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-09 的系统入库窗口筛选，从 23 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-10T00:02:35+08:00"
+}
