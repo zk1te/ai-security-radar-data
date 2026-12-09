@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T21:25:49+08:00",
+  "updated_at": "2026-12-09T21:56:13+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 10,
+  "item_count": 9,
   "items": [
     {
       "id": 40639,
@@ -130,81 +130,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 40174,
-      "title": "LLM引导攻击者利用Apereo CAS SpEL注入漏洞窃取大量凭证",
-      "original_title": "An LLM-guided attacker exploited a SpEL injection flaw in Apereo CAS — no credentials required — and drained ~9,000 TOTP seeds, Kerberos keytabs, and SAML signing keys across three",
-      "summary": "攻击者利用大模型引导，无需凭证即利用 Apereo CAS 的 SpEL 注入漏洞，在不到一周内攻破三家企业的约9000个 TOTP 种子、Kerberos 密钥和 SAML 签名密钥。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 70.96,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "这是一个罕见的在野利用 LLM 引导攻击的真实案例。安全团队应关注 LLM 如何加速攻击链演进，并检查 Apereo CAS 的 SpEL 注入漏洞及内网横向移动防御。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130089356270477591",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130089356270477591",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-07T23:57:32",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40175,
-      "title": "AI 驱动的入侵框架 ARTEX 将完整攻击链压缩至 3 小时内",
-      "original_title": "AI-powered intrusion frameworks like ARTEX are compressing the full kill chain—from Exchange zero-day exploitation to privileged cloud exfiltration—into under three hours. Stolen I",
-      "summary": "AI 驱动的入侵框架 ARTEX 可在 3 小时内完成从 Exchange 零日利用到云数据泄露的完整攻击链，攻击者利用窃取的 IAM 令牌实现跨环境横向移动。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.71,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "攻击侧正在利用 AI 大幅压缩杀伤链时间，防御团队需立即关注云环境运行时分段与 IAM 令牌保护，以应对 AI 加速的自动化入侵威胁。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-07T23:58:38",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40182,
-      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
-      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
-      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.71,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-08T00:13:45",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 40743,
       "title": "Shinigami 漏洞挖掘系统测试：DeepSeek 达成 8/8 漏洞发现",
       "original_title": "some shinigami wins from this week, finding vulnerabilities in an already audited code.   - Astra (max) found 4/8  - Sol 5.6 (max) found 3/8 - shinigami with deepseek-v4.1-flash fo",
@@ -248,6 +173,46 @@
       "published_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T11:21:23.908376",
       "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 40726,
+      "title": "Armil：可验证的 AI 基础设施递归自我改进",
+      "original_title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "summary": "本文提出 Armil 系统，通过独立操作符验证和自动控制器，确保大模型在优化自身执行栈时避免静默数值错误累积，实现安全加速自身推理与训练。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "ai_infrastructure",
+      "score_total": 65.05,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "面向关注 AI 自我迭代风险的从业者。本文提出的独立验证机制展示了如何防止 AI 自行修改代码时出现的「静默错误锁死修复」问题，是 Agent 自主写代码和自我改进场景下的安全参考。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.11567",
+      "reader_url": "https://arxiv.org/pdf/2612.11567",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T00:00:00",
+      "first_seen_at": "2026-12-09T11:21:27.799608",
+      "sub_category_label": null
+    },
+    {
+      "id": 40727,
+      "title": "FireAnt：面向端侧手机控制的高效推理与资源节约型 Agent",
+      "original_title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "summary": "提出 FireAnt 框架，通过将目标应用 Mock 为 FastAPI 服务以替代真实 GUI，使 Agent 在结构化 API 上进行规划与操作，并利用 Portable Action Layer 桥接训练与部署环境，大幅提升端侧控制的效率。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 64.65,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "面向 Agent 架构与端侧安全开发者。其用 Mock API 环境替代真实 GUI 进行训练和测试的思路，对构建低成本安全测试 Agent 极具借鉴价值，可参考其 Portable Action Layer 设计降低跨环境部署成本。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.06285",
+      "reader_url": "https://arxiv.org/pdf/2612.06285",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T00:00:00",
+      "first_seen_at": "2026-12-09T11:21:31.646381",
+      "sub_category_label": "Agent 架构"
     }
   ]
 }
