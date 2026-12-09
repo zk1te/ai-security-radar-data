@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:55:31+08:00",
+  "updated_at": "2026-12-09T20:25:37+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -53,26 +53,6 @@
       "published_at": "2026-12-09T04:54:09",
       "first_seen_at": "2026-12-09T05:45:15.284989",
       "sub_category_label": null
-    },
-    {
-      "id": 40584,
-      "title": "Decepticon：BitterSecurity开源红队自主黑客代理登顶GitHub Trending",
-      "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 714 stars today",
-      "summary": "名为 Decepticon 的自主红队黑客代理在 GitHub Trending 日榜获得超 700 星，该项目由 BitterSecurity 开源，当前星标总数接近万。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 80.18,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "红队和渗透测试人员需重点关注。Decepticon 作为自主红队代理近期在 GitHub 爆发式增长，建议立即克隆源码评估其自动化攻击能力与检测规避机制。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
-      "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-09&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T00:07:34.595549",
-      "first_seen_at": "2026-12-09T00:09:43.099394",
-      "sub_category_label": "安全Agent"
     },
     {
       "id": 40261,
@@ -174,26 +154,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 40587,
-      "title": "OpenCLI：为 AI Agent 提供登录态浏览器自动化工具",
-      "original_title": "GitHub Trending: jackwener/OpenCLI gained 575 stars today",
-      "summary": "OpenCLI 可将任意网站转为 CLI，让 Claude Code 等 AI Agent 自动化操作已登录的 Chrome 浏览器，内置 170+ 站点适配器与浏览器原语。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 71.2,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI 自动操作登录态浏览器是 Agent 安全的核心风险点，安全团队可借此评估 Agent 浏览器操作能力和潜在凭据泄露风险，并关注相应的隔离与防御策略。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
-      "reader_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T00:07:34.921305",
-      "first_seen_at": "2026-12-09T00:10:53.570164",
-      "sub_category_label": null
-    },
-    {
       "id": 40174,
       "title": "LLM引导攻击者利用Apereo CAS SpEL注入漏洞窃取大量凭证",
       "original_title": "An LLM-guided attacker exploited a SpEL injection flaw in Apereo CAS — no credentials required — and drained ~9,000 TOTP seeds, Kerberos keytabs, and SAML signing keys across three",
@@ -242,6 +202,51 @@
       "published_at": "2026-12-07T23:58:38",
       "first_seen_at": "2026-12-09T01:26:55.097232",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40182,
+      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
+      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
+      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.71,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-08T00:13:45",
+      "first_seen_at": "2026-12-09T01:26:55.097232",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 40725,
+      "title": "ECOS：探索校准的在线策略自蒸馏方法",
+      "original_title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "summary": "提出 ECOS 方法解决 on-policy 自蒸馏训练中因奖励外推导致的不稳定问题，通过重新校准目标对生成熵的影响，避免模型输出退化崩溃。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 66.25,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "针对 LLM 蒸馏训练不稳定的修复方案，对理解大模型底层能力演进和训练稳定性有参考价值，值得 AI 安全团队跟踪基础模型训练方法的改进。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.09310",
+      "reader_url": "https://arxiv.org/pdf/2612.09310",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T00:00:00",
+      "first_seen_at": "2026-12-09T11:21:23.908376",
+      "sub_category_label": "LLM 架构"
     }
   ]
 }
