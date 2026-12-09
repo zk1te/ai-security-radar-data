@@ -1,9 +1,34 @@
 {
-  "updated_at": "2026-12-09T09:52:14+08:00",
+  "updated_at": "2026-12-09T11:22:19+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
   "items": [
+    {
+      "id": 40639,
+      "title": "OpenAI Codex 与 Daybreak 模型发现 .NET Framework 重大漏洞并协助微软修复",
+      "original_title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response. ",
+      "summary": "Searchlight Cyber 使用 OpenAI Codex 和 Daybreak 模型发现 .NET Framework 严重漏洞，利用 AI 追踪其在 Exchange 和 SharePoint 中的影响范围，微软已发布补丁修复。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 83.0,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "这是 AI 辅助漏洞挖掘从研究走向产业流程的标志性案例——真实 CVE、跨产品影响追踪、厂商协调全链路打通。做漏洞研究和红队的同行该关注：AI 模型在「同一个 bug 在不同产品里能打多深」这类影响分析上已经开始产出实际价值。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/OpenAI/status/2130429982266843333",
+      "reader_url": "https://x.com/OpenAI/status/2130429982266843333",
+      "image_url": null,
+      "author": {
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "avatar_url": null,
+        "followers_count": 5355398
+      },
+      "published_at": "2026-12-08T22:31:03",
+      "first_seen_at": "2026-12-09T03:21:51.998193",
+      "sub_category_label": "漏洞挖掘"
+    },
     {
       "id": 40537,
       "title": "OpenAI 用 Codex 协调漏洞响应与防御测试",
@@ -202,26 +227,6 @@
       "published_at": "2026-12-08T14:05:49",
       "first_seen_at": "2026-12-08T15:34:31.391824",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40587,
-      "title": "OpenCLI：为 AI Agent 提供登录态浏览器自动化工具",
-      "original_title": "GitHub Trending: jackwener/OpenCLI gained 575 stars today",
-      "summary": "OpenCLI 可将任意网站转为 CLI，让 Claude Code 等 AI Agent 自动化操作已登录的 Chrome 浏览器，内置 170+ 站点适配器与浏览器原语。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 71.2,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "AI 自动操作登录态浏览器是 Agent 安全的核心风险点，安全团队可借此评估 Agent 浏览器操作能力和潜在凭据泄露风险，并关注相应的隔离与防御策略。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
-      "reader_url": "https://github.com/jackwener/OpenCLI?github_trending_date=2026-12-09&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T00:07:34.921305",
-      "first_seen_at": "2026-12-09T00:10:53.570164",
-      "sub_category_label": null
     }
   ]
 }
