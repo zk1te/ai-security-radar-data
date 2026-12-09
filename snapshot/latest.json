@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-10T01:57:02+08:00",
+  "updated_at": "2026-12-10T06:27:57+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 8,
   "items": [
+    {
+      "id": 41095,
+      "title": "AgenticRepair：基于多面程序上下文的智能体漏洞修复",
+      "original_title": "AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair",
+      "summary": "论文提出 AgenticRepair 框架，利用 LLM 子智能体提取代码结构、运行时和历史提交上下文来辅助漏洞修复，在 SEC-Bench 上达到 88.7% 的通过率，但人工审查发现许多通过基准测试的补丁并未真正修复漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_repair",
+      "score_total": 91.2,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "做漏洞修复 Agent 的人必看。该论文不仅提出了多上下文编排的修复框架，更点出一个关键坑点：通过 SEC-Bench 基准测试的补丁，经人工审查只有六成多真正修复了漏洞且不破坏功能，盲目依赖 Benchmark 分数极其危险。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2607.29422",
+      "reader_url": "https://arxiv.org/pdf/2607.29422",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-09T22:04:13.660638",
+      "sub_category_label": null
+    },
     {
       "id": 40310,
       "title": "PDFxRay：基于RAG增强LLM的医疗恶意PDF检测框架",
@@ -43,6 +63,46 @@
       "published_at": "2026-12-08T05:00:00",
       "first_seen_at": "2026-12-09T15:33:59.826407",
       "sub_category_label": "AI Fuzzing"
+    },
+    {
+      "id": 41100,
+      "title": "GoodCodeBench：评估大模型代码重构与可维护性基准",
+      "original_title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "summary": "GoodCodeBench 基于真实代码评审构建，发现 AI 虽能保持测试通过，但超半数重构代码因部分迁移、脆弱封装或引入未测试路径的静默 bug 而未通过可维护性审查。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_benchmark",
+      "score_total": 82.85,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "自动化代码修复和安全审计从业者必看。揭示了「测试通过不等于安全可靠」的关键盲区：大模型重构代码极易在未测试路径引入静默缺陷。评估现有 Agent 工具链可参考此基准。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.07307",
+      "reader_url": "https://arxiv.org/pdf/2612.07307",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-09T22:05:27.200276",
+      "sub_category_label": "安全评测与Benchmark"
+    },
+    {
+      "id": 41097,
+      "title": "Codit-Bench：评估大模型代码审计找未知漏洞的能力",
+      "original_title": "Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?",
+      "summary": "论文提出 Codit-Bench 基准，通过自动化流水线将真实 GitHub issue 转换为静态代码审计任务，评估 11 个大模型发现未知漏洞的能力。结果显示模型平均通过率仅 25.83%，远低于修复已知漏洞的能力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_benchmark",
+      "score_total": 82.75,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "补齐了「漏洞发现」而非「漏洞修复」的评测空白。大模型在代码审计中的真实能力远比修 bug 弱，安全团队在引入 AI 代码审计工具时应参考此基线，别对模型主动挖洞期望过高。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.01110",
+      "reader_url": "https://arxiv.org/pdf/2612.01110",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-09T22:04:17.384357",
+      "sub_category_label": "安全评测与Benchmark"
     },
     {
       "id": 40335,
@@ -103,31 +163,6 @@
       "published_at": "2026-12-08T05:00:00",
       "first_seen_at": "2026-12-09T15:33:59.826407",
       "sub_category_label": "流量分析"
-    },
-    {
-      "id": 40376,
-      "title": "ARTEX 攻击性 Agent 框架发布 400GB 企业后渗透数据集",
-      "original_title": "RT @r3nzsec: I'm releasing 400+ GB of post-compromise data from ARTEX, an agentic offensive framework, breaking into a realistic enterprise…",
-      "summary": "r3nzsec 发布了攻击性 Agent 框架 ARTEX 在模拟企业环境中攻陷后的 400+ GB 数据，展示 AI Agent 在后渗透阶段的实战表现。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 78.67,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做红队和攻击性安全的从业者该看，这份数据可直接用于评估 Agent 后渗透能力，也可作为安全评测 Benchmark 的数据源，值得下载分析其 Agent 决策链路。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2130302834113671669",
-      "reader_url": "https://x.com/HackingLZ/status/2130302834113671669",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-08T14:05:49",
-      "first_seen_at": "2026-12-09T17:29:26.114672",
-      "sub_category_label": "安全Agent"
     }
   ]
 }
