@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:23:19+08:00",
+  "updated_at": "2026-12-09T17:53:35+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -53,26 +53,6 @@
       "published_at": "2026-12-09T04:54:09",
       "first_seen_at": "2026-12-09T05:45:15.284989",
       "sub_category_label": null
-    },
-    {
-      "id": 40537,
-      "title": "OpenAI 用 Codex 协调漏洞响应与防御测试",
-      "original_title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "OpenAI 分享其使用 Codex 模型协调漏洞响应、评估产品风险并在补丁发布前测试防御措施的实践。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 80.3,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "OpenAI 内部用 Codex 跑漏洞响应和补丁前防御测试，展示了 LLM 在企业安全运营中的真实落地场景。安全团队可参考其协调流程，思考如何引入 AI Agent 提升应急响应效率。",
-      "source_id": "openai-news",
-      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
-      "reader_url": "https://openai.com/index/vulnerability-response-with-ai",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-08T18:00:00",
-      "first_seen_at": "2026-12-08T21:28:28.377435",
-      "sub_category_label": "安全Agent"
     },
     {
       "id": 40584,
@@ -212,6 +192,31 @@
       "published_at": "2026-12-07T23:57:32",
       "first_seen_at": "2026-12-09T01:26:55.097232",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40182,
+      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
+      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
+      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.71,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-08T00:13:45",
+      "first_seen_at": "2026-12-09T01:26:55.097232",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 40175,
