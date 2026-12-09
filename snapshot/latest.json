@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:25:37+08:00",
+  "updated_at": "2026-12-09T20:55:43+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -179,31 +179,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 40175,
-      "title": "AI 驱动的入侵框架 ARTEX 将完整攻击链压缩至 3 小时内",
-      "original_title": "AI-powered intrusion frameworks like ARTEX are compressing the full kill chain—from Exchange zero-day exploitation to privileged cloud exfiltration—into under three hours. Stolen I",
-      "summary": "AI 驱动的入侵框架 ARTEX 可在 3 小时内完成从 Exchange 零日利用到云数据泄露的完整攻击链，攻击者利用窃取的 IAM 令牌实现跨环境横向移动。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.71,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "攻击侧正在利用 AI 大幅压缩杀伤链时间，防御团队需立即关注云环境运行时分段与 IAM 令牌保护，以应对 AI 加速的自动化入侵威胁。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-07T23:58:38",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 40182,
       "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
       "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
@@ -229,24 +204,54 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 40725,
-      "title": "ECOS：探索校准的在线策略自蒸馏方法",
-      "original_title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-      "summary": "提出 ECOS 方法解决 on-policy 自蒸馏训练中因奖励外推导致的不稳定问题，通过重新校准目标对生成熵的影响，避免模型输出退化崩溃。",
-      "primary_category": "AI Tech",
-      "sub_category": "llm_architecture",
-      "score_total": 66.25,
+      "id": 40175,
+      "title": "AI 驱动的入侵框架 ARTEX 将完整攻击链压缩至 3 小时内",
+      "original_title": "AI-powered intrusion frameworks like ARTEX are compressing the full kill chain—from Exchange zero-day exploitation to privileged cloud exfiltration—into under three hours. Stolen I",
+      "summary": "AI 驱动的入侵框架 ARTEX 可在 3 小时内完成从 Exchange 零日利用到云数据泄露的完整攻击链，攻击者利用窃取的 IAM 令牌实现跨环境横向移动。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 69.71,
       "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "针对 LLM 蒸馏训练不稳定的修复方案，对理解大模型底层能力演进和训练稳定性有参考价值，值得 AI 安全团队跟踪基础模型训练方法的改进。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.09310",
-      "reader_url": "https://arxiv.org/pdf/2612.09310",
+      "item_type": "news",
+      "recommendation_reason": "攻击侧正在利用 AI 大幅压缩杀伤链时间，防御团队需立即关注云环境运行时分段与 IAM 令牌保护，以应对 AI 加速的自动化入侵威胁。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
       "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T00:00:00",
-      "first_seen_at": "2026-12-09T11:21:23.908376",
-      "sub_category_label": "LLM 架构"
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-07T23:58:38",
+      "first_seen_at": "2026-12-09T01:26:55.097232",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40743,
+      "title": "Shinigami 漏洞挖掘系统测试：DeepSeek 达成 8/8 漏洞发现",
+      "original_title": "some shinigami wins from this week, finding vulnerabilities in an already audited code.   - Astra (max) found 4/8  - Sol 5.6 (max) found 3/8 - shinigami with deepseek-v4.1-flash fo",
+      "summary": "Shinigami harness 搭配 deepseek-v4.1-flash 模型在已审计代码中发现全部 8 个漏洞，展现开源权重模型在自动化漏洞挖掘上的潜力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.47,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "实测数据表明开源大模型结合优质 harness 已能在已审计代码中实现高检出率，漏洞挖掘团队应关注此类轻量级 Agent 方案的实战效果。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xAsm0d3us/status/2130624497615093792",
+      "reader_url": "https://x.com/0xAsm0d3us/status/2130624497615093792",
+      "image_url": "https://pbs.twimg.com/media/HZF_pgsa0AAOKAl.jpg",
+      "author": {
+        "username": "0xAsm0d3us",
+        "name": "devansh ⚡️",
+        "avatar_url": null,
+        "followers_count": 17983
+      },
+      "published_at": "2026-12-09T11:23:59",
+      "first_seen_at": "2026-12-09T12:53:21.654375",
+      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
