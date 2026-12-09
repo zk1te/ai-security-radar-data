@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:52:35+08:00",
+  "updated_at": "2026-12-09T13:52:55+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -28,6 +28,31 @@
       "published_at": "2026-12-08T22:31:03",
       "first_seen_at": "2026-12-09T03:21:51.998193",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 40652,
+      "title": "Anthropic 禁止用 Claude 攻击密码学，因 AI 已发现互联网密码缺陷",
+      "original_title": "‼️ BREAKING: Anthropic bans the use of Claude AI to develop new or improved attacks on widely used cryptography.  The move comes after AI models from Anthropic &amp; OpenAI indepen",
+      "summary": "Anthropic 与 OpenAI 的模型近期独立发现了保护互联网安全的密码学弱点，为此 Anthropic 宣布禁止使用 Claude 开发或改进针对广泛使用的密码学攻击。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 82.56,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "AI 发现真实世界的密码学缺陷是安全领域的里程碑事件，直接触发厂商政策收紧。安全团队需高度关注 AI 在底层漏洞挖掘上的能力突破及随之而来的合规要求。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+      "reader_url": "https://x.com/TheHackersNews/status/2130526391183777850",
+      "image_url": null,
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-09T04:54:09",
+      "first_seen_at": "2026-12-09T05:45:15.284989",
+      "sub_category_label": null
     },
     {
       "id": 40537,
@@ -202,31 +227,6 @@
       "published_at": "2026-12-03T13:32:24",
       "first_seen_at": "2026-12-08T21:10:12.164103",
       "sub_category_label": null
-    },
-    {
-      "id": 40175,
-      "title": "AI 驱动的入侵框架 ARTEX 将完整攻击链压缩至 3 小时内",
-      "original_title": "AI-powered intrusion frameworks like ARTEX are compressing the full kill chain—from Exchange zero-day exploitation to privileged cloud exfiltration—into under three hours. Stolen I",
-      "summary": "AI 驱动的入侵框架 ARTEX 可在 3 小时内完成从 Exchange 零日利用到云数据泄露的完整攻击链，攻击者利用窃取的 IAM 令牌实现跨环境横向移动。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 69.71,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "攻击侧正在利用 AI 大幅压缩杀伤链时间，防御团队需立即关注云环境运行时分段与 IAM 令牌保护，以应对 AI 加速的自动化入侵威胁。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-07T23:58:38",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "安全Agent"
     }
   ]
 }
