@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:20:22+08:00",
+  "updated_at": "2026-12-09T09:52:14+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -115,6 +115,30 @@
       "sub_category_label": null
     },
     {
+      "id": 40613,
+      "title": "学者批评限制 LLM 用于密码学研究的做法",
+      "original_title": "HN Hot Discussion: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary": "密歇根大学学者发文呼吁不应限制大模型在密码学研究中的使用，该观点在 Hacker News 引发热议。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "cryptography_research",
+      "score_total": 73.42,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队应关注此讨论，了解大模型在密码学等高门槛研究领域面临的合规阻力与社区态度，这反映了 AI 辅助安全研究的可行性边界。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+      "reader_url": "https://news.ycombinator.com/item?id=50813672&hn_hot_date=2026-12-09",
+      "image_url": null,
+      "author": {
+        "username": "tptacek",
+        "name": "tptacek",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-08T19:57:30",
+      "first_seen_at": "2026-12-09T01:22:51.575797",
+      "sub_category_label": null
+    },
+    {
       "id": 40122,
       "title": "隐私基准测试中占位符命名如何虚高模型隐私评分",
       "original_title": "What's in a Name? How Placeholder Entities Inflate Measured Privacy in Language Models",
@@ -197,26 +221,6 @@
       "author": null,
       "published_at": "2026-12-09T00:07:34.921305",
       "first_seen_at": "2026-12-09T00:10:53.570164",
-      "sub_category_label": null
-    },
-    {
-      "id": 40531,
-      "title": "Agent Harness 工程实战：从缓存省钱到提示注入纵深防御",
-      "original_title": "当 Harness 标准化后，工程师还剩什么？",
-      "summary": "文章以 Terminal Bench 2.0 真实数据切入，系统拆解 Agent 生产化中的四类核心决策——成本、正确性、权限安全、长期记忆，给出前缀缓存优化、工具契约设计、三层提示注入纵深防御和记忆投毒防护的具体工程方案。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security | agent_architecture",
-      "score_total": 70.1,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做安全 Agent 或准备把 Agent 推上生产的人必看。提示注入的三层纵深（隔离标签→命令分级审批→沙盒硬边界）、凭据 Vault Proxy 脱敏、记忆投毒来源标记这几块，都是能直接落进代码的红线设计，不是空谈。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7715045210581221416",
-      "reader_url": "https://juejin.cn/post/7715045210581221416",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-03T13:32:24",
-      "first_seen_at": "2026-12-08T21:10:12.164103",
       "sub_category_label": null
     }
   ]
