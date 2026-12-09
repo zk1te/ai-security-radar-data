@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:25:07+08:00",
+  "updated_at": "2026-12-09T19:55:31+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -75,28 +75,28 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 39936,
-      "title": "发布安全 Agent 运营实践：实现告警分诊与漏洞补丁",
-      "original_title": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.  Agents now perform nearly all our security operations work, with human approval en",
-      "summary": "该推文分享了使用 AI Agent 执行告警分诊、漏洞修补和威胁遏制等安全运维工作的实践，并保留了人类对关键操作的审批权。",
+      "id": 40261,
+      "title": "Vulnerator AI：开源 AI 自动化渗透测试框架",
+      "original_title": "Vulnerator AI – AI-Powered Penetration Testing  An open-source AI-powered security testing framework combining Kali Linux, Docker containers and Hermes Agent for automated penetrat",
+      "summary": "Vulnerator AI 是一个开源的 AI 安全测试框架，结合 Kali Linux、Docker 和 Hermes Agent 实现自动化渗透测试与漏洞评估。",
       "primary_category": "AI for Sec",
       "sub_category": "security_agent",
-      "score_total": 76.0,
-      "include_status": "highlight",
+      "score_total": 74.18,
+      "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "安全团队可直接参考其将 Agent 引入日常安全运营的模式，重点关注人在环的审批设计，避免自动化执行关键操作时失控。",
+      "recommendation_reason": "红队和渗透测试人员值得一看，该框架用 Hermes Agent 串联 Kali 和 Docker 做自动化测试，可直接克隆代码体验其自动化能力。",
       "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/perplexity_ai/status/2130054234397896732",
-      "reader_url": "https://x.com/perplexity_ai/status/2130054234397896732",
-      "image_url": null,
+      "canonical_url": "https://x.com/Anastasis_King/status/2130225592704352725",
+      "reader_url": "https://x.com/Anastasis_King/status/2130225592704352725",
+      "image_url": "https://pbs.twimg.com/media/HZAU3OPX0AA4Sh2.jpg",
       "author": {
-        "username": "perplexity_ai",
-        "name": "Perplexity",
+        "username": "Anastasis_King",
+        "name": "Anastasis Vasileiadis",
         "avatar_url": null,
-        "followers_count": 505904
+        "followers_count": 11667
       },
-      "published_at": "2026-12-07T21:37:58",
-      "first_seen_at": "2026-12-08T23:26:37.166663",
+      "published_at": "2026-12-08T08:58:53",
+      "first_seen_at": "2026-12-09T11:28:41.338530",
       "sub_category_label": "安全Agent"
     },
     {
@@ -146,6 +146,31 @@
       },
       "published_at": "2026-12-09T07:32:57",
       "first_seen_at": "2026-12-09T07:48:03.062182",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 40271,
+      "title": "AI漏洞发现在Windows构建管线中的应用",
+      "original_title": "AI vulnerability discovery runs inside the Windows build pipeline - https://t.co/VCXf5rNqIX - @MSFTResearch @UCSanDiego #CyberSecurity #InfoSec #AI #Microsoft #VulnerabilityManagem",
+      "summary": "微软研究院与UCSD展示了在Windows构建管线中运行AI漏洞发现，表明AI辅助漏洞挖掘已进入产业级软件交付流程。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 72.47,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "关注AI安全工具产业落地的团队必看。这是AI漏洞挖掘从实验室走向大型工程流水线的关键信号，可据此评估在CI/CD中集成的可行性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/helpnetsecurity/status/2130240986957943063",
+      "reader_url": "https://x.com/helpnetsecurity/status/2130240986957943063",
+      "image_url": "https://pbs.twimg.com/media/HY_6qdgXoAAKYbH.jpg",
+      "author": {
+        "username": "helpnetsecurity",
+        "name": "Help Net Security",
+        "avatar_url": null,
+        "followers_count": 60218
+      },
+      "published_at": "2026-12-08T10:00:03",
+      "first_seen_at": "2026-12-09T11:28:41.338530",
       "sub_category_label": "漏洞挖掘"
     },
     {
@@ -217,31 +242,6 @@
       "published_at": "2026-12-07T23:58:38",
       "first_seen_at": "2026-12-09T01:26:55.097232",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40182,
-      "title": "The Cabal 利用 AI 扫描工具攻破 DoorDash 窃取超 3 亿条数据",
-      "original_title": "The Cabal used AI-powered scanning tools to identify and exploit a vulnerability in DoorDash's external systems—then escalated privileges and moved laterally across cloud infrastru",
-      "summary": "黑客组织 The Cabal 使用 AI 驱动的扫描工具发现并利用 DoorDash 外部系统漏洞，随后提权并在云基础设施中横向移动，窃取超 3 亿条消费者记录。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.71,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "真实黑客组织将 AI 漏洞挖掘用于实战并造成超大规模数据泄露，防御团队需重点关注攻击者 AI 化后的横向移动速度，立即收紧云环境的微隔离与出口控制。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "reader_url": "https://x.com/aviatrixtrc/status/2130093437688963155",
-      "image_url": null,
-      "author": {
-        "username": "aviatrixtrc",
-        "name": "Aviatrix Threat Research Center",
-        "avatar_url": null,
-        "followers_count": 1977
-      },
-      "published_at": "2026-12-08T00:13:45",
-      "first_seen_at": "2026-12-09T01:26:55.097232",
-      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
