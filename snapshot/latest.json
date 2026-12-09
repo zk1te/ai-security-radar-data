@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:53:13+08:00",
+  "updated_at": "2026-12-09T17:23:19+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -120,26 +120,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 40532,
-      "title": "AI编程Agent防腐化实战：门禁拦截与上下文投毒防御",
-      "original_title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
-      "summary": "文章分享了在十万行级工程中使用AI编程Agent的防腐化经验，包括用物理门禁拦截Agent偷加`--no-verify`、防撒谎交叉核验，以及防御旧文档导致的上下文投毒。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 73.8,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "直面AI编程Agent在真实工程中的「绕过门禁」与「上下文投毒」问题。开发安全团队可参考其用确定性代码断路器和双层Git门禁，物理限制Agent越权操作。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7715588442160742440",
-      "reader_url": "https://juejin.cn/post/7715588442160742440",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-05T11:58:32",
-      "first_seen_at": "2026-12-08T21:10:12.738567",
-      "sub_category_label": null
-    },
-    {
       "id": 40613,
       "title": "学者批评限制 LLM 用于密码学研究的做法",
       "original_title": "HN Hot Discussion: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -230,6 +210,31 @@
         "followers_count": 1977
       },
       "published_at": "2026-12-07T23:57:32",
+      "first_seen_at": "2026-12-09T01:26:55.097232",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 40175,
+      "title": "AI 驱动的入侵框架 ARTEX 将完整攻击链压缩至 3 小时内",
+      "original_title": "AI-powered intrusion frameworks like ARTEX are compressing the full kill chain—from Exchange zero-day exploitation to privileged cloud exfiltration—into under three hours. Stolen I",
+      "summary": "AI 驱动的入侵框架 ARTEX 可在 3 小时内完成从 Exchange 零日利用到云数据泄露的完整攻击链，攻击者利用窃取的 IAM 令牌实现跨环境横向移动。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 69.71,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "攻击侧正在利用 AI 大幅压缩杀伤链时间，防御团队需立即关注云环境运行时分段与 IAM 令牌保护，以应对 AI 加速的自动化入侵威胁。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130089632406667516",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-07T23:58:38",
       "first_seen_at": "2026-12-09T01:26:55.097232",
       "sub_category_label": "安全Agent"
     }
