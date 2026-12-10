@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:58:48+08:00",
+  "updated_at": "2026-12-10T13:59:15+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -89,26 +89,6 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
-      "id": 40871,
-      "title": "IDR：基于干预响应的开放世界AI生成图像检测",
-      "original_title": "Intervention-Induced Distributional Responses for Open-World AI-Generated Image Detection",
-      "summary": "提出 IDR 方法检测未知 AI 生成图像，通过已知生成器干预输入并观察其分布响应差异，在 15 个未见生成器上达到 94.19% 的平均准确率。",
-      "primary_category": "AI for Sec",
-      "sub_category": "deepfake_detection",
-      "score_total": 80.15,
-      "include_status": "highlight",
-      "item_type": "paper",
-      "recommendation_reason": "无需未见生成器数据即可实现高泛化鉴伪，做内容审核和威胁检测的团队可关注其跨模型泛化思路，评估能否落地到现有 AIGC 鉴伪管线。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2502.10803",
-      "reader_url": "https://arxiv.org/pdf/2502.10803",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T05:00:00",
-      "first_seen_at": "2026-12-09T17:50:39.838823",
-      "sub_category_label": null
-    },
-    {
       "id": 41146,
       "title": "Decepticon：GitHub热榜红队自动化黑客Agent",
       "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 601 stars today",
@@ -126,31 +106,6 @@
       "author": null,
       "published_at": "2026-12-09T07:36:23",
       "first_seen_at": "2026-12-10T00:42:18.912178",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 40376,
-      "title": "ARTEX 攻击性 Agent 框架发布 400GB 企业后渗透数据集",
-      "original_title": "RT @r3nzsec: I'm releasing 400+ GB of post-compromise data from ARTEX, an agentic offensive framework, breaking into a realistic enterprise…",
-      "summary": "r3nzsec 发布了攻击性 Agent 框架 ARTEX 在模拟企业环境中攻陷后的 400+ GB 数据，展示 AI Agent 在后渗透阶段的实战表现。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 78.67,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做红队和攻击性安全的从业者该看，这份数据可直接用于评估 Agent 后渗透能力，也可作为安全评测 Benchmark 的数据源，值得下载分析其 Agent 决策链路。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2130302834113671669",
-      "reader_url": "https://x.com/HackingLZ/status/2130302834113671669",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-08T14:05:49",
-      "first_seen_at": "2026-12-09T17:29:26.114672",
       "sub_category_label": "安全Agent"
     },
     {
@@ -172,6 +127,46 @@
       "published_at": "2026-12-09T05:00:00",
       "first_seen_at": "2026-12-09T18:22:08.375657",
       "sub_category_label": null
+    },
+    {
+      "id": 40949,
+      "title": "Gym-Anything：将任意软件转化为 Agent 交互环境",
+      "original_title": "Gym-Anything: Turn Any Software into an Agent Environment",
+      "summary": "提出多智能体框架 Gym-Anything，自动将任意软件配置为交互式环境，并构建了包含上万长线任务的 CUA-World 基准，开源相关代码与数据。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 74.0,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "该框架通过多 Agent 协作自动搭建和审计软件环境，这种自动化构建能力对安全团队快速复现漏洞靶场、构建安全评测沙箱具有极高的迁移借鉴价值，值得跟踪其技术细节。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2604.06126",
+      "reader_url": "https://arxiv.org/pdf/2604.06126",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-09T18:21:06.688907",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 41093,
+      "title": "CLI 编码 Agent 失败轨迹解剖：多数错误源于误用已有信息且发生极早",
+      "original_title": "Failure is a Process: The Anatomy of CLI Coding Agent Trajectories",
+      "summary": "该论文对 3843 条 CLI 编码 Agent 轨迹的大规模实证研究表明，大多数关键错误源于误用已有信息且发生极早（中位步骤 7），Agent 往往在错误尚未可见时就放弃纠正，但此时大部分任务仍可解。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 73.7,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做安全自动化的人该看，因为安全 Agent（如自动挖洞）也会遇到类似过早放弃的问题。建议在自研 Agent 里加早期验证机制，别等最后才报错。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2607.09510",
+      "reader_url": "https://arxiv.org/pdf/2607.09510",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-09T22:04:09.491098",
+      "sub_category_label": "Agent 架构"
     }
   ]
 }
