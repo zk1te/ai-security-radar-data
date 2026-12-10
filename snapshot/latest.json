@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:32:09+08:00",
+  "updated_at": "2026-12-11T05:32:14+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -85,31 +85,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 40682,
-      "title": "Codex 辅助发现 .NET Framework 严重漏洞并获微软修复",
-      "original_title": "RT @OpenAI: Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Day…",
-      "summary": "OpenAI 官方宣布，研究员 SLCyberSec 使用 Codex 发现了 .NET Framework 上的一个严重漏洞，微软已发布补丁修复。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 80.07,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "这是 OpenAI 主动放出来的真实世界 AI 辅助漏洞挖掘案例，不是演示也不是刷榜。AI for Sec 团队该立刻看：LLM 已经能挖到厂商级高危漏洞，是时候评估把 Codex 纳入代码审计和漏洞发现流程了。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/ITSecurityguard/status/2130566353157607516",
-      "reader_url": "https://x.com/ITSecurityguard/status/2130566353157607516",
-      "image_url": null,
-      "author": {
-        "username": "ITSecurityguard",
-        "name": "Patrik Grobshäuser",
-        "avatar_url": null,
-        "followers_count": 31778
-      },
-      "published_at": "2026-12-09T07:32:57",
-      "first_seen_at": "2026-12-10T09:31:00.876108",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 41076,
       "title": "TraceAssist：用代码测量让 LLM 解释内核 Trace，降低误报",
       "original_title": "Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist",
@@ -152,6 +127,31 @@
       },
       "published_at": "2026-12-09T14:22:57",
       "first_seen_at": "2026-12-10T15:31:31.957066",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 40743,
+      "title": "Shinigami 漏洞挖掘系统测试：DeepSeek 达成 8/8 漏洞发现",
+      "original_title": "some shinigami wins from this week, finding vulnerabilities in an already audited code.   - Astra (max) found 4/8  - Sol 5.6 (max) found 3/8 - shinigami with deepseek-v4.1-flash fo",
+      "summary": "Shinigami harness 搭配 deepseek-v4.1-flash 模型在已审计代码中发现全部 8 个漏洞，展现开源权重模型在自动化漏洞挖掘上的潜力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 74.72,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "实测数据表明开源大模型结合优质 harness 已能在已审计代码中实现高检出率，漏洞挖掘团队应关注此类轻量级 Agent 方案的实战效果。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xAsm0d3us/status/2130624497615093792",
+      "reader_url": "https://x.com/0xAsm0d3us/status/2130624497615093792",
+      "image_url": "https://pbs.twimg.com/media/HZF_pgsa0AAOKAl.jpg",
+      "author": {
+        "username": "0xAsm0d3us",
+        "name": "devansh ⚡️",
+        "avatar_url": null,
+        "followers_count": 17983
+      },
+      "published_at": "2026-12-09T11:23:59",
+      "first_seen_at": "2026-12-10T13:31:21.896329",
       "sub_category_label": "漏洞挖掘"
     }
   ]
