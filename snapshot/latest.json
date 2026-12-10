@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T13:59:15+08:00",
+  "updated_at": "2026-12-10T14:29:20+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
     {
       "id": 41095,
@@ -109,46 +109,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 40956,
-      "title": "Kintsugi：通过修复可执行知识库学习白盒策略",
-      "original_title": "Kintsugi: Learning Policies by Repairing Executable Knowledge Bases",
-      "summary": "提出一种将具身智能体策略改进转化为对类型化可执行知识库修复的白盒框架，通过确定性验证门确保每次编辑的安全性和有效性，推理时无需调用 LLM。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 75.5,
-      "include_status": "highlight",
-      "item_type": "paper",
-      "recommendation_reason": "关注 Agent 可验证执行和知识白盒化的朋友必看。它展示了如何用符号执行和验证门替代 LLM 运行时推理，为构建可审计、防幻觉的安全 Agent 架构提供了极具参考价值的落地思路。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2605.09487",
-      "reader_url": "https://arxiv.org/pdf/2605.09487",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T05:00:00",
-      "first_seen_at": "2026-12-09T18:22:08.375657",
-      "sub_category_label": null
-    },
-    {
-      "id": 40949,
-      "title": "Gym-Anything：将任意软件转化为 Agent 交互环境",
-      "original_title": "Gym-Anything: Turn Any Software into an Agent Environment",
-      "summary": "提出多智能体框架 Gym-Anything，自动将任意软件配置为交互式环境，并构建了包含上万长线任务的 CUA-World 基准，开源相关代码与数据。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 74.0,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "该框架通过多 Agent 协作自动搭建和审计软件环境，这种自动化构建能力对安全团队快速复现漏洞靶场、构建安全评测沙箱具有极高的迁移借鉴价值，值得跟踪其技术细节。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2604.06126",
-      "reader_url": "https://arxiv.org/pdf/2604.06126",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T05:00:00",
-      "first_seen_at": "2026-12-09T18:21:06.688907",
-      "sub_category_label": "模型评测"
-    },
-    {
       "id": 41093,
       "title": "CLI 编码 Agent 失败轨迹解剖：多数错误源于误用已有信息且发生极早",
       "original_title": "Failure is a Process: The Anatomy of CLI Coding Agent Trajectories",
@@ -167,6 +127,80 @@
       "published_at": "2026-12-09T05:00:00",
       "first_seen_at": "2026-12-09T22:04:09.491098",
       "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 41024,
+      "title": "AISI新靶场评测：Kimi K3.1 Pro比肩Claude Mythos 5",
+      "original_title": "HN Hot Discussion: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "summary": "英国AI安全研究所（AISI）在其最新网络靶场评测中发现，Kimi K3.1 Pro在网络安全任务上的表现与Claude Mythos 5相当。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_benchmark",
+      "score_total": 73.5,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队需紧盯AISI的靶场评测，这是衡量前沿大模型实战攻防能力的重要风向标。了解国产模型在安全任务上的能力边界，有助于及时调整红蓝对抗工具选型。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50826435&hn_hot_date=2026-12-09",
+      "reader_url": "https://news.ycombinator.com/item?id=50826435&hn_hot_date=2026-12-09",
+      "image_url": null,
+      "author": {
+        "username": "giuliomagnifico",
+        "name": "giuliomagnifico",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-09T18:24:12",
+      "first_seen_at": "2026-12-09T19:23:42.302576",
+      "sub_category_label": "安全评测与Benchmark"
+    },
+    {
+      "id": 41072,
+      "title": "HackerOne 联合 Claude Mythos 推出 AI 代码审计与修复工具",
+      "original_title": "H1 Code, H1 Code Security Audit, and H1 Remediation are now available to eligible customers with Anthropic’s Claude Mythos.  Advanced cyber models, paired with the ingenuity and at",
+      "summary": "HackerOne 宣布向合格客户推出 H1 Code、H1 Code Security Audit 及 H1 Remediation，这些工具结合 Anthropic Claude Mythos 模型与研究员社区视角，为防守方提供 AI 驱动的代码审计与修复能力。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 72.08,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "HackerOne 落地了基于 Claude Mythos 的安全审计与修复 Agent，标志着前沿 AI 网络能力开始融入产业级漏洞管理流程。安全团队可评估其能否有效提升代码审计与修复效率。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/Hacker0x01/status/2130739013438877831",
+      "reader_url": "https://x.com/Hacker0x01/status/2130739013438877831",
+      "image_url": null,
+      "author": {
+        "username": "Hacker0x01",
+        "name": "HackerOne",
+        "avatar_url": null,
+        "followers_count": 342779
+      },
+      "published_at": "2026-12-09T18:59:02",
+      "first_seen_at": "2026-12-09T21:55:02.643761",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 41065,
+      "title": "实战分享：利用AI从补丁差异生成PoC并绕过WAF",
+      "original_title": "I used one model to build this PoC from the patch diff last night. Other models helped me find variants that get past some WAF rules and other sigs. Long before AI, I’d already los",
+      "summary": "作者分享了使用AI模型根据补丁差异快速构建漏洞PoC，并借助其他模型生成变体以绕过WAF规则和签名的实战经验。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.94,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "展示了AI在漏洞利用生成和防御绕过上的真实落地效果。安全团队应关注AI在攻防侧的非对称优势，评估现有WAF和签名机制的鲁棒性。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2130773644607660141",
+      "reader_url": "https://x.com/HackingLZ/status/2130773644607660141",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-09T21:16:39",
+      "first_seen_at": "2026-12-09T21:25:04.985084",
+      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
