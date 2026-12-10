@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:30:16+08:00",
+  "updated_at": "2026-12-10T20:30:40+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -45,28 +45,24 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 41133,
-      "title": "HN热议：Kimi K3.1 Pro在AISI网络靶场表现比肩Claude Mythos 5",
-      "original_title": "HN Hot Discussion: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "AISI新发布的网络靶场评测显示，Kimi K3.1 Pro在网络安全任务上的表现与Claude Mythos 5相当，该消息在Hacker News引发热议。",
+      "id": 41500,
+      "title": "MARGIN：解决漏洞检测数据不平衡的几何正则化框架",
+      "original_title": "MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection",
+      "summary": "本文提出 MARGIN 框架，通过自适应边界度量学习和超球面原型建模，缓解漏洞检测中频率和难度不平衡导致的几何畸变，在公开数据集上显著提升检测效果。",
       "primary_category": "AI for Sec",
-      "sub_category": "security_benchmark",
-      "score_total": 83.95,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "权威机构AISI的新靶场评测直观反映了前沿模型的安全攻防能力边界。安全团队应借此评估不同大模型在真实安全任务中的可用性，为选型提供参考。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50826435&hn_hot_date=2026-12-10",
-      "reader_url": "https://news.ycombinator.com/item?id=50826435&hn_hot_date=2026-12-10",
+      "sub_category": "vuln_discovery",
+      "score_total": 88.9,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "做漏洞挖掘和代码审计的 AI 工具开发者必看。如果模型在长尾漏洞类型上表现拉跨，本文的几何正则化方法能直接解决数据不平衡痛点，提升鲁棒性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2605.10240",
+      "reader_url": "https://arxiv.org/pdf/2605.10240",
       "image_url": null,
-      "author": {
-        "username": "giuliomagnifico",
-        "name": "giuliomagnifico",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-09T18:24:12",
-      "first_seen_at": "2026-12-10T00:04:17.398541",
-      "sub_category_label": "安全评测与Benchmark"
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-10T12:24:28.207203",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 41079,
