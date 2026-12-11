@@ -1,29 +1,9 @@
 {
-  "updated_at": "2026-12-11T08:05:39+08:00",
+  "updated_at": "2026-12-11T08:35:44+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 10,
+  "item_count": 8,
   "items": [
-    {
-      "id": 41500,
-      "title": "MARGIN：解决漏洞检测数据不平衡的几何正则化框架",
-      "original_title": "MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection",
-      "summary": "本文提出 MARGIN 框架，通过自适应边界度量学习和超球面原型建模，缓解漏洞检测中频率和难度不平衡导致的几何畸变，在公开数据集上显著提升检测效果。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 88.9,
-      "include_status": "breaking",
-      "item_type": "paper",
-      "recommendation_reason": "做漏洞挖掘和代码审计的 AI 工具开发者必看。如果模型在长尾漏洞类型上表现拉跨，本文的几何正则化方法能直接解决数据不平衡痛点，提升鲁棒性。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2605.10240",
-      "reader_url": "https://arxiv.org/pdf/2605.10240",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-10T05:00:00",
-      "first_seen_at": "2026-12-10T12:24:28.207203",
-      "sub_category_label": "漏洞挖掘"
-    },
     {
       "id": 41065,
       "title": "实战分享：利用AI从补丁差异生成PoC并绕过WAF",
@@ -125,46 +105,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 41516,
-      "title": "Freehand论文：极简Agent架构在多前沿模型上全面胜出",
-      "original_title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "summary": "论文提出Sutton的「苦涩教训」同样适用于Agent框架——预设prompt和工具集对强模型是束缚。Freehand仅提供shell、记忆和计量器，让模型自主决策，在Codex、Claude Code、Gemini CLI上以更低成本全面超越各家官方harness。",
-      "primary_category": "AI Tech",
-      "sub_category": "agent_architecture",
-      "score_total": 72.1,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "如果你在构建安全Agent，这篇结论很关键：别给强模型太多预设流程，让模型自己决策反而更好更省。赶紧对照检查你的Agent harness是不是过度工程化了。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.02442",
-      "reader_url": "https://arxiv.org/pdf/2612.02442",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-10T05:00:00",
-      "first_seen_at": "2026-12-10T12:33:27.732216",
-      "sub_category_label": "Agent 架构"
-    },
-    {
-      "id": 41503,
-      "title": "DMI-Lib：低开销提取大模型内部状态的推理观测系统",
-      "original_title": "Enabling Performant and Flexible Model-Internal Observability for LLM Inference",
-      "summary": "DMI-Lib 提出一种基于 GPU-CPU 内存抽象的系统，可在不显著影响推理性能（在线延迟开销<3%）的情况下，高效收集大模型内部状态和 hidden states，为在线监控和蒸馏提供支持。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_observability",
-      "score_total": 71.45,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做模型安全监控或运行时检测提示注入的团队需要频繁提取模型内部 hidden states。DMI-Lib 开源且解决了高性能推理下提取张量的瓶颈，值得作为底层基础设施集成到防御 Agent 中。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2605.11093",
-      "reader_url": "https://arxiv.org/pdf/2605.11093",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-10T05:00:00",
-      "first_seen_at": "2026-12-10T12:25:25.589927",
-      "sub_category_label": null
-    },
-    {
       "id": 41618,
       "title": "AI 发现互联网密码学漏洞引发业界焦虑",
       "original_title": "Cryptography for normies",
@@ -233,6 +173,31 @@
       "published_at": "2026-12-10T18:32:10",
       "first_seen_at": "2026-12-10T20:27:33.070278",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 41553,
+      "title": "反AI恶意软件新技巧：木马嵌入拒绝字符串与伪造良性判定",
+      "original_title": "RT @trompi: New anti-AI mw tricks this week:  ✅ Go trojans embed Anthropic's refusal string  ✅ fake installers plant \"verdict: BENIGN\"  ✅ v…",
+      "summary": "本周恶意软件出现规避AI检测的新手法，包括Go木马嵌入Anthropic拒绝字符串、假安装程序植入「verdict: BENIGN」标签等，试图欺骗AI安全分析工具。",
+      "primary_category": "AI for Sec",
+      "sub_category": "malware_detection",
+      "score_total": 66.21,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做AI恶意软件分析工具的团队必看。攻击者已开始针对AI检测器输出进行定向规避，如果你的检测逻辑依赖模型输出文本，现在就得加过滤和校验。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2131008311092777448",
+      "reader_url": "https://x.com/HackingLZ/status/2131008311092777448",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-10T12:49:08",
+      "first_seen_at": "2026-12-10T15:54:26.067197",
+      "sub_category_label": "恶意软件与威胁检测"
     }
   ]
 }
