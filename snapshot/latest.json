@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:37:01+08:00",
+  "updated_at": "2026-12-11T17:38:01+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 4,
@@ -45,31 +45,6 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
-      "id": 41065,
-      "title": "实战分享：利用AI从补丁差异生成PoC并绕过WAF",
-      "original_title": "I used one model to build this PoC from the patch diff last night. Other models helped me find variants that get past some WAF rules and other sigs. Long before AI, I’d already los",
-      "summary": "作者分享了使用AI模型根据补丁差异快速构建漏洞PoC，并借助其他模型生成变体以绕过WAF规则和签名的实战经验。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 76.69,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "展示了AI在漏洞利用生成和防御绕过上的真实落地效果。安全团队应关注AI在攻防侧的非对称优势，评估现有WAF和签名机制的鲁棒性。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2130773644607660141",
-      "reader_url": "https://x.com/HackingLZ/status/2130773644607660141",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-09T21:16:39",
-      "first_seen_at": "2026-12-10T21:32:17.873874",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 41741,
       "title": "AI Agent 生成 PDF 的字节级取证：写入器指纹与欺诈检测",
       "original_title": "Which Tool Writes the Bytes? Measuring How AI Agents Produce PDF Documents",
@@ -88,6 +63,31 @@
       "published_at": "2026-12-11T05:00:00",
       "first_seen_at": "2026-12-11T06:17:56.306160",
       "sub_category_label": null
+    },
+    {
+      "id": 41185,
+      "title": "Sysinternals 更新：ProcMon 支持 Agent 技能，Sysmon 迎来 Rust 重写",
+      "original_title": "RT @Sysinternals: 📦 We're excited to release ProcMon with agent skills support, Sysmon with a new Rust implementation, ProcExp with improve…",
+      "summary": "微软 Sysinternals 套件发布更新，ProcMon 新增 Agent 技能支持以赋能自动化分析，Sysmon 采用 Rust 重写提升安全性，ProcExp 亦有改进。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 74.19,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全调查标配 Sysinternals 开始拥抱 AI Agent。做自动化和 Agent 的团队应立刻关注 ProcMon 的 Agent 技能接口，它可能成为系统级行为分析的标准 harness。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HackingLZ/status/2130835507504365717",
+      "reader_url": "https://x.com/HackingLZ/status/2130835507504365717",
+      "image_url": null,
+      "author": {
+        "username": "HackingLZ",
+        "name": "Justin Elze",
+        "avatar_url": null,
+        "followers_count": 73559
+      },
+      "published_at": "2026-12-10T01:22:28",
+      "first_seen_at": "2026-12-11T03:33:06.230213",
+      "sub_category_label": "安全Agent"
     }
   ]
 }
