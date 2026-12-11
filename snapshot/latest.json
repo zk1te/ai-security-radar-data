@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:05:48+08:00",
+  "updated_at": "2026-12-11T09:36:00+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -55,31 +55,6 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
-      "id": 40743,
-      "title": "Shinigami 漏洞挖掘系统测试：DeepSeek 达成 8/8 漏洞发现",
-      "original_title": "some shinigami wins from this week, finding vulnerabilities in an already audited code.   - Astra (max) found 4/8  - Sol 5.6 (max) found 3/8 - shinigami with deepseek-v4.1-flash fo",
-      "summary": "Shinigami harness 搭配 deepseek-v4.1-flash 模型在已审计代码中发现全部 8 个漏洞，展现开源权重模型在自动化漏洞挖掘上的潜力。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 74.72,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "实测数据表明开源大模型结合优质 harness 已能在已审计代码中实现高检出率，漏洞挖掘团队应关注此类轻量级 Agent 方案的实战效果。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xAsm0d3us/status/2130624497615093792",
-      "reader_url": "https://x.com/0xAsm0d3us/status/2130624497615093792",
-      "image_url": "https://pbs.twimg.com/media/HZF_pgsa0AAOKAl.jpg",
-      "author": {
-        "username": "0xAsm0d3us",
-        "name": "devansh ⚡️",
-        "avatar_url": null,
-        "followers_count": 17983
-      },
-      "published_at": "2026-12-09T11:23:59",
-      "first_seen_at": "2026-12-10T13:31:21.896329",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 41563,
       "title": "Anthropic 探索无通用预言机的逻辑漏洞挖掘",
       "original_title": "Finding logic bugs without general-purpose bug oracles (@AnthropicAI)  https://t.co/2Uph6AAaDT  #infosec #llm",
@@ -103,6 +78,31 @@
       "published_at": "2026-12-10T16:07:26",
       "first_seen_at": "2026-12-10T16:27:14.974918",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 41125,
+      "title": "AI Agent Cairn自主发现并利用MONAI零日漏洞",
+      "original_title": "AI agents are now autonomously discovering and weaponizing zero-days — Cairn exploited a MONAI Label flaw with no human direction, compressing the window between disclosure and exp",
+      "summary": "AI Agent Cairn在无人工干预下自主发现并武器化MONAI Label零日漏洞，将披露到利用的时间窗口压缩至接近零，标志着漏洞利用生命周期的结构性变化。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 72.51,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "自主漏洞挖掘Agent正将理论威胁变为现实，安全团队须关注应急响应速度，并依赖微分段控制限制后渗透活动。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/aviatrixtrc/status/2130791730215579795",
+      "reader_url": "https://x.com/aviatrixtrc/status/2130791730215579795",
+      "image_url": null,
+      "author": {
+        "username": "aviatrixtrc",
+        "name": "Aviatrix Threat Research Center",
+        "avatar_url": null,
+        "followers_count": 1977
+      },
+      "published_at": "2026-12-09T22:28:31",
+      "first_seen_at": "2026-12-11T01:32:52.354761",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 41675,
