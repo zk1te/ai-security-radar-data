@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:38:01+08:00",
+  "updated_at": "2026-12-11T23:39:12+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 4,
@@ -45,6 +45,26 @@
       "sub_category_label": "安全评测与Benchmark"
     },
     {
+      "id": 41492,
+      "title": "Diffo：审计代码形式化验证的差分测试工具",
+      "original_title": "Diffo: Differential Auditing of Formalizations of Code",
+      "summary": "论文指出在 Lean 等证明助手中完成形式化验证并不意味着原始程序正确，模型与实际代码常存在差异。作者提出 Diffo 工具，通过差分测试审计形式化验证，在 34 个公开 Lean 模型中发现 148 个错误。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vulnerability_discovery",
+      "score_total": 81.3,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "该研究揭示了 AI 辅助形式化验证中“模型证明不等于代码正确”的盲区。安全团队在引入 AI Agent 编写形式化代码时，应警惕此类“验证幻觉”，可参考 Diffo 的差分审计思路规避风险。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.15219",
+      "reader_url": "https://arxiv.org/pdf/2612.15219",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-11T15:36:38.512564",
+      "sub_category_label": null
+    },
+    {
       "id": 41741,
       "title": "AI Agent 生成 PDF 的字节级取证：写入器指纹与欺诈检测",
       "original_title": "Which Tool Writes the Bytes? Measuring How AI Agents Produce PDF Documents",
@@ -63,31 +83,6 @@
       "published_at": "2026-12-11T05:00:00",
       "first_seen_at": "2026-12-11T06:17:56.306160",
       "sub_category_label": null
-    },
-    {
-      "id": 41185,
-      "title": "Sysinternals 更新：ProcMon 支持 Agent 技能，Sysmon 迎来 Rust 重写",
-      "original_title": "RT @Sysinternals: 📦 We're excited to release ProcMon with agent skills support, Sysmon with a new Rust implementation, ProcExp with improve…",
-      "summary": "微软 Sysinternals 套件发布更新，ProcMon 新增 Agent 技能支持以赋能自动化分析，Sysmon 采用 Rust 重写提升安全性，ProcExp 亦有改进。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 74.19,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "安全调查标配 Sysinternals 开始拥抱 AI Agent。做自动化和 Agent 的团队应立刻关注 ProcMon 的 Agent 技能接口，它可能成为系统级行为分析的标准 harness。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2130835507504365717",
-      "reader_url": "https://x.com/HackingLZ/status/2130835507504365717",
-      "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-10T01:22:28",
-      "first_seen_at": "2026-12-11T03:33:06.230213",
-      "sub_category_label": "安全Agent"
     }
   ]
 }
