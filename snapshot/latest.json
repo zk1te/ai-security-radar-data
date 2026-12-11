@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:40:23+08:00",
+  "updated_at": "2026-12-12T05:40:37+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -22,6 +22,26 @@
       "author": null,
       "published_at": "2026-12-10T05:00:00",
       "first_seen_at": "2026-12-11T15:36:38.512564",
+      "sub_category_label": null
+    },
+    {
+      "id": 41404,
+      "title": "LePallas：基于 Lean 4 的 TPU Pallas 内核形式化验证框架",
+      "original_title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "summary": "论文提出 LePallas 框架，利用 Lean 4 验证 TPU Pallas kernels 在 Mosaic MLIR 层面的执行安全性与功能等价性，发现数十个开源内核存在内存竞态等违规缺陷。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "model_security",
+      "score_total": 78.2,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "TPU 自定义内核是 AI 供应链中的盲区。本研究展示了用形式化方法在 MLIR 层面捕捉 DMA 同步和内存竞态缺陷，为基础设施安全审计提供思路。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14168",
+      "reader_url": "https://arxiv.org/pdf/2612.14168",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-11T21:36:40.385222",
       "sub_category_label": null
     },
     {
@@ -48,6 +68,31 @@
       "published_at": "2026-12-10T17:45:27",
       "first_seen_at": "2026-12-11T19:35:31.725722",
       "sub_category_label": null
+    },
+    {
+      "id": 41637,
+      "title": "0SECURITY：开源持久化 AI 安全代理平台",
+      "original_title": "0SECURITY – OPEN-SOURCE AI SECURITY AGENTS  0security is an open-source cybersecurity platform designed to deploy persistent AI agents that continuously identify and remediate secu",
+      "summary": "0security 是一个开源网络安全平台，可部署持久化 AI 代理持续识别和修复多技术栈安全风险，并支持灵活的 AI 模型集成。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 76.08,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "安全自动化团队可直接试用该开源项目，评估其在多技术栈漏洞修复中的实际落地效果与 Agent 编排能力。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/Anastasis_King/status/2131094638354186509",
+      "reader_url": "https://x.com/Anastasis_King/status/2131094638354186509",
+      "image_url": "https://pbs.twimg.com/media/HZMrRo8XwAAZx93.jpg",
+      "author": {
+        "username": "Anastasis_King",
+        "name": "Anastasis Vasileiadis",
+        "avatar_url": null,
+        "followers_count": 11667
+      },
+      "published_at": "2026-12-10T18:32:10",
+      "first_seen_at": "2026-12-11T21:35:59.717100",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 41563,
@@ -118,46 +163,6 @@
       "published_at": "2026-12-10T05:00:00",
       "first_seen_at": "2026-12-11T15:36:38.512564",
       "sub_category_label": "Agent 架构"
-    },
-    {
-      "id": 41487,
-      "title": "ProbeFuse：基于探测引导的代码预训练模型功能模块融合框架",
-      "original_title": "ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks",
-      "summary": "提出 ProbeFuse 框架，通过探测技术识别代码预训练模型中的词汇、语法和结构功能模块，并利用遗传算法融合这些模块以提升代码分类性能，同时降低部署时的硬件资源消耗。",
-      "primary_category": "AI Tech | AI for Sec",
-      "sub_category": "llm_architecture",
-      "score_total": 69.45,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做代码审计和漏洞挖掘的团队看过来：这篇文章提供了一种低成本裁剪和融合代码大模型的方法。用遗传算法挑出有用的模块拼起来，既能省显卡又能提精度，非常适合部署在本地跑安全代码分析任务。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.14450",
-      "reader_url": "https://arxiv.org/pdf/2612.14450",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-10T05:00:00",
-      "first_seen_at": "2026-12-11T15:36:38.512564",
-      "sub_category_label": null
-    },
-    {
-      "id": 41476,
-      "title": "CompassRAG：结合动态证据记忆的多轮 GraphRAG 框架",
-      "original_title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
-      "summary": "该论文提出 CompassRAG 框架，通过构建动态证据图（DEG）作为显式工作记忆，解决多轮 GraphRAG 推理中早期证据隐式和检索适应性弱的问题，在多跳问答基准上表现优于基线。",
-      "primary_category": "AI Tech",
-      "sub_category": "llm_architecture",
-      "score_total": 68.65,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "安全 Agent 做多步溯源时常受限于上下文丢失。该文提出的动态证据图机制可作参考，用于优化安全知识库的多轮检索与长程推理。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.14996",
-      "reader_url": "https://arxiv.org/pdf/2612.14996",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-10T05:00:00",
-      "first_seen_at": "2026-12-11T15:36:38.512564",
-      "sub_category_label": "LLM 架构"
     }
   ]
 }
