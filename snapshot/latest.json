@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T08:35:44+08:00",
+  "updated_at": "2026-12-11T09:05:48+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
     {
       "id": 41065,
@@ -105,6 +105,26 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 41675,
+      "title": "自主红队 Agent Decepticon 星标破万",
+      "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 0 stars today",
+      "summary": "BitterSecurity/Decepticon 是一款基于 LangChain/LangGraph 构建的自主红队渗透测试 Agent，近期在 GitHub 上星标突破一万。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 71.95,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "关注基于 LLM 的自动化渗透测试 Agent 落地热度，对评估当前 AI 自动化红队工具的能力与实用边界有直接参考价值。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-11&since=weekly",
+      "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-11&since=weekly",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T07:36:23",
+      "first_seen_at": "2026-12-11T00:56:34.246596",
+      "sub_category_label": "安全Agent"
+    },
+    {
       "id": 41618,
       "title": "AI 发现互联网密码学漏洞引发业界焦虑",
       "original_title": "Cryptography for normies",
@@ -150,54 +170,44 @@
       "sub_category_label": null
     },
     {
-      "id": 41637,
-      "title": "0SECURITY：开源持久化 AI 安全代理平台",
-      "original_title": "0SECURITY – OPEN-SOURCE AI SECURITY AGENTS  0security is an open-source cybersecurity platform designed to deploy persistent AI agents that continuously identify and remediate secu",
-      "summary": "0security 是一个开源网络安全平台，可部署持久化 AI 代理持续识别和修复多技术栈安全风险，并支持灵活的 AI 模型集成。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 68.58,
+      "id": 41681,
+      "title": "编码Agent上下文插件context-mode：沙箱隔离工具输出",
+      "original_title": "GitHub Trending: mksglu/context-mode gained 438 stars today",
+      "summary": "开源插件 context-mode 通过沙箱和 SQLite FTS5 检索，将工具输出排除在编码 Agent 上下文之外，减少 99% 的上下文字节，间接防御上下文污染和注入风险。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 70.2,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "安全自动化团队可直接试用该开源项目，评估其在多技术栈漏洞修复中的实际落地效果与 Agent 编排能力。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/Anastasis_King/status/2131094638354186509",
-      "reader_url": "https://x.com/Anastasis_King/status/2131094638354186509",
-      "image_url": "https://pbs.twimg.com/media/HZMrRo8XwAAZx93.jpg",
-      "author": {
-        "username": "Anastasis_King",
-        "name": "Anastasis Vasileiadis",
-        "avatar_url": null,
-        "followers_count": 11667
-      },
-      "published_at": "2026-12-10T18:32:10",
-      "first_seen_at": "2026-12-10T20:27:33.070278",
-      "sub_category_label": "安全Agent"
+      "recommendation_reason": "开发安全 Agent 或使用编码助手时，工具输出直接塞入上下文极易导致注入或 OOM。该插件的沙箱隔离思路值得借鉴，可直接用于加固 Agent 输入边界。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/mksglu/context-mode?github_trending_date=2026-12-11&since=daily",
+      "reader_url": "https://github.com/mksglu/context-mode?github_trending_date=2026-12-11&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T12:02:11",
+      "first_seen_at": "2026-12-11T00:57:02.174452",
+      "sub_category_label": null
     },
     {
-      "id": 41553,
-      "title": "反AI恶意软件新技巧：木马嵌入拒绝字符串与伪造良性判定",
-      "original_title": "RT @trompi: New anti-AI mw tricks this week:  ✅ Go trojans embed Anthropic's refusal string  ✅ fake installers plant \"verdict: BENIGN\"  ✅ v…",
-      "summary": "本周恶意软件出现规避AI检测的新手法，包括Go木马嵌入Anthropic拒绝字符串、假安装程序植入「verdict: BENIGN」标签等，试图欺骗AI安全分析工具。",
+      "id": 41685,
+      "title": "worldmonitor：支持 MCP 的开源全球情报仪表板登上 GitHub Trending",
+      "original_title": "GitHub Trending: koala73/worldmonitor gained 239 stars today",
+      "summary": "开源项目 worldmonitor 提供实时全球地缘政治、冲突和航运风险情报，并内置 MCP 服务器，方便安全 Agent 自动化接入分析。",
       "primary_category": "AI for Sec",
-      "sub_category": "malware_detection",
-      "score_total": 66.21,
+      "sub_category": "threat_intel_platform",
+      "score_total": 69.16,
       "include_status": "included",
       "item_type": "news",
-      "recommendation_reason": "做AI恶意软件分析工具的团队必看。攻击者已开始针对AI检测器输出进行定向规避，如果你的检测逻辑依赖模型输出文本，现在就得加过滤和校验。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/HackingLZ/status/2131008311092777448",
-      "reader_url": "https://x.com/HackingLZ/status/2131008311092777448",
+      "recommendation_reason": "做威胁情报和态势感知的人可以关注，它的 MCP 接口能直接给安全 Agent 喂实时地缘和冲突数据，省掉自己写爬虫和适配的功夫。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/koala73/worldmonitor?github_trending_date=2026-12-11&since=daily",
+      "reader_url": "https://github.com/koala73/worldmonitor?github_trending_date=2026-12-11&since=daily",
       "image_url": null,
-      "author": {
-        "username": "HackingLZ",
-        "name": "Justin Elze",
-        "avatar_url": null,
-        "followers_count": 73559
-      },
-      "published_at": "2026-12-10T12:49:08",
-      "first_seen_at": "2026-12-10T15:54:26.067197",
-      "sub_category_label": "恶意软件与威胁检测"
+      "author": null,
+      "published_at": "2026-12-10T22:47:49",
+      "first_seen_at": "2026-12-11T00:57:59.721867",
+      "sub_category_label": "威胁情报平台"
     }
   ]
 }
