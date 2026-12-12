@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T11:41:11+08:00",
+  "updated_at": "2026-12-12T13:41:19+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 7,
   "items": [
     {
       "id": 41337,
@@ -135,54 +135,24 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 41563,
-      "title": "Anthropic 探索无通用预言机的逻辑漏洞挖掘",
-      "original_title": "Finding logic bugs without general-purpose bug oracles (@AnthropicAI)  https://t.co/2Uph6AAaDT  #infosec #llm",
-      "summary": "Anthropic 发文探讨在缺乏通用 Bug 预言机的情况下，利用 LLM 寻找逻辑漏洞的方法，属于 AI 辅助漏洞挖掘的前沿进展。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 74.41,
+      "id": 41376,
+      "title": "LLM 实证发现的「保质期」：超四成已失效",
+      "original_title": "The Shelf Life of LLM Findings",
+      "summary": "纵向重新评估50个 LLM 实证发现，发现44%已失效，平均寿命约14.7个月，且所有关于推理的发现均已失效或减弱，呼吁建立动态测试 LLM 失败模式的机制。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 71.15,
       "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做漏洞挖掘和代码审计的人必看。逻辑漏洞向来难用 Fuzzing 暴力发现，Anthropic 这篇指出了 LLM 在此场景的潜力，值得立刻去看看它的具体实现思路和适用边界。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/0xor0ne/status/2131058216238760390",
-      "reader_url": "https://x.com/0xor0ne/status/2131058216238760390",
+      "item_type": "paper",
+      "recommendation_reason": "安全团队和红队需警惕：基于旧模型得出的失败模式或安全对齐结论在迭代后大概率会失效。应引入动态评测基准，避免用过期数据指导当前防御策略。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14811",
+      "reader_url": "https://arxiv.org/pdf/2612.14811",
       "image_url": null,
-      "author": {
-        "username": "0xor0ne",
-        "name": "0xor0ne",
-        "avatar_url": null,
-        "followers_count": 93861
-      },
-      "published_at": "2026-12-10T16:07:26",
-      "first_seen_at": "2026-12-11T17:35:08.842113",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 41557,
-      "title": "Rapid7推出MCP网关：将SIEM数据接入AI工作流",
-      "original_title": "Introducing Rapid7 MCP Gateway, now connecting supported Rapid7 SIEM data to your team’s approved AI tools.  Analysts can ask a question, follow a lead, and review the SIEM records",
-      "summary": "Rapid7发布MCP Gateway，允许安全分析师在自选的AI工具中直接提问、追踪线索并查看背后的SIEM记录。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 71.26,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "给SOC团队看的落地动态。MCP协议正在打通SIEM和AI助手，如果你在调研如何让大模型直接消费安全告警和日志，这提供了现成的商用参考路径。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/rapid7/status/2131026398110195795",
-      "reader_url": "https://x.com/rapid7/status/2131026398110195795",
-      "image_url": "https://pbs.twimg.com/media/HZHdybEXgAEHfZK.jpg",
-      "author": {
-        "username": "rapid7",
-        "name": "Rapid7",
-        "avatar_url": null,
-        "followers_count": 125929
-      },
-      "published_at": "2026-12-10T14:01:00",
-      "first_seen_at": "2026-12-11T17:35:08.842113",
-      "sub_category_label": "安全Agent"
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T03:36:49.631483",
+      "sub_category_label": "模型评测"
     }
   ]
 }
