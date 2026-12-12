@@ -1,0 +1,1507 @@
+{
+  "date": "2026-12-12",
+  "candidate_count": 24,
+  "selected_count": 3,
+  "cover_title": "利用安全修复合成静态分析规则以检测变体漏洞",
+  "lead_takeaway": "今天主要信号集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, AI for Sec | AI Tech, AI Tech | AI for Sec, Sec for AI | AI Tech，最高优先级条目是「利用安全修复合成静态分析规则以检测变体漏洞」，建议按分数先处理前三条。",
+  "digest_points": [
+    "01 漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。",
+    "02 从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。",
+    "03 大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。"
+  ],
+  "judgement": [
+    "01 漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。",
+    "02 从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。",
+    "03 大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。"
+  ],
+  "top_items": [
+    {
+      "id": 40861,
+      "title": "利用安全修复合成静态分析规则以检测变体漏洞",
+      "original_title": "A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds",
+      "summary": "论文提出 VulFix2Rule，将安全修复转化为静态分析规则的验收测试，用于检测兄弟函数或旧版本中的变体漏洞，有效降低大模型检查器的误报率并发现 521 个未修补漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 92.7,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.12464",
+      "reader_url": "https://arxiv.org/pdf/2612.12464",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 41290,
+      "title": "JSIR：面向反混淆的可逆 JavaScript 中间表示",
+      "original_title": "JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation",
+      "summary": "论文提出基于 MLIR 的可逆中间表示 JSIR，通过结合静态数据流分析和动态执行，实现了高精度的 JavaScript 代码往返转换与反混淆，并已应用于 LLM 引导的反混淆生产环境。",
+      "primary_category": "AI for Sec",
+      "sub_category": "deobfuscation",
+      "score_total": 88.85,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14022",
+      "reader_url": "https://arxiv.org/pdf/2612.14022",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T09:37:05.150201",
+      "sub_category_label": null
+    },
+    {
+      "id": 40875,
+      "title": "LLM Agent 助力硬件模型检查突破 IC3 瓶颈",
+      "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "CLAD 方法利用 LLM Agent 从 RTL 代码推断设计语义，分解 IC3 证明缺口生成辅助属性，成功证明了现有工具无法在 5 小时内解决的 RISC-V 处理器属性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "formal_verification",
+      "score_total": 87.95,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.11771",
+      "reader_url": "https://arxiv.org/pdf/2612.11771",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": null
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 41337,
+      "title": "DT-Lab：科学LLM代理统一红队测试平台与基准",
+      "original_title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "summary": "DT-Lab 是一个针对科学领域 LLM 代理的红队测试平台与基准，通过提供 113 个真实科学工具并利用自适应红队代理进行攻击，揭示了前沿模型在 CBRN 等领域的防护存在显著差异与不足。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "agent_security | security_benchmark",
+      "score_total": 86.15,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "该平台发布了八千多条攻击轨迹与 87 个红队技能，安全团队可直接用于评估 LLM Agent 在敏感领域的滥用风险，是构建红队测试流程的实战参考。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14029",
+      "reader_url": "https://arxiv.org/pdf/2612.14029",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T03:36:49.631483",
+      "sub_category_label": null
+    },
+    {
+      "id": 41265,
+      "title": "联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究",
+      "original_title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+      "summary": "本文探讨了在跨IoT测试床异构场景下，个性化联邦学习及微调如何提升入侵检测表现，并评估了不同聚合方法抵御符号翻转攻击的鲁棒性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "intrusion_detection",
+      "score_total": 84.55,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "对想用联邦学习解决跨机构数据孤岛的威胁检测团队很有参考价值。论文不仅给出了个性化联邦在异构网络中的实际表现，还实测了范数裁剪防投毒和按客户端调阈值降误报的有效性，落地细节满。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.13972",
+      "reader_url": "https://arxiv.org/pdf/2612.13972",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": null
+    },
+    {
+      "id": 41271,
+      "title": "Claris：LLM 引导的 IoT 源码污点分析与漏洞发现",
+      "original_title": "When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code",
+      "summary": "提出基于 LLM-agent 的源码污点分析框架 Claris，通过反向约束分析和符号验证引擎解决传统二进制分析的语义鸿沟，在真实固件中召回率达 92.8% 并发现 132 个未知漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 84.3,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "做漏洞挖掘和代码审计的必读。看 Claris 怎么把 LLM 语义理解与符号验证结合解决传统静态分析痛点，这种 Agent 驱动的左移检测思路非常值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14384",
+      "reader_url": "https://arxiv.org/pdf/2612.14384",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T09:37:05.150201",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 41081,
+      "title": "Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架",
+      "original_title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "summary": "本文提出 Agentic-Grep 框架，通过轨迹感知的上下文管理和基于后续操作反馈训练的重排序机制，优化编码代理的 grep 检索效率，显著降低 token 消耗并提升软件问题定位准确度。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 82.8,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "面向做代码审计和漏洞修复的自动化 Agent 开发者。其 trajectory-aware 重排序和反馈训练机制能有效缓解长上下文带来的 token 爆炸和检索失焦问题，为构建低成本的安全代码分析 Agent 提供了直接可借鉴的工程思路。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.13150",
+      "reader_url": "https://arxiv.org/pdf/2612.13150",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 41304,
+      "title": "OTKnow 基准测试：评估 LLM 对操作技术设备的知识",
+      "original_title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+      "summary": "论文提出 OTKnow 基准测试，评估 11 个大模型在 OT 设备配置知识上的闭卷及 RAG 表现，发现小模型在提供正确上下文时也能媲美前沿模型，支持气隙环境下的本地部署。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "security_benchmark",
+      "score_total": 82.4,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "对工控安全从业者极具参考价值，它量化了 LLM 在安全操作 OT 设备时的基线知识盲区，并验证了本地小模型结合 RAG 在气隙环境的可行性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.15217",
+      "reader_url": "https://arxiv.org/pdf/2612.15217",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T03:36:49.631483",
+      "sub_category_label": null
+    },
+    {
+      "id": 40862,
+      "title": "Rosetta：基于强化学习与差异执行的二进制反编译优化",
+      "original_title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+      "summary": "Rosetta 利用四阶段强化学习优化 LLM 反编译 Ghidra 伪代码，结合差分模糊测试与 ASan/UBSan 验证，有效避免了模型抹除内存安全漏洞的问题，并产出 78 个 ASan 验证的 PoC。",
+      "primary_category": "AI for Sec",
+      "sub_category": "binary_security",
+      "score_total": 80.6,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "做二进制安全和漏洞挖掘的兄弟必看。Rosetta 不仅提升了反编译代码的可读性，更通过 Crash Parity 机制解决了 LLM 修代码时容易破坏漏洞触发路径的大坑，直接产出可用 PoC。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.12500",
+      "reader_url": "https://arxiv.org/pdf/2612.12500",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 41279,
+      "title": "LLM 驱动的无人机入侵检测系统：少样本下超越传统 ML",
+      "original_title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
+      "summary": "该研究利用指令微调的 LLM 进行无人机网络入侵检测，将网络流量序列化为文本提示。在 UAV-ID 数据集上仅用 5000 样本便实现 84.54% 的 F1 值，显著优于使用双倍数据的传统机器学习基线。",
+      "primary_category": "AI for Sec",
+      "sub_category": "threat_detection",
+      "score_total": 79.9,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "展示了 LLM 处理表格型流量数据并在小样本下实现高精度威胁检测的潜力。安全团队可借鉴其流量序列化提示工程，应对新威胁场景下的冷启动数据匮乏问题。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.15196",
+      "reader_url": "https://arxiv.org/pdf/2612.15196",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T09:37:05.150201",
+      "sub_category_label": "威胁检测"
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 40861,
+        "title": "利用安全修复合成静态分析规则以检测变体漏洞",
+        "original_title": "A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds",
+        "summary": "论文提出 VulFix2Rule，将安全修复转化为静态分析规则的验收测试，用于检测兄弟函数或旧版本中的变体漏洞，有效降低大模型检查器的误报率并发现 521 个未修补漏洞。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 92.7,
+        "include_status": "breaking",
+        "item_type": "paper",
+        "recommendation_reason": "漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.12464",
+        "reader_url": "https://arxiv.org/pdf/2612.12464",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 41290,
+        "title": "JSIR：面向反混淆的可逆 JavaScript 中间表示",
+        "original_title": "JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation",
+        "summary": "论文提出基于 MLIR 的可逆中间表示 JSIR，通过结合静态数据流分析和动态执行，实现了高精度的 JavaScript 代码往返转换与反混淆，并已应用于 LLM 引导的反混淆生产环境。",
+        "primary_category": "AI for Sec",
+        "sub_category": "deobfuscation",
+        "score_total": 88.85,
+        "include_status": "breaking",
+        "item_type": "paper",
+        "recommendation_reason": "从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.14022",
+        "reader_url": "https://arxiv.org/pdf/2612.14022",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T09:37:05.150201",
+        "sub_category_label": null
+      },
+      {
+        "id": 40875,
+        "title": "LLM Agent 助力硬件模型检查突破 IC3 瓶颈",
+        "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "summary": "CLAD 方法利用 LLM Agent 从 RTL 代码推断设计语义，分解 IC3 证明缺口生成辅助属性，成功证明了现有工具无法在 5 小时内解决的 RISC-V 处理器属性。",
+        "primary_category": "AI for Sec",
+        "sub_category": "formal_verification",
+        "score_total": 87.95,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.11771",
+        "reader_url": "https://arxiv.org/pdf/2612.11771",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": null
+      },
+      {
+        "id": 41265,
+        "title": "联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究",
+        "original_title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+        "summary": "本文探讨了在跨IoT测试床异构场景下，个性化联邦学习及微调如何提升入侵检测表现，并评估了不同聚合方法抵御符号翻转攻击的鲁棒性。",
+        "primary_category": "AI for Sec",
+        "sub_category": "intrusion_detection",
+        "score_total": 84.55,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "对想用联邦学习解决跨机构数据孤岛的威胁检测团队很有参考价值。论文不仅给出了个性化联邦在异构网络中的实际表现，还实测了范数裁剪防投毒和按客户端调阈值降误报的有效性，落地细节满。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.13972",
+        "reader_url": "https://arxiv.org/pdf/2612.13972",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": null
+      },
+      {
+        "id": 41271,
+        "title": "Claris：LLM 引导的 IoT 源码污点分析与漏洞发现",
+        "original_title": "When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code",
+        "summary": "提出基于 LLM-agent 的源码污点分析框架 Claris，通过反向约束分析和符号验证引擎解决传统二进制分析的语义鸿沟，在真实固件中召回率达 92.8% 并发现 132 个未知漏洞。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 84.3,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "做漏洞挖掘和代码审计的必读。看 Claris 怎么把 LLM 语义理解与符号验证结合解决传统静态分析痛点，这种 Agent 驱动的左移检测思路非常值得借鉴。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.14384",
+        "reader_url": "https://arxiv.org/pdf/2612.14384",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T09:37:05.150201",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 41081,
+        "title": "Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架",
+        "original_title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+        "summary": "本文提出 Agentic-Grep 框架，通过轨迹感知的上下文管理和基于后续操作反馈训练的重排序机制，优化编码代理的 grep 检索效率，显著降低 token 消耗并提升软件问题定位准确度。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 82.8,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "面向做代码审计和漏洞修复的自动化 Agent 开发者。其 trajectory-aware 重排序和反馈训练机制能有效缓解长上下文带来的 token 爆炸和检索失焦问题，为构建低成本的安全代码分析 Agent 提供了直接可借鉴的工程思路。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.13150",
+        "reader_url": "https://arxiv.org/pdf/2612.13150",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 40862,
+        "title": "Rosetta：基于强化学习与差异执行的二进制反编译优化",
+        "original_title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+        "summary": "Rosetta 利用四阶段强化学习优化 LLM 反编译 Ghidra 伪代码，结合差分模糊测试与 ASan/UBSan 验证，有效避免了模型抹除内存安全漏洞的问题，并产出 78 个 ASan 验证的 PoC。",
+        "primary_category": "AI for Sec",
+        "sub_category": "binary_security",
+        "score_total": 80.6,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "做二进制安全和漏洞挖掘的兄弟必看。Rosetta 不仅提升了反编译代码的可读性，更通过 Crash Parity 机制解决了 LLM 修代码时容易破坏漏洞触发路径的大坑，直接产出可用 PoC。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.12500",
+        "reader_url": "https://arxiv.org/pdf/2612.12500",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": "二进制安全"
+      },
+      {
+        "id": 41279,
+        "title": "LLM 驱动的无人机入侵检测系统：少样本下超越传统 ML",
+        "original_title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
+        "summary": "该研究利用指令微调的 LLM 进行无人机网络入侵检测，将网络流量序列化为文本提示。在 UAV-ID 数据集上仅用 5000 样本便实现 84.54% 的 F1 值，显著优于使用双倍数据的传统机器学习基线。",
+        "primary_category": "AI for Sec",
+        "sub_category": "threat_detection",
+        "score_total": 79.9,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "展示了 LLM 处理表格型流量数据并在小样本下实现高精度威胁检测的潜力。安全团队可借鉴其流量序列化提示工程，应对新威胁场景下的冷启动数据匮乏问题。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.15196",
+        "reader_url": "https://arxiv.org/pdf/2612.15196",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T09:37:05.150201",
+        "sub_category_label": "威胁检测"
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 41376,
+        "title": "LLM 实证发现的「保质期」：超四成已失效",
+        "original_title": "The Shelf Life of LLM Findings",
+        "summary": "纵向重新评估50个 LLM 实证发现，发现44%已失效，平均寿命约14.7个月，且所有关于推理的发现均已失效或减弱，呼吁建立动态测试 LLM 失败模式的机制。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 71.15,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "安全团队和红队需警惕：基于旧模型得出的失败模式或安全对齐结论在迭代后大概率会失效。应引入动态评测基准，避免用过期数据指导当前防御策略。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.14811",
+        "reader_url": "https://arxiv.org/pdf/2612.14811",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T03:36:49.631483",
+        "sub_category_label": "模型评测"
+      }
+    ],
+    "Sec for AI | AI for Sec": [
+      {
+        "id": 41337,
+        "title": "DT-Lab：科学LLM代理统一红队测试平台与基准",
+        "original_title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+        "summary": "DT-Lab 是一个针对科学领域 LLM 代理的红队测试平台与基准，通过提供 113 个真实科学工具并利用自适应红队代理进行攻击，揭示了前沿模型在 CBRN 等领域的防护存在显著差异与不足。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "agent_security | security_benchmark",
+        "score_total": 86.15,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "该平台发布了八千多条攻击轨迹与 87 个红队技能，安全团队可直接用于评估 LLM Agent 在敏感领域的滥用风险，是构建红队测试流程的实战参考。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.14029",
+        "reader_url": "https://arxiv.org/pdf/2612.14029",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T03:36:49.631483",
+        "sub_category_label": null
+      },
+      {
+        "id": 41620,
+        "title": "Python 库 orjson 存在5个未修复漏洞，OpenAI 团队披露存在 RCE 风险",
+        "original_title": "🚨 A Python library with 238 MILLION monthly downloads has 5 unpatched security flaws.  OpenAI and Trail of Bits uncovered bugs in orjson that could enable remote code execution, pr",
+        "summary": "OpenAI 与 Trail of Bits 发现超流行 Python 库 orjson 存在5个未修复安全漏洞，可导致远程代码执行、提权和数据泄露，研究员建议立即迁移。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "ai_supply_chain | vuln_discovery",
+        "score_total": 77.98,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "orjson 月下载量超两亿次，是 AI 系统常见依赖。这波漏洞无补丁且涉及 RCE，安全团队应立刻排查环境中的 orjson 版本并评估迁移风险。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2131082881326022704",
+        "reader_url": "https://x.com/TheHackersNews/status/2131082881326022704",
+        "image_url": "https://pbs.twimg.com/media/HZMgk0oa0AAci-8.jpg",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-10T17:45:27",
+        "first_seen_at": "2026-12-11T19:35:31.725722",
+        "sub_category_label": null
+      },
+      {
+        "id": 41077,
+        "title": "研究指编码Agent对流程要求遵循率仅三成",
+        "original_title": "Coding Agents (Don't) Adhere to Process Requirements",
+        "summary": "通过在SWE-bench上对编码Agent进行指令变异测试，发现当前模型对过程要求遵循率极低且容易脑补，表明在安全开发流程中不能盲目信任Agent的执行结果。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "agent_security",
+        "score_total": 76.4,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "安全团队用 Agent 自动修漏洞时别盲目信任，这篇论文揭示它只执行一半的指令流程，且去掉要求后还会脑补执行。必须加运行时校验。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.12229",
+        "reader_url": "https://arxiv.org/pdf/2612.12229",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": null
+      }
+    ],
+    "AI for Sec | AI Tech": [
+      {
+        "id": 41304,
+        "title": "OTKnow 基准测试：评估 LLM 对操作技术设备的知识",
+        "original_title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+        "summary": "论文提出 OTKnow 基准测试，评估 11 个大模型在 OT 设备配置知识上的闭卷及 RAG 表现，发现小模型在提供正确上下文时也能媲美前沿模型，支持气隙环境下的本地部署。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "security_benchmark",
+        "score_total": 82.4,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "对工控安全从业者极具参考价值，它量化了 LLM 在安全操作 OT 设备时的基线知识盲区，并验证了本地小模型结合 RAG 在气隙环境的可行性。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.15217",
+        "reader_url": "https://arxiv.org/pdf/2612.15217",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T03:36:49.631483",
+        "sub_category_label": null
+      },
+      {
+        "id": 41346,
+        "title": "ATLAS：基于日志模板的 Agent 搜索框架加速根因分析",
+        "original_title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+        "summary": "提出 ATLAS Agent 框架，以日志模板而非原始日志为检索单元，结合 LogEmbed 编码器与混合检索策略，解决自然语言查询日志的语义鸿沟；同时发布 TEMPLAR 基准，工业部署显著缩短调查周期。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "security_agent | agent_architecture",
+        "score_total": 76.55,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "做安全运维和日志分析的工程师该看。它把传统关键字搜索升级为自然语言语义检索，并开源了 TEMPLAR 基准，可直接借鉴用于构建安全事件响应中的自动化日志分析 Agent。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.14245",
+        "reader_url": "https://arxiv.org/pdf/2612.14245",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-12T03:36:49.631483",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech | AI for Sec": [
+      {
+        "id": 41748,
+        "title": "生成式 AI 评测结论高度脆弱：设计选择左右结果",
+        "original_title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "summary": "论文分析了 40 篇关于生成式 AI 简历筛选偏见的研究，发现因评估设计维度差异，高达 81% 的结论会被改变，并提出大规模敏感性分析的新目标。",
+        "primary_category": "AI Tech | AI for Sec",
+        "sub_category": "model_evaluation",
+        "score_total": 78.7,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "做安全评测和刷榜的团队必看：生成式 AI 评估结果高度依赖设计选择，换个小维度结论可能反转。评估漏洞挖掘 Agent 时，别轻信单一榜单分数，小心落入评测设计陷阱。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.15599",
+        "reader_url": "https://arxiv.org/pdf/2612.15599",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-11T05:00:00",
+        "first_seen_at": "2026-12-12T09:37:05.150201",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 41404,
+        "title": "LePallas：基于 Lean 4 的 TPU Pallas 内核形式化验证框架",
+        "original_title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+        "summary": "论文提出 LePallas 框架，利用 Lean 4 验证 TPU Pallas kernels 在 Mosaic MLIR 层面的执行安全性与功能等价性，发现数十个开源内核存在内存竞态等违规缺陷。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "model_security",
+        "score_total": 78.2,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "TPU 自定义内核是 AI 供应链中的盲区。本研究展示了用形式化方法在 MLIR 层面捕捉 DMA 同步和内存竞态缺陷，为基础设施安全审计提供思路。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.14168",
+        "reader_url": "https://arxiv.org/pdf/2612.14168",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-10T05:00:00",
+        "first_seen_at": "2026-12-11T21:36:40.385222",
+        "sub_category_label": null
+      },
+      {
+        "id": 40989,
+        "title": "话语边界如何影响语言模型的上下文检索与权重",
+        "original_title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+        "summary": "该研究揭示了标点和聊天模板分隔符等话语边界会改变语言模型对上下文信息的检索与有效权重，甚至可能扭转模型原本的信息偏好。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "model_security",
+        "score_total": 73.7,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "揭示了聊天模板分隔符如何显著改变模型对上下文证据的权重。做提示注入防御或 Agent 上下文隔离的人必须看，能帮你理解为什么简单的分隔符可能防不住上下文操纵。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.12193",
+        "reader_url": "https://arxiv.org/pdf/2612.12193",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-09T05:00:00",
+        "first_seen_at": "2026-12-12T15:37:13.233889",
+        "sub_category_label": null
+      },
+      {
+        "id": 41757,
+        "title": "基于因果图发现的 Agent 技能归因与有害上下文消除",
+        "original_title": "Agentic Skill Attribution via Causal Graph Discovery",
+        "summary": "本文提出 SACD 框架，通过因果图发现量化 LLM Agent 技能文档中各文本块对任务成败的影响，支持事后移除有害文本块提升成功率，以及事前预测技能引发的行为。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 72.9,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做安全Agent的团队必须关注上下文投毒和指令污染，SACD提供了量化审计技能文档影响的新手段。不仅能提升Agent鲁棒性，还能直接用于防御针对技能库的恶意篡改或无意引入的有害上下文。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.15898",
+        "reader_url": "https://arxiv.org/pdf/2612.15898",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-11T05:00:00",
+        "first_seen_at": "2026-12-12T09:37:05.150201",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 40861,
+            "title": "利用安全修复合成静态分析规则以检测变体漏洞",
+            "original_title": "A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds",
+            "summary": "论文提出 VulFix2Rule，将安全修复转化为静态分析规则的验收测试，用于检测兄弟函数或旧版本中的变体漏洞，有效降低大模型检查器的误报率并发现 521 个未修补漏洞。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 92.7,
+            "include_status": "breaking",
+            "item_type": "paper",
+            "recommendation_reason": "漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.12464",
+            "reader_url": "https://arxiv.org/pdf/2612.12464",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 41271,
+            "title": "Claris：LLM 引导的 IoT 源码污点分析与漏洞发现",
+            "original_title": "When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code",
+            "summary": "提出基于 LLM-agent 的源码污点分析框架 Claris，通过反向约束分析和符号验证引擎解决传统二进制分析的语义鸿沟，在真实固件中召回率达 92.8% 并发现 132 个未知漏洞。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 84.3,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "做漏洞挖掘和代码审计的必读。看 Claris 怎么把 LLM 语义理解与符号验证结合解决传统静态分析痛点，这种 Agent 驱动的左移检测思路非常值得借鉴。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.14384",
+            "reader_url": "https://arxiv.org/pdf/2612.14384",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 41563,
+            "title": "Anthropic 探索无通用预言机的逻辑漏洞挖掘",
+            "original_title": "Finding logic bugs without general-purpose bug oracles (@AnthropicAI)  https://t.co/2Uph6AAaDT  #infosec #llm",
+            "summary": "Anthropic 发文探讨在缺乏通用 Bug 预言机的情况下，利用 LLM 寻找逻辑漏洞的方法，属于 AI 辅助漏洞挖掘的前沿进展。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 74.41,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做漏洞挖掘和代码审计的人必看。逻辑漏洞向来难用 Fuzzing 暴力发现，Anthropic 这篇指出了 LLM 在此场景的潜力，值得立刻去看看它的具体实现思路和适用边界。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2131058216238760390",
+            "reader_url": "https://x.com/0xor0ne/status/2131058216238760390",
+            "image_url": null,
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-12-10T16:07:26",
+            "first_seen_at": "2026-12-11T17:35:08.842113",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "deobfuscation": {
+        "label": "deobfuscation",
+        "items": [
+          {
+            "id": 41290,
+            "title": "JSIR：面向反混淆的可逆 JavaScript 中间表示",
+            "original_title": "JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation",
+            "summary": "论文提出基于 MLIR 的可逆中间表示 JSIR，通过结合静态数据流分析和动态执行，实现了高精度的 JavaScript 代码往返转换与反混淆，并已应用于 LLM 引导的反混淆生产环境。",
+            "primary_category": "AI for Sec",
+            "sub_category": "deobfuscation",
+            "score_total": 88.85,
+            "include_status": "breaking",
+            "item_type": "paper",
+            "recommendation_reason": "从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.14022",
+            "reader_url": "https://arxiv.org/pdf/2612.14022",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "formal_verification": {
+        "label": "formal_verification",
+        "items": [
+          {
+            "id": 40875,
+            "title": "LLM Agent 助力硬件模型检查突破 IC3 瓶颈",
+            "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+            "summary": "CLAD 方法利用 LLM Agent 从 RTL 代码推断设计语义，分解 IC3 证明缺口生成辅助属性，成功证明了现有工具无法在 5 小时内解决的 RISC-V 处理器属性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "formal_verification",
+            "score_total": 87.95,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.11771",
+            "reader_url": "https://arxiv.org/pdf/2612.11771",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "intrusion_detection": {
+        "label": "intrusion_detection",
+        "items": [
+          {
+            "id": 41265,
+            "title": "联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究",
+            "original_title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+            "summary": "本文探讨了在跨IoT测试床异构场景下，个性化联邦学习及微调如何提升入侵检测表现，并评估了不同聚合方法抵御符号翻转攻击的鲁棒性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "intrusion_detection",
+            "score_total": 84.55,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "对想用联邦学习解决跨机构数据孤岛的威胁检测团队很有参考价值。论文不仅给出了个性化联邦在异构网络中的实际表现，还实测了范数裁剪防投毒和按客户端调阈值降误报的有效性，落地细节满。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.13972",
+            "reader_url": "https://arxiv.org/pdf/2612.13972",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 41081,
+            "title": "Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架",
+            "original_title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+            "summary": "本文提出 Agentic-Grep 框架，通过轨迹感知的上下文管理和基于后续操作反馈训练的重排序机制，优化编码代理的 grep 检索效率，显著降低 token 消耗并提升软件问题定位准确度。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 82.8,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "面向做代码审计和漏洞修复的自动化 Agent 开发者。其 trajectory-aware 重排序和反馈训练机制能有效缓解长上下文带来的 token 爆炸和检索失焦问题，为构建低成本的安全代码分析 Agent 提供了直接可借鉴的工程思路。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.13150",
+            "reader_url": "https://arxiv.org/pdf/2612.13150",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 41280,
+            "title": "结合着色 Petri 网与大模型的红队行动规划系统 SPELL",
+            "original_title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+            "summary": "论文提出 SPELL 系统，利用着色 Petri 网与属性图构建操作记忆，结合 LLM 进行红队行动规划与运行时决策，提供观察与规划间的可检视接口。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 76.95,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "将 LLM 与形式化图结构结合进行红队自动化规划，是自主渗透 Agent 落地的重要方向。对构建安全 Agent 的团队而言，这种利用 Petri 网约束 LLM 行为、增强可解释性的设计思路极具参考价值。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.15265",
+            "reader_url": "https://arxiv.org/pdf/2612.15265",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 41637,
+            "title": "0SECURITY：开源持久化 AI 安全代理平台",
+            "original_title": "0SECURITY – OPEN-SOURCE AI SECURITY AGENTS  0security is an open-source cybersecurity platform designed to deploy persistent AI agents that continuously identify and remediate secu",
+            "summary": "0security 是一个开源网络安全平台，可部署持久化 AI 代理持续识别和修复多技术栈安全风险，并支持灵活的 AI 模型集成。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 76.08,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "安全自动化团队可直接试用该开源项目，评估其在多技术栈漏洞修复中的实际落地效果与 Agent 编排能力。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/Anastasis_King/status/2131094638354186509",
+            "reader_url": "https://x.com/Anastasis_King/status/2131094638354186509",
+            "image_url": "https://pbs.twimg.com/media/HZMrRo8XwAAZx93.jpg",
+            "author": {
+              "username": "Anastasis_King",
+              "name": "Anastasis Vasileiadis",
+              "avatar_url": null,
+              "followers_count": 11667
+            },
+            "published_at": "2026-12-10T18:32:10",
+            "first_seen_at": "2026-12-11T21:35:59.717100",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 41557,
+            "title": "Rapid7推出MCP网关：将SIEM数据接入AI工作流",
+            "original_title": "Introducing Rapid7 MCP Gateway, now connecting supported Rapid7 SIEM data to your team’s approved AI tools.  Analysts can ask a question, follow a lead, and review the SIEM records",
+            "summary": "Rapid7发布MCP Gateway，允许安全分析师在自选的AI工具中直接提问、追踪线索并查看背后的SIEM记录。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 71.26,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "给SOC团队看的落地动态。MCP协议正在打通SIEM和AI助手，如果你在调研如何让大模型直接消费安全告警和日志，这提供了现成的商用参考路径。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/rapid7/status/2131026398110195795",
+            "reader_url": "https://x.com/rapid7/status/2131026398110195795",
+            "image_url": "https://pbs.twimg.com/media/HZHdybEXgAEHfZK.jpg",
+            "author": {
+              "username": "rapid7",
+              "name": "Rapid7",
+              "avatar_url": null,
+              "followers_count": 125929
+            },
+            "published_at": "2026-12-10T14:01:00",
+            "first_seen_at": "2026-12-11T17:35:08.842113",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "binary_security": {
+        "label": "二进制安全",
+        "items": [
+          {
+            "id": 40862,
+            "title": "Rosetta：基于强化学习与差异执行的二进制反编译优化",
+            "original_title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+            "summary": "Rosetta 利用四阶段强化学习优化 LLM 反编译 Ghidra 伪代码，结合差分模糊测试与 ASan/UBSan 验证，有效避免了模型抹除内存安全漏洞的问题，并产出 78 个 ASan 验证的 PoC。",
+            "primary_category": "AI for Sec",
+            "sub_category": "binary_security",
+            "score_total": 80.6,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "做二进制安全和漏洞挖掘的兄弟必看。Rosetta 不仅提升了反编译代码的可读性，更通过 Crash Parity 机制解决了 LLM 修代码时容易破坏漏洞触发路径的大坑，直接产出可用 PoC。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.12500",
+            "reader_url": "https://arxiv.org/pdf/2612.12500",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": "二进制安全"
+          }
+        ]
+      },
+      "threat_detection": {
+        "label": "威胁检测",
+        "items": [
+          {
+            "id": 41279,
+            "title": "LLM 驱动的无人机入侵检测系统：少样本下超越传统 ML",
+            "original_title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
+            "summary": "该研究利用指令微调的 LLM 进行无人机网络入侵检测，将网络流量序列化为文本提示。在 UAV-ID 数据集上仅用 5000 样本便实现 84.54% 的 F1 值，显著优于使用双倍数据的传统机器学习基线。",
+            "primary_category": "AI for Sec",
+            "sub_category": "threat_detection",
+            "score_total": 79.9,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "展示了 LLM 处理表格型流量数据并在小样本下实现高精度威胁检测的潜力。安全团队可借鉴其流量序列化提示工程，应对新威胁场景下的冷启动数据匮乏问题。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.15196",
+            "reader_url": "https://arxiv.org/pdf/2612.15196",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": "威胁检测"
+          }
+        ]
+      },
+      "traffic_analysis_defense": {
+        "label": "traffic_analysis_defense",
+        "items": [
+          {
+            "id": 41731,
+            "title": "对抗网站指纹的固定速率电路防御机制",
+            "original_title": "Application-Independent Circuits Protection Against Website Fingerprinting",
+            "summary": "提出基于固定速率通道的应用无关防御方法，通过 eBPF 和 VPN 隧道实现，将自适应流量分类器的准确率从 93.2% 降至 5.0%。",
+            "primary_category": "AI for Sec",
+            "sub_category": "traffic_analysis_defense",
+            "score_total": 77.35,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "流量分析是 ML 驱动的隐私泄露利器，这篇论文指出了传统包填充防御的不足并给出 eBPF 层面的落地方案，做隐私和流量安全的工程师可以直接参考其实现与评估思路。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.15765",
+            "reader_url": "https://arxiv.org/pdf/2612.15765",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-11T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "security_benchmark": {
+        "label": "安全评测与Benchmark",
+        "items": [
+          {
+            "id": 41287,
+            "title": "PatchlessBench：评测编码代理在漏洞补丁窗口期的发现能力",
+            "original_title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+            "summary": "论文提出 PatchlessBench，评测编码代理在漏洞公告发布前的「补丁空窗期」识别高危修复的能力，发现最佳代理仍会漏掉 59% 的修复。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_benchmark",
+            "score_total": 76.75,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "对做漏洞挖掘和代码审计 Agent 的开发者很有参考价值，它真实评测了 Agent 在发现未公开高危漏洞修复时的能力边界与盲区，可直接指导安全工具研发方向。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.13924",
+            "reader_url": "https://arxiv.org/pdf/2612.13924",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": "安全评测与Benchmark"
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI for Sec": {
+      "agent_security | security_benchmark": {
+        "label": "agent_security | security_benchmark",
+        "items": [
+          {
+            "id": 41337,
+            "title": "DT-Lab：科学LLM代理统一红队测试平台与基准",
+            "original_title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+            "summary": "DT-Lab 是一个针对科学领域 LLM 代理的红队测试平台与基准，通过提供 113 个真实科学工具并利用自适应红队代理进行攻击，揭示了前沿模型在 CBRN 等领域的防护存在显著差异与不足。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "agent_security | security_benchmark",
+            "score_total": 86.15,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "该平台发布了八千多条攻击轨迹与 87 个红队技能，安全团队可直接用于评估 LLM Agent 在敏感领域的滥用风险，是构建红队测试流程的实战参考。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.14029",
+            "reader_url": "https://arxiv.org/pdf/2612.14029",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T03:36:49.631483",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "ai_supply_chain | vuln_discovery": {
+        "label": "ai_supply_chain | vuln_discovery",
+        "items": [
+          {
+            "id": 41620,
+            "title": "Python 库 orjson 存在5个未修复漏洞，OpenAI 团队披露存在 RCE 风险",
+            "original_title": "🚨 A Python library with 238 MILLION monthly downloads has 5 unpatched security flaws.  OpenAI and Trail of Bits uncovered bugs in orjson that could enable remote code execution, pr",
+            "summary": "OpenAI 与 Trail of Bits 发现超流行 Python 库 orjson 存在5个未修复安全漏洞，可导致远程代码执行、提权和数据泄露，研究员建议立即迁移。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "ai_supply_chain | vuln_discovery",
+            "score_total": 77.98,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "orjson 月下载量超两亿次，是 AI 系统常见依赖。这波漏洞无补丁且涉及 RCE，安全团队应立刻排查环境中的 orjson 版本并评估迁移风险。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2131082881326022704",
+            "reader_url": "https://x.com/TheHackersNews/status/2131082881326022704",
+            "image_url": "https://pbs.twimg.com/media/HZMgk0oa0AAci-8.jpg",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-10T17:45:27",
+            "first_seen_at": "2026-12-11T19:35:31.725722",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 41077,
+            "title": "研究指编码Agent对流程要求遵循率仅三成",
+            "original_title": "Coding Agents (Don't) Adhere to Process Requirements",
+            "summary": "通过在SWE-bench上对编码Agent进行指令变异测试，发现当前模型对过程要求遵循率极低且容易脑补，表明在安全开发流程中不能盲目信任Agent的执行结果。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "agent_security",
+            "score_total": 76.4,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "安全团队用 Agent 自动修漏洞时别盲目信任，这篇论文揭示它只执行一半的指令流程，且去掉要求后还会脑补执行。必须加运行时校验。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.12229",
+            "reader_url": "https://arxiv.org/pdf/2612.12229",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | AI Tech": {
+      "security_benchmark": {
+        "label": "security_benchmark",
+        "items": [
+          {
+            "id": 41304,
+            "title": "OTKnow 基准测试：评估 LLM 对操作技术设备的知识",
+            "original_title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+            "summary": "论文提出 OTKnow 基准测试，评估 11 个大模型在 OT 设备配置知识上的闭卷及 RAG 表现，发现小模型在提供正确上下文时也能媲美前沿模型，支持气隙环境下的本地部署。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "security_benchmark",
+            "score_total": 82.4,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "对工控安全从业者极具参考价值，它量化了 LLM 在安全操作 OT 设备时的基线知识盲区，并验证了本地小模型结合 RAG 在气隙环境的可行性。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.15217",
+            "reader_url": "https://arxiv.org/pdf/2612.15217",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T03:36:49.631483",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "security_agent | agent_architecture": {
+        "label": "security_agent | agent_architecture",
+        "items": [
+          {
+            "id": 41346,
+            "title": "ATLAS：基于日志模板的 Agent 搜索框架加速根因分析",
+            "original_title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+            "summary": "提出 ATLAS Agent 框架，以日志模板而非原始日志为检索单元，结合 LogEmbed 编码器与混合检索策略，解决自然语言查询日志的语义鸿沟；同时发布 TEMPLAR 基准，工业部署显著缩短调查周期。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "security_agent | agent_architecture",
+            "score_total": 76.55,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "做安全运维和日志分析的工程师该看。它把传统关键字搜索升级为自然语言语义检索，并开源了 TEMPLAR 基准，可直接借鉴用于构建安全事件响应中的自动化日志分析 Agent。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.14245",
+            "reader_url": "https://arxiv.org/pdf/2612.14245",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T03:36:49.631483",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech | AI for Sec": {
+      "model_evaluation": {
+        "label": "model_evaluation",
+        "items": [
+          {
+            "id": 41748,
+            "title": "生成式 AI 评测结论高度脆弱：设计选择左右结果",
+            "original_title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+            "summary": "论文分析了 40 篇关于生成式 AI 简历筛选偏见的研究，发现因评估设计维度差异，高达 81% 的结论会被改变，并提出大规模敏感性分析的新目标。",
+            "primary_category": "AI Tech | AI for Sec",
+            "sub_category": "model_evaluation",
+            "score_total": 78.7,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "做安全评测和刷榜的团队必看：生成式 AI 评估结果高度依赖设计选择，换个小维度结论可能反转。评估漏洞挖掘 Agent 时，别轻信单一榜单分数，小心落入评测设计陷阱。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.15599",
+            "reader_url": "https://arxiv.org/pdf/2612.15599",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-11T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "model_security": {
+        "label": "model_security",
+        "items": [
+          {
+            "id": 41404,
+            "title": "LePallas：基于 Lean 4 的 TPU Pallas 内核形式化验证框架",
+            "original_title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+            "summary": "论文提出 LePallas 框架，利用 Lean 4 验证 TPU Pallas kernels 在 Mosaic MLIR 层面的执行安全性与功能等价性，发现数十个开源内核存在内存竞态等违规缺陷。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "model_security",
+            "score_total": 78.2,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "TPU 自定义内核是 AI 供应链中的盲区。本研究展示了用形式化方法在 MLIR 层面捕捉 DMA 同步和内存竞态缺陷，为基础设施安全审计提供思路。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.14168",
+            "reader_url": "https://arxiv.org/pdf/2612.14168",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-11T21:36:40.385222",
+            "sub_category_label": null
+          },
+          {
+            "id": 40989,
+            "title": "话语边界如何影响语言模型的上下文检索与权重",
+            "original_title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+            "summary": "该研究揭示了标点和聊天模板分隔符等话语边界会改变语言模型对上下文信息的检索与有效权重，甚至可能扭转模型原本的信息偏好。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "model_security",
+            "score_total": 73.7,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "揭示了聊天模板分隔符如何显著改变模型对上下文证据的权重。做提示注入防御或 Agent 上下文隔离的人必须看，能帮你理解为什么简单的分隔符可能防不住上下文操纵。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.12193",
+            "reader_url": "https://arxiv.org/pdf/2612.12193",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-09T05:00:00",
+            "first_seen_at": "2026-12-12T15:37:13.233889",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 41757,
+            "title": "基于因果图发现的 Agent 技能归因与有害上下文消除",
+            "original_title": "Agentic Skill Attribution via Causal Graph Discovery",
+            "summary": "本文提出 SACD 框架，通过因果图发现量化 LLM Agent 技能文档中各文本块对任务成败的影响，支持事后移除有害文本块提升成功率，以及事前预测技能引发的行为。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 72.9,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做安全Agent的团队必须关注上下文投毒和指令污染，SACD提供了量化审计技能文档影响的新手段。不仅能提升Agent鲁棒性，还能直接用于防御针对技能库的恶意篡改或无意引入的有害上下文。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.15898",
+            "reader_url": "https://arxiv.org/pdf/2612.15898",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-11T05:00:00",
+            "first_seen_at": "2026-12-12T09:37:05.150201",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "model_evaluation": {
+        "label": "模型评测",
+        "items": [
+          {
+            "id": 41376,
+            "title": "LLM 实证发现的「保质期」：超四成已失效",
+            "original_title": "The Shelf Life of LLM Findings",
+            "summary": "纵向重新评估50个 LLM 实证发现，发现44%已失效，平均寿命约14.7个月，且所有关于推理的发现均已失效或减弱，呼吁建立动态测试 LLM 失败模式的机制。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 71.15,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "安全团队和红队需警惕：基于旧模型得出的失败模式或安全对齐结论在迭代后大概率会失效。应引入动态评测基准，避免用过期数据指导当前防御策略。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.14811",
+            "reader_url": "https://arxiv.org/pdf/2612.14811",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-10T05:00:00",
+            "first_seen_at": "2026-12-12T03:36:49.631483",
+            "sub_category_label": "模型评测"
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 40861,
+      "title": "利用安全修复合成静态分析规则以检测变体漏洞",
+      "original_title": "A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds",
+      "summary": "论文提出 VulFix2Rule，将安全修复转化为静态分析规则的验收测试，用于检测兄弟函数或旧版本中的变体漏洞，有效降低大模型检查器的误报率并发现 521 个未修补漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 92.7,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.12464",
+      "reader_url": "https://arxiv.org/pdf/2612.12464",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 41290,
+      "title": "JSIR：面向反混淆的可逆 JavaScript 中间表示",
+      "original_title": "JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation",
+      "summary": "论文提出基于 MLIR 的可逆中间表示 JSIR，通过结合静态数据流分析和动态执行，实现了高精度的 JavaScript 代码往返转换与反混淆，并已应用于 LLM 引导的反混淆生产环境。",
+      "primary_category": "AI for Sec",
+      "sub_category": "deobfuscation",
+      "score_total": 88.85,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14022",
+      "reader_url": "https://arxiv.org/pdf/2612.14022",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T09:37:05.150201",
+      "sub_category_label": null
+    },
+    {
+      "id": 40875,
+      "title": "LLM Agent 助力硬件模型检查突破 IC3 瓶颈",
+      "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "CLAD 方法利用 LLM Agent 从 RTL 代码推断设计语义，分解 IC3 证明缺口生成辅助属性，成功证明了现有工具无法在 5 小时内解决的 RISC-V 处理器属性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "formal_verification",
+      "score_total": 87.95,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.11771",
+      "reader_url": "https://arxiv.org/pdf/2612.11771",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": null
+    },
+    {
+      "id": 41337,
+      "title": "DT-Lab：科学LLM代理统一红队测试平台与基准",
+      "original_title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "summary": "DT-Lab 是一个针对科学领域 LLM 代理的红队测试平台与基准，通过提供 113 个真实科学工具并利用自适应红队代理进行攻击，揭示了前沿模型在 CBRN 等领域的防护存在显著差异与不足。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "agent_security | security_benchmark",
+      "score_total": 86.15,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "该平台发布了八千多条攻击轨迹与 87 个红队技能，安全团队可直接用于评估 LLM Agent 在敏感领域的滥用风险，是构建红队测试流程的实战参考。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14029",
+      "reader_url": "https://arxiv.org/pdf/2612.14029",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T03:36:49.631483",
+      "sub_category_label": null
+    },
+    {
+      "id": 41265,
+      "title": "联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究",
+      "original_title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+      "summary": "本文探讨了在跨IoT测试床异构场景下，个性化联邦学习及微调如何提升入侵检测表现，并评估了不同聚合方法抵御符号翻转攻击的鲁棒性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "intrusion_detection",
+      "score_total": 84.55,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "对想用联邦学习解决跨机构数据孤岛的威胁检测团队很有参考价值。论文不仅给出了个性化联邦在异构网络中的实际表现，还实测了范数裁剪防投毒和按客户端调阈值降误报的有效性，落地细节满。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.13972",
+      "reader_url": "https://arxiv.org/pdf/2612.13972",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": null
+    },
+    {
+      "id": 41271,
+      "title": "Claris：LLM 引导的 IoT 源码污点分析与漏洞发现",
+      "original_title": "When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code",
+      "summary": "提出基于 LLM-agent 的源码污点分析框架 Claris，通过反向约束分析和符号验证引擎解决传统二进制分析的语义鸿沟，在真实固件中召回率达 92.8% 并发现 132 个未知漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 84.3,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "做漏洞挖掘和代码审计的必读。看 Claris 怎么把 LLM 语义理解与符号验证结合解决传统静态分析痛点，这种 Agent 驱动的左移检测思路非常值得借鉴。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.14384",
+      "reader_url": "https://arxiv.org/pdf/2612.14384",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T09:37:05.150201",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 41081,
+      "title": "Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架",
+      "original_title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "summary": "本文提出 Agentic-Grep 框架，通过轨迹感知的上下文管理和基于后续操作反馈训练的重排序机制，优化编码代理的 grep 检索效率，显著降低 token 消耗并提升软件问题定位准确度。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 82.8,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "面向做代码审计和漏洞修复的自动化 Agent 开发者。其 trajectory-aware 重排序和反馈训练机制能有效缓解长上下文带来的 token 爆炸和检索失焦问题，为构建低成本的安全代码分析 Agent 提供了直接可借鉴的工程思路。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.13150",
+      "reader_url": "https://arxiv.org/pdf/2612.13150",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-09T05:00:00",
+      "first_seen_at": "2026-12-12T15:37:13.233889",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 41304,
+      "title": "OTKnow 基准测试：评估 LLM 对操作技术设备的知识",
+      "original_title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+      "summary": "论文提出 OTKnow 基准测试，评估 11 个大模型在 OT 设备配置知识上的闭卷及 RAG 表现，发现小模型在提供正确上下文时也能媲美前沿模型，支持气隙环境下的本地部署。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "security_benchmark",
+      "score_total": 82.4,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "对工控安全从业者极具参考价值，它量化了 LLM 在安全操作 OT 设备时的基线知识盲区，并验证了本地小模型结合 RAG 在气隙环境的可行性。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.15217",
+      "reader_url": "https://arxiv.org/pdf/2612.15217",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-10T05:00:00",
+      "first_seen_at": "2026-12-12T03:36:49.631483",
+      "sub_category_label": null
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 24,
+    "highlight_count": 9,
+    "paper_count": 20,
+    "source_count": 2,
+    "top_score": 93,
+    "category_count": {
+      "AI for Sec": 14,
+      "AI Tech": 1,
+      "Sec for AI | AI for Sec": 3,
+      "AI for Sec | AI Tech": 2,
+      "AI Tech | AI for Sec": 1,
+      "Sec for AI | AI Tech": 3
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 3
+        },
+        "deobfuscation": {
+          "label": "deobfuscation",
+          "count": 1
+        },
+        "formal_verification": {
+          "label": "formal_verification",
+          "count": 1
+        },
+        "intrusion_detection": {
+          "label": "intrusion_detection",
+          "count": 1
+        },
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 4
+        },
+        "binary_security": {
+          "label": "二进制安全",
+          "count": 1
+        },
+        "threat_detection": {
+          "label": "威胁检测",
+          "count": 1
+        },
+        "traffic_analysis_defense": {
+          "label": "traffic_analysis_defense",
+          "count": 1
+        },
+        "security_benchmark": {
+          "label": "安全评测与Benchmark",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI for Sec": {
+        "agent_security | security_benchmark": {
+          "label": "agent_security | security_benchmark",
+          "count": 1
+        },
+        "ai_supply_chain | vuln_discovery": {
+          "label": "ai_supply_chain | vuln_discovery",
+          "count": 1
+        },
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      },
+      "AI for Sec | AI Tech": {
+        "security_benchmark": {
+          "label": "security_benchmark",
+          "count": 1
+        },
+        "security_agent | agent_architecture": {
+          "label": "security_agent | agent_architecture",
+          "count": 1
+        }
+      },
+      "AI Tech | AI for Sec": {
+        "model_evaluation": {
+          "label": "model_evaluation",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "model_security": {
+          "label": "model_security",
+          "count": 2
+        },
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "model_evaluation": {
+          "label": "模型评测",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 14,
+      "top_score": 93,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 1,
+      "top_score": 71,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "今天的主线集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, AI for Sec | AI Tech, AI Tech | AI for Sec, Sec for AI | AI Tech。最高优先级条目是「利用安全修复合成静态分析规则以检测变体漏洞」。如果团队正在接入外部模型、微调适配器或 Agent 工具，这类信号应该进入本周的安全评审，而不是只当论文新闻看。",
+  "method_note": "按北京时间 2026-12-12 的系统入库窗口筛选，从 24 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "arxiv-ai-security",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# 利用安全修复合成静态分析规则以检测变体漏洞\n\n顶部图：未生成\n\n## 今日概览\n- 今天主要信号集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, AI for Sec | AI Tech, AI Tech | AI for Sec, Sec for AI | AI Tech，最高优先级条目是「利用安全修复合成静态分析规则以检测变体漏洞」，建议按分数先处理前三条。\n- 01 漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。\n- 02 从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。\n- 03 大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。\n\n## 今日行动\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **利用安全修复合成静态分析规则以检测变体漏洞**：漏洞挖掘和代码审计从业者必看。该研究提出了无需模型即可精准发现变体漏洞的静态分析规则合成方法，还能把前沿 LLM 的误报率大幅降低，直接解决了 LLM 代码审计的痛点。 来源：arxiv-ai-security\n- **JSIR：面向反混淆的可逆 JavaScript 中间表示**：从事恶意软件分析或 LLM 辅助代码审计的从业者必看。JSIR 解决了 AST 和传统 IR 在反混淆场景下的痛点，支持动态执行解码函数，为后续结合 LLM 进行深层次代码分析提供了优秀的底层基础设施。 来源：arxiv-ai-security\n- **LLM Agent 助力硬件模型检查突破 IC3 瓶颈**：大模型辅助硬件形式化验证是高价值方向。研究员可参考此思路，将 LLM 的语义理解与传统验证工具结合，突破符号执行或模型检查的路径爆炸瓶颈。 来源：arxiv-ai-security\n\n## 也值得关注\n- DT-Lab：科学LLM代理统一红队测试平台与基准（86.15）\n- 联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究（84.55）\n- Claris：LLM 引导的 IoT 源码污点分析与漏洞发现（84.3）\n- Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架（82.8）\n- OTKnow 基准测试：评估 LLM 对操作技术设备的知识（82.4）\n- Rosetta：基于强化学习与差异执行的二进制反编译优化（80.6）\n\n## AI for Sec\n\n### 漏洞挖掘\n- 利用安全修复合成静态分析规则以检测变体漏洞（92.7）\n- Claris：LLM 引导的 IoT 源码污点分析与漏洞发现（84.3）\n- Anthropic 探索无通用预言机的逻辑漏洞挖掘（74.41）\n\n### deobfuscation\n- JSIR：面向反混淆的可逆 JavaScript 中间表示（88.85）\n\n### formal_verification\n- LLM Agent 助力硬件模型检查突破 IC3 瓶颈（87.95）\n\n### intrusion_detection\n- 联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究（84.55）\n\n### 安全Agent\n- Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架（82.8）\n- 结合着色 Petri 网与大模型的红队行动规划系统 SPELL（76.95）\n- 0SECURITY：开源持久化 AI 安全代理平台（76.08）\n- Rapid7推出MCP网关：将SIEM数据接入AI工作流（71.26）\n\n### 二进制安全\n- Rosetta：基于强化学习与差异执行的二进制反编译优化（80.6）\n\n### 威胁检测\n- LLM 驱动的无人机入侵检测系统：少样本下超越传统 ML（79.9）\n\n### traffic_analysis_defense\n- 对抗网站指纹的固定速率电路防御机制（77.35）\n\n### 安全评测与Benchmark\n- PatchlessBench：评测编码代理在漏洞补丁窗口期的发现能力（76.75）\n\n## AI Tech\n\n### 模型评测\n- LLM 实证发现的「保质期」：超四成已失效（71.15）\n\n## 今日论文\n- 利用安全修复合成静态分析规则以检测变体漏洞\n- JSIR：面向反混淆的可逆 JavaScript 中间表示\n- LLM Agent 助力硬件模型检查突破 IC3 瓶颈\n- DT-Lab：科学LLM代理统一红队测试平台与基准\n- 联邦学习在跨测试床物联网入侵检测中的效果与鲁棒性研究\n- Claris：LLM 引导的 IoT 源码污点分析与漏洞发现\n- Agentic-Grep：基于反馈训练重排序的 Agent 代码定位上下文管理框架\n- OTKnow 基准测试：评估 LLM 对操作技术设备的知识\n\n## 今日观察\n今天的主线集中在 AI for Sec, AI Tech, Sec for AI | AI for Sec, AI for Sec | AI Tech, AI Tech | AI for Sec, Sec for AI | AI Tech。最高优先级条目是「利用安全修复合成静态分析规则以检测变体漏洞」。如果团队正在接入外部模型、微调适配器或 Agent 工具，这类信号应该进入本周的安全评审，而不是只当论文新闻看。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-12 的系统入库窗口筛选，从 24 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-13T00:00:10+08:00"
+}
