@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:45:11+08:00",
+  "updated_at": "2026-12-14T02:15:15+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -185,28 +185,24 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 41835,
-      "title": "HN 热议：AI 自主渗透测试系统 Artex",
-      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
-      "summary": "一款名为 Artex 的 AI 自主渗透测试系统在 Hacker News 引发热议，该项目已开源并提供了 GitHub 链接。",
+      "id": 42156,
+      "title": "GitHubAD：用于漏洞修复提交追踪的全历史测试集",
+      "original_title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+      "summary": "发布包含8401个CVE及2816个仓库完整历史的测试集GitHubAD，用于评估漏洞修复提交追踪方法，发现现有先进方法在长历史仓库中表现不佳。",
       "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 83.29,
+      "sub_category": "security_benchmark",
+      "score_total": 84.7,
       "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "AI 自动化渗透工具在社区热度攀升，安全团队应关注此类 Agent 在实战中的表现与落地可行性，评估其是否可补充现有红队工具链。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-12",
-      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-12",
+      "item_type": "paper",
+      "recommendation_reason": "自动化漏洞管理工具开发者必看。该数据集提供了统一的评测基准，能立即用于测试自家的漏洞溯源算法，并揭示现有工具在大型仓库上的性能瓶颈。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.16034",
+      "reader_url": "https://arxiv.org/pdf/2612.16034",
       "image_url": null,
-      "author": {
-        "username": "lobo_tuerto",
-        "name": "lobo_tuerto",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-11T00:31:36",
-      "first_seen_at": "2026-12-13T16:20:15.187636",
-      "sub_category_label": "安全Agent"
+      "author": null,
+      "published_at": "2026-12-11T05:00:00",
+      "first_seen_at": "2026-12-13T18:04:40.634144",
+      "sub_category_label": "安全评测与Benchmark"
     }
   ]
 }
