@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:15:05+08:00",
+  "updated_at": "2026-12-14T01:45:11+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -22,6 +22,26 @@
       "author": null,
       "published_at": "2026-12-12T12:07:39.674117",
       "first_seen_at": "2026-12-13T17:12:24.020604",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 42043,
+      "title": "Cloudflare 开源安全审计 Agent 技能登顶 GitHub Trending",
+      "original_title": "GitHub Trending: cloudflare/security-audit-skill gained 1416 stars today",
+      "summary": "Cloudflare 发布名为 security-audit-skill 的 Agent 技能，支持多阶段安全审计并产出机器可读结果。该项目单日涨星超 1400。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 89.45,
+      "include_status": "breaking",
+      "item_type": "news",
+      "recommendation_reason": "面向安全开发和自动化审计团队，可直接拉取测试该技能的检出率和误报率，评估其是否适合接入现有 CI/CD 安全门禁。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/cloudflare/security-audit-skill?github_trending_date=2026-12-13&since=daily",
+      "reader_url": "https://github.com/cloudflare/security-audit-skill?github_trending_date=2026-12-13&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-13T00:40:26.882769",
+      "first_seen_at": "2026-12-13T17:29:46.998774",
       "sub_category_label": "安全Agent"
     },
     {
@@ -105,6 +125,26 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 42042,
+      "title": "AI 自主渗透测试系统 ARTEX 登顶 GitHub Trending",
+      "original_title": "GitHub Trending: BaaRai/ARTEX gained 1090 stars today",
+      "summary": "ARTEX 是一个自托管、模型无关的 AI 自主渗透测试系统，今日在 GitHub 获得了 1090 颗星。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 85.84,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "作为模型无关且可自托管的 AI 渗透测试 Agent，适合安全团队评估引入以提升自动化测试效率，关注其后续能力扩展。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/BaaRai/ARTEX?github_trending_date=2026-12-13&since=daily",
+      "reader_url": "https://github.com/BaaRai/ARTEX?github_trending_date=2026-12-13&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-13T00:40:26.771338",
+      "first_seen_at": "2026-12-13T17:29:10.096134",
+      "sub_category_label": "安全Agent"
+    },
+    {
       "id": 41900,
       "title": "Anthropic与OpenAI联合声明：AI模型发现现有密码学弱点",
       "original_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -166,50 +206,6 @@
       },
       "published_at": "2026-12-11T00:31:36",
       "first_seen_at": "2026-12-13T16:20:15.187636",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 41869,
-      "title": "Cloudflare 开源安全审计 Agent 插件登顶 GitHub Trending",
-      "original_title": "GitHub Trending: cloudflare/security-audit-skill gained 462 stars today",
-      "summary": "Cloudflare 开源的 coding-agent 安全审计插件获大量关注，支持多阶段安全审计并生成独立验证的机器可读结果。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 82.15,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做代码审计和安全 Agent 落地的团队可以关注，看看大厂如何设计多阶段审计与结果自动验证的 Agent 工作流，直接抄作业。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/cloudflare/security-audit-skill?github_trending_date=2026-12-12&since=daily",
-      "reader_url": "https://github.com/cloudflare/security-audit-skill?github_trending_date=2026-12-12&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-09T20:51:48",
-      "first_seen_at": "2026-12-13T16:31:22.023712",
-      "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 41959,
-      "title": "HN 热议：Artex AI 自主渗透测试系统",
-      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
-      "summary": "Hacker News 社区热烈讨论了一款名为 Artex 的开源 AI 自主渗透测试系统，该项目已在 GitHub 上开源并引发关注。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 80.32,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "红队和渗透测试工程师值得关注此开源项目。它可作为评估 AI 渗透自动化程度的参考，建议直接拉取代码测试其实战落地效果。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-13",
-      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-13",
-      "image_url": null,
-      "author": {
-        "username": "lobo_tuerto",
-        "name": "lobo_tuerto",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-11T00:31:36",
-      "first_seen_at": "2026-12-13T17:00:18.880440",
       "sub_category_label": "安全Agent"
     }
   ]
