@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-15T00:07:19+08:00",
+  "updated_at": "2026-12-15T04:37:39+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 2,
+  "item_count": 3,
   "items": [
+    {
+      "id": 42344,
+      "title": "Meta 用 AI 流水线自动化隐私漏洞挖掘",
+      "original_title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "summary": "Meta 工程博客介绍一条 AI 辅助流水线：把公司庞大的隐私需求库转写成足够具体的可测试项，再对代码库自动检测隐私漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 78.4,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做代码审计和隐私合规的团队值得看：Meta 把「隐私需求→可执行测试」这条链路自动化的思路，能直接借鉴到自家 SAST 与合规流水线里，先跑通需求转测试这一环。",
+      "source_id": "meta-engineering",
+      "canonical_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+      "reader_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-14T17:00:41",
+      "first_seen_at": "2026-12-14T20:15:05.357281",
+      "sub_category_label": "漏洞挖掘"
+    },
     {
       "id": 42279,
       "title": "GPT-6.3 Astra 网络安全能力首破 Critical 红线实测",
