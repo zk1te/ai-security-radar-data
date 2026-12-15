@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T04:10:43+08:00",
+  "updated_at": "2026-12-16T04:40:47+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 7,
   "items": [
     {
       "id": 42462,
@@ -143,26 +143,6 @@
       "published_at": "2026-12-15T00:00:00",
       "first_seen_at": "2026-12-15T09:24:08.942955",
       "sub_category_label": "Agent 架构"
-    },
-    {
-      "id": 42413,
-      "title": "OpenPhysics-Bench：自主物理科研 Agent 评测基准",
-      "original_title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "summary": "论文提出 OpenPhysics-Bench，包含 50 个物理研究任务（其中 41 个为开放问题），用程序化验证器衡量 AI Agent 能否产出可验证的新进展；在 20 种模型与 harness 组合共 1200 次自主研究运行中，Agent 在 30 个开放问题上超越了既有文献参考，并产生 35 项经独立验证的新结果。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 63.5,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "重点看它的评测 harness：程序化验证器、对抗性验证测试、轨迹审计三道防线，正是防止 Agent 刷分作弊的关键设计，可直接搬来做漏洞挖掘 Benchmark。做自主安全 Agent 评测的团队值得对照自查。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.18501",
-      "reader_url": "https://arxiv.org/pdf/2612.18501",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-15T00:00:00",
-      "first_seen_at": "2026-12-15T12:08:08.882864",
-      "sub_category_label": "模型评测"
     }
   ]
 }
