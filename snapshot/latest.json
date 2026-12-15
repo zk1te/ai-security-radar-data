@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T16:38:45+08:00",
+  "updated_at": "2026-12-15T17:08:50+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 4,
+  "item_count": 5,
   "items": [
     {
       "id": 42382,
@@ -66,6 +66,26 @@
       "author": null,
       "published_at": "2026-12-15T00:00:00",
       "first_seen_at": "2026-12-15T05:18:09.438441",
+      "sub_category_label": null
+    },
+    {
+      "id": 42435,
+      "title": "VocalBridge 净化攻击可绕过语音克隆防护",
+      "original_title": "Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses",
+      "summary": "研究者提出 VocalBridge，在 EnCodec 潜空间用扩散桥净化去除主动防御扰动，无需转写即可恢复说话人特征。跨五种防御、六种语音合成系统的实验中，Whisper 引导版平均认证恢复率达 34.8%。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "ai_adversarial",
+      "score_total": 71.7,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做语音克隆防护和说话人验证的团队该看：它说明现有扰动式防护在扩散净化面前不够稳，评估防护方案时要把这类攻击纳入红队测试。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2601.02444",
+      "reader_url": "https://arxiv.org/pdf/2601.02444",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-15T05:00:00",
+      "first_seen_at": "2026-12-15T08:51:58.302500",
       "sub_category_label": null
     },
     {
