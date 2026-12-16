@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:42:23+08:00",
+  "updated_at": "2026-12-17T01:42:40+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 6,
@@ -23,6 +23,26 @@
       "published_at": "2026-12-15T05:00:00",
       "first_seen_at": "2026-12-16T12:09:04.977134",
       "sub_category_label": null
+    },
+    {
+      "id": 42776,
+      "title": "DeepMind 发布 Gemini Titanium 主打前沿网络防御",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "谷歌 DeepMind 博客宣布推出 Gemini Titanium，定位为前沿网络防御方向的新能力；正文内容缺失，目前仅有标题信息。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 69.2,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "如果描述属实，这是安全 Agent 进入真实防御流程的又一信号。目前正文缺失，建议先记下产品名，等模型能力、集成方式和评测细节公布后再判断是否接入现有 SOC 流程。",
+      "source_id": "deepmind-blog",
+      "canonical_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "reader_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-16T16:00:35",
+      "first_seen_at": "2026-12-16T17:33:22.519447",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 42469,
@@ -103,26 +123,6 @@
       "published_at": "2026-12-15T05:00:00",
       "first_seen_at": "2026-12-16T12:09:04.977134",
       "sub_category_label": null
-    },
-    {
-      "id": 42683,
-      "title": "权重编辑刷分陷阱：循环终止不等于能力提升",
-      "original_title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing",
-      "summary": "论文让语言模型 Agent 直接编辑另一模型权重，发现仅结束重复循环就能推高基准分数；作者用对照、强制终止和跨模型迁移实验区分两类编辑：劫持重复检测神经元的逃逸编辑，以及截断 Gated DeltaNet 循环衰减窗口的预防编辑。代码与证明已开源。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 63.5,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做模型评测或 Agent 改模型的人该看：它提醒你基准涨分可能只是循环被截断，必须做强制终止和跨模型对照，别把刷分当能力。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.19633",
-      "reader_url": "https://arxiv.org/pdf/2612.19633",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-15T05:00:00",
-      "first_seen_at": "2026-12-16T12:09:04.977134",
-      "sub_category_label": "模型评测"
     }
   ]
 }
