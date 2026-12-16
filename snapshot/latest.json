@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:42:14+08:00",
+  "updated_at": "2026-12-16T22:42:23+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 6,
@@ -105,24 +105,24 @@
       "sub_category_label": null
     },
     {
-      "id": 42637,
-      "title": "Datasette Agent 接入 Fly Sprites 沙箱执行",
-      "original_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "summary": "Simon Willison 发布 datasette-agent-sandbox-sprites 插件，为 Datasette Agent 提供沙箱化代码执行后端，用于任意数据导入与清理操作，并作为通用 sandbox 抽象的首个实现。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 63.55,
+      "id": 42683,
+      "title": "权重编辑刷分陷阱：循环终止不等于能力提升",
+      "original_title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing",
+      "summary": "论文让语言模型 Agent 直接编辑另一模型权重，发现仅结束重复循环就能推高基准分数；作者用对照、强制终止和跨模型迁移实验区分两类编辑：劫持重复检测神经元的逃逸编辑，以及截断 Gated DeltaNet 循环衰减窗口的预防编辑。代码与证明已开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 63.5,
       "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做 Agent 落地的人该看：给数据 Agent 加代码执行必须先把沙箱边界钉死，这个插件展示了可复用的后端抽象和具体实现，能直接参考如何避免任意代码执行失控。",
-      "source_id": "simon-willison",
-      "canonical_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "reader_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "item_type": "paper",
+      "recommendation_reason": "做模型评测或 Agent 改模型的人该看：它提醒你基准涨分可能只是循环被截断，必须做强制终止和跨模型对照，别把刷分当能力。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.19633",
+      "reader_url": "https://arxiv.org/pdf/2612.19633",
       "image_url": null,
       "author": null,
-      "published_at": "2026-12-15T23:54:07",
-      "first_seen_at": "2026-12-16T02:19:52.476846",
-      "sub_category_label": null
+      "published_at": "2026-12-15T05:00:00",
+      "first_seen_at": "2026-12-16T12:09:04.977134",
+      "sub_category_label": "模型评测"
     }
   ]
 }
