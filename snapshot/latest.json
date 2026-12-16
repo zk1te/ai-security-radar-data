@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-17T01:42:40+08:00",
+  "updated_at": "2026-12-17T06:12:55+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 6,
   "items": [
+    {
+      "id": 42806,
+      "title": "Google 推出 Titanium 网络模型，可用于发现零日漏洞",
+      "original_title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "谷歌发布首款专攻网络领域的前沿模型 Titanium，并称已协助研究人员在关键系统中发现零日漏洞。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 81.5,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和自主安全 Agent 的团队应该看这条：谷歌把通用大模型换成了专用网络模型并已用于关键系统零日发现，厂商级 AI 挖洞进入实战，自建还是采购的路线评估里要把它列进对标。",
+      "source_id": "techcrunch-ai",
+      "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "reader_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-16T22:01:11",
+      "first_seen_at": "2026-12-16T22:06:15.373953",
+      "sub_category_label": "漏洞挖掘"
+    },
     {
       "id": 42477,
       "title": "修复性蜂群：LLM 多智能体网络的行为矫正",
@@ -103,26 +123,6 @@
       "published_at": "2026-12-15T00:00:00",
       "first_seen_at": "2026-12-16T12:09:04.977134",
       "sub_category_label": "Agent 架构"
-    },
-    {
-      "id": 42478,
-      "title": "LLM编译器优化的静默误编译与提示注入",
-      "original_title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-      "summary": "论文以 LLM-VeriOpt 为例，发现 Alive2 检查器放行的 65 个循环重写中有 46 个无法通过更深检查、32 个运行结果错误；提示注入虽能诱导模型改写函数，但被检查器全部拦截。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "model_security",
-      "score_total": 65.3,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做 AI 代码生成、编译器安全和形式化验证的团队该看：检查器盖章不等于正确，尤其当它同时充当训练奖励和输出门时。上线前用真实程序行为做深层验证，别把浅层通过率当性能。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.19294",
-      "reader_url": "https://arxiv.org/pdf/2612.19294",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-15T05:00:00",
-      "first_seen_at": "2026-12-16T12:09:04.977134",
-      "sub_category_label": null
     }
   ]
 }
