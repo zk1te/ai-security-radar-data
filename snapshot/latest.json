@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T08:41:08+08:00",
+  "updated_at": "2026-12-16T10:41:16+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 4,
+  "item_count": 5,
   "items": [
     {
       "id": 42596,
@@ -87,6 +87,26 @@
       "published_at": "2026-12-15T08:00:00",
       "first_seen_at": "2026-12-15T19:43:49.339639",
       "sub_category_label": "代码分析"
+    },
+    {
+      "id": 42637,
+      "title": "Datasette Agent 接入 Fly Sprites 沙箱执行",
+      "original_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "summary": "Simon Willison 发布 datasette-agent-sandbox-sprites 插件，为 Datasette Agent 提供沙箱化代码执行后端，用于任意数据导入与清理操作，并作为通用 sandbox 抽象的首个实现。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 63.55,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 落地的人该看：给数据 Agent 加代码执行必须先把沙箱边界钉死，这个插件展示了可复用的后端抽象和具体实现，能直接参考如何避免任意代码执行失控。",
+      "source_id": "simon-willison",
+      "canonical_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "reader_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-15T23:54:07",
+      "first_seen_at": "2026-12-16T02:19:52.476846",
+      "sub_category_label": null
     }
   ]
 }
