@@ -1,29 +1,9 @@
 {
-  "updated_at": "2026-12-17T16:13:46+08:00",
+  "updated_at": "2026-12-17T18:13:54+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
   "items": [
-    {
-      "id": 42806,
-      "title": "Google 推出 Titanium 网络模型，可用于发现零日漏洞",
-      "original_title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "谷歌发布首款专攻网络领域的前沿模型 Titanium，并称已协助研究人员在关键系统中发现零日漏洞。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 81.5,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做漏洞挖掘和自主安全 Agent 的团队应该看这条：谷歌把通用大模型换成了专用网络模型并已用于关键系统零日发现，厂商级 AI 挖洞进入实战，自建还是采购的路线评估里要把它列进对标。",
-      "source_id": "techcrunch-ai",
-      "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "reader_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-16T22:01:11",
-      "first_seen_at": "2026-12-16T22:06:15.373953",
-      "sub_category_label": "漏洞挖掘"
-    },
     {
       "id": 42829,
       "title": "Decepticon 自主红队攻击 Agent 单日涨星 2614",
@@ -115,6 +95,26 @@
       "published_at": "2026-12-16T16:22:03",
       "first_seen_at": "2026-12-17T01:02:58.584104",
       "sub_category_label": null
+    },
+    {
+      "id": 42891,
+      "title": "别再给 AI Agent 安排产品经理和技术总监",
+      "original_title": "别再给 AI Agent 安排产品经理、技术总监和程序员了",
+      "summary": "作者复盘本地 Agent 控制台的踩坑：多 Agent 不应靠聊天互相汇报进度，而应由程序记录文件变更、测试结果与任务版本，AI 只在派活和需要判断时介入。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 63.3,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全 Agent 编排的人值得看：它用程序账本和版本核对兜住「AI 自报测试通过」这类不可信状态，能直接借鉴到漏洞挖掘 Agent 的验收与来源追踪设计。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7719149243932852233",
+      "reader_url": "https://juejin.cn/post/7719149243932852233",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-15T06:48:55",
+      "first_seen_at": "2026-12-17T09:53:10.884633",
+      "sub_category_label": "Agent 架构"
     },
     {
       "id": 42840,
