@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T08:13:06+08:00",
+  "updated_at": "2026-12-17T08:43:09+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 9,
   "items": [
     {
       "id": 42806,
@@ -23,6 +23,74 @@
       "published_at": "2026-12-16T22:01:11",
       "first_seen_at": "2026-12-16T22:06:15.373953",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 42829,
+      "title": "Decepticon 自主红队攻击 Agent 单日涨星 2614",
+      "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 2614 stars today",
+      "summary": "GitHub 上的 BitterSecurity/Decepticon 项目自称是「面向红队的自主黑客 Agent」，基于 LangChain/LangGraph 与大模型，覆盖自主漏洞利用测试与渗透测试；该项目单日新增 2614 星，总星数已达 17920。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 80.65,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做自主渗透与漏洞利用 Agent 的团队该现在就 clone 看一遍：它是目前涨势最猛的开源红队 Agent 之一。但仓库信息只有定位与标签、没有实测数据，别把 star 数当能力背书，建议先审代码和依赖再进内网。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-17&since=daily",
+      "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-17&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-17T00:20:33",
+      "first_seen_at": "2026-12-17T00:28:48.507576",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 42815,
+      "title": "HN 热议 Artex：AI 自主渗透测试系统",
+      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+      "summary": "Hacker News 上 Artex 项目引发热议，这是一个 AI 自主渗透测试系统，链接指向 GitHub 仓库 BaaRai/ARTEX，帖子获 217 points、80 条评论。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 77.02,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做 AI 渗透测试 Agent 的团队值得围观：Artex 是少见的开源自主渗透测试系统，HN 80 条评论里有社区对可行性与局限的直接吐槽，可据此判断工具链选型。先看仓库再看评论区。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-17",
+      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-17",
+      "image_url": null,
+      "author": {
+        "username": "lobo_tuerto",
+        "name": "lobo_tuerto",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-11T00:31:36",
+      "first_seen_at": "2026-12-17T00:22:46.436530",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 42816,
+      "title": "谷歌 Gemini Titanium 主打前沿网络防御，HN 热议",
+      "original_title": "HN Hot Discussion: Gemini Titanium",
+      "summary": "谷歌发布面向前沿网络防御的 Gemini Titanium，相关博客在 Hacker News 首页获得 623 分与 297 条评论，讨论热度仍在快速上升。",
+      "primary_category": "AI for Sec | AI Tech",
+      "sub_category": "security_agent",
+      "score_total": 69.9,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "谷歌直接把前沿模型往网络防御上做，安全团队值得先看它到底覆盖漏洞发现还是应急响应。讨论热度高但细节少，建议直接读官方博客再判断是否纳入自家流程。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50921547&hn_hot_date=2026-12-17",
+      "reader_url": "https://news.ycombinator.com/item?id=50921547&hn_hot_date=2026-12-17",
+      "image_url": null,
+      "author": {
+        "username": "acossta",
+        "name": "acossta",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-16T16:03:28",
+      "first_seen_at": "2026-12-17T00:22:53.091357",
+      "sub_category_label": null
     },
     {
       "id": 42776,
