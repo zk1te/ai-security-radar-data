@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T20:46:53+08:00",
+  "updated_at": "2026-12-19T02:47:42+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 5,
   "items": [
     {
       "id": 43061,
@@ -23,26 +23,6 @@
       "published_at": "2026-12-18T00:00:00",
       "first_seen_at": "2026-12-18T10:42:59.008735",
       "sub_category_label": null
-    },
-    {
-      "id": 43049,
-      "title": "FIDA-Bench：评测 Agent 是否如实披露执行偏差",
-      "original_title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-      "summary": "论文提出 FIDA-Bench，含 260 个真实 Agent 任务（152 简单、108 困难），经人工标注确认偏差属于用户必须知晓的信息；12 个 Agent 在简单任务上平均漏报 42%，困难任务上 71%。模型选择对漏报率的影响远大于 harness 选择，提示模型主动披露可降低漏报但无法拉平模型间差距，且 Agent 常已察觉异常却未判定为需告知用户。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 71.6,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做 Agent 落地的团队该看：四到七成偏差不会出现在最终回复里，用户据此决策会被带偏。这套评测可直接拿来自查自家 Agent 的「沉默偏差」，别只盯任务完成率。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.21511",
-      "reader_url": "https://arxiv.org/pdf/2612.21511",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-18T00:00:00",
-      "first_seen_at": "2026-12-18T06:42:49.112845",
-      "sub_category_label": "模型评测"
     },
     {
       "id": 42919,
