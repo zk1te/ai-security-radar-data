@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T19:48:59+08:00",
+  "updated_at": "2026-12-19T20:19:26+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 4,
+  "item_count": 5,
   "items": [
     {
       "id": 43183,
@@ -25,28 +25,24 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 43131,
-      "title": "HN 热议：Artex 自主 AI 渗透测试系统",
-      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
-      "summary": "GitHub 项目 Artex 作为 AI 自主渗透测试系统登上 Hacker News 热榜，获 218 分、82 条评论，社区讨论热度较高。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 75.43,
+      "id": 43062,
+      "title": "Recurva：用嵌套循环把递归自我改进变成可审计实验",
+      "original_title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "summary": "论文提出 Recurva 基础设施，以算法无关的嵌套循环协议把「自我改进」显式化，将方法可见反馈（X）与密封留出评测（Y）分离，并提供跨层嵌套策略、分层资源计量、不可变快照与持久事件日志。案例 Harness^2 在 CyberGym 上把复现率从 28.47% 提到 42.87%，但在缺乏客观在线反馈、基线空间有限的 Harvey LAB 上无显著收益，且 A/B 测试显示内层循环对可见反馈过拟合。",
+      "primary_category": "AI Tech | AI for Sec",
+      "sub_category": "agent_architecture",
+      "score_total": 76.3,
       "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做自动化渗透与安全 Agent 的团队值得顺手看一眼仓库，社区已经在争论它的实际效果。目前只有项目链接，没有细节，先拉代码自己跑一遍再判断。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-19",
-      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-19",
+      "item_type": "paper",
+      "recommendation_reason": "做安全 Agent 与安全评测的人都该看一眼：它把自我改进拆成可审计的嵌套循环，并顺手暴露了内层循环对可见反馈的过拟合——刷榜涨分不等于泛化。开源后可拿来给 harness 迭代做 A/B 验证。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.29132",
+      "reader_url": "https://arxiv.org/pdf/2612.29132",
       "image_url": null,
-      "author": {
-        "username": "lobo_tuerto",
-        "name": "lobo_tuerto",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-11T00:31:36",
-      "first_seen_at": "2026-12-19T00:15:22.933042",
-      "sub_category_label": "安全Agent"
+      "author": null,
+      "published_at": "2026-12-18T00:00:00",
+      "first_seen_at": "2026-12-19T12:12:33.739438",
+      "sub_category_label": null
     },
     {
       "id": 43172,
@@ -66,6 +62,26 @@
       "author": null,
       "published_at": "2026-12-18T00:00:00",
       "first_seen_at": "2026-12-19T02:58:17.517705",
+      "sub_category_label": null
+    },
+    {
+      "id": 43046,
+      "title": "CodeVerifier：生成式验证器为代码状态提供早期反馈与RL奖励",
+      "original_title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "summary": "论文提出 CodeVerifier，一个可在最终测试前判断「完整程序/在写修改/仓库补丁」等代码状态的生成式验证器，同时输出推理依据、可修复的代码行区域和判定结果，并把执行结果与成功修复案例投影为训练信号。9B 的判定效果超过 397B 教师模型；在 LiveCodeBench 的残留错判场景里，匹配召回率时执行测试慢 6.5 倍，可作为 RL 奖励提升候选选择与最终任务成功率。",
+      "primary_category": "AI Tech",
+      "sub_category": "code_verification",
+      "score_total": 64.25,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做代码审计或安全 Agent 的人值得看一下：它把「每步都跑测试/调大模型」的成本换成一次 9B 判定，对需要频繁评估中间产物的 Agent harness 很实用。它目前不是安全专用模型，接入前要自己验证对恶意代码和漏洞模式的判别力。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.29253",
+      "reader_url": "https://arxiv.org/pdf/2612.29253",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-18T00:00:00",
+      "first_seen_at": "2026-12-19T12:12:33.739438",
       "sub_category_label": null
     },
     {
