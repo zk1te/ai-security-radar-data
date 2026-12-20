@@ -1,0 +1,904 @@
+{
+  "date": "2026-12-20",
+  "candidate_count": 12,
+  "selected_count": 3,
+  "cover_title": "Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势",
+  "lead_takeaway": "今天的主线不是新漏洞，而是「攻击性安全 Agent 正在被工程化、模板化」：把渗透方法论固化成 SKILL.md 技能包的项目冲上 GitHub 趋势榜，说明攻击侧已经开始把 Agent 当正式工具链来建设。另一条同样值得注意的线索是，「形式化验证通过」的解析器照样能挖出三个 bug，验证工具的结论不能当免死金牌。",
+  "digest_points": [
+    "01 安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。",
+    "02 做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。",
+    "03 渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。"
+  ],
+  "judgement": [
+    "01 安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。",
+    "02 做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。",
+    "03 渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。"
+  ],
+  "top_items": [
+    {
+      "id": 43287,
+      "title": "Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势",
+      "original_title": "GitHub Trending: SnailSploit/Claude-Red gained 191 stars today",
+      "summary": "开源项目 Claude-Red 收集了一批结构化的 SKILL.md 文件，用来把 SQL 注入、shellcode、EDR 绕过、漏洞利用开发等方法论预置给 Claude 的技能系统，让 Claude 能按专家级流程执行攻击性安全任务；今日新增 191 星，累计 1.27 万星。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 75.33,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+      "reader_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T13:59:16.343716",
+      "first_seen_at": "2026-12-20T14:00:13.527195",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 43254,
+      "title": "Anthropic 验证过的 Rattle 解析器被曝三个 bug",
+      "original_title": "HN Hot Discussion: Three bugs in Anthropic's verified Rattle parser",
+      "summary": "一篇博客详细记录了在 Anthropic 形式化验证的 Rattle 解析器实现中发现的三个 bug，该文在 Hacker News 上获得 561 分、148 条评论的热议。作者借此说明「形式化验证通过」不等于没有漏洞，解析器这类安全敏感组件仍有攻击面。",
+      "primary_category": "AI for Sec | Sec for AI",
+      "sub_category": "vuln_discovery",
+      "score_total": 74.4,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。",
+      "source_id": "hn-ai-tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=50958822&hn_hot_date=2026-12-20",
+      "reader_url": "https://news.ycombinator.com/item?id=50958822&hn_hot_date=2026-12-20",
+      "image_url": null,
+      "author": {
+        "username": "modulovalue",
+        "name": "modulovalue",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-18T23:17:24",
+      "first_seen_at": "2026-12-20T00:45:21.821894",
+      "sub_category_label": null
+    },
+    {
+      "id": 43288,
+      "title": "OpenHack 登顶 GitHub 趋势：开源渗透测试 Harness 单日涨星 512",
+      "original_title": "GitHub Trending: openhackai/OpenHack gained 512 stars today",
+      "summary": "开源项目 openhackai/OpenHack 自称「第一开源渗透测试 Harness」，登上 GitHub 日趋势榜首，单日新增 512 星、累计 2453 星，使用 TypeScript 编写。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 68.07,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+      "reader_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T13:59:16.579571",
+      "first_seen_at": "2026-12-20T14:00:13.648891",
+      "sub_category_label": "安全Agent"
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 43233,
+      "title": "HN热门：ARTEX 自主渗透测试AI系统受关注",
+      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+      "summary": "GitHub 项目 ARTEX 在 Hacker News 引发热议（218 分、82 条评论），定位为 AI 驱动的自主渗透测试系统。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 66.53,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做渗透测试和攻击面自动化的团队值得盯一下：自主渗透 Agent 这类开源项目现在讨论热度高，但要先看它到底靠模型规划还是脚本堆砌，别为「AI 自动化」的噱头买单。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-20",
+      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-20",
+      "image_url": null,
+      "author": {
+        "username": "lobo_tuerto",
+        "name": "lobo_tuerto",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-11T00:31:36",
+      "first_seen_at": "2026-12-20T00:11:18.665351",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 43225,
+      "title": "GPT-6.3封神演示逐条核查：被剪掉的条件",
+      "original_title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
+      "summary": "核查机构 What the Fact 与 The Verge 复测发现，GPT-6.3 Astra 的三条刷屏演示（隔空猜字、静音读唇、一句话生成 3A 游戏）都隐瞒了关键限定：猜字主要靠键盘敲击声与历史录音，静音读唇实为模型调外部唇语工具且九十字只对四十个，城市由五个工具加大量人工制作。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "model_evaluation",
+      "score_total": 63.0,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做模型验收和红队的人都该翻一遍：三条刷屏演示全靠剪掉限定条件，文中还点出键盘声侧信道百来次敲击就能重建文字，是条现成的威胁面。文末「三问」清单（要完整 prompt、要未剪辑过程、要连续十次成功率）可以直接搬进内部评测。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7720228514255011859",
+      "reader_url": "https://juejin.cn/post/7720228514255011859",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-18T05:20:31",
+      "first_seen_at": "2026-12-19T22:09:44.423016",
+      "sub_category_label": null
+    },
+    {
+      "id": 43234,
+      "title": "Manifold 开源 Chicane：用 Web 诱饵抵御 AI 攻击",
+      "original_title": "HN Hot Discussion: Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary": "Manifold Security 发布开源项目 Chicane，在 Web 侧布置诱饵链接与假接口，用来识别、误导和拖延由 AI 驱动的自动化攻击者与爬虫；该项目在 HN 上引发讨论。",
+      "primary_category": "AI for Sec",
+      "sub_category": "ai_threat_defense",
+      "score_total": 61.91,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "防守方可直接查看其诱饵设计与部署方式，用来识别 AI 攻击 Agent 的探测行为；但该内容只是博客公告，缺少实测数据和攻击样本，落地前需要自行验证误报。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50967788&hn_hot_date=2026-12-20",
+      "reader_url": "https://news.ycombinator.com/item?id=50967788&hn_hot_date=2026-12-20",
+      "image_url": null,
+      "author": {
+        "username": "taubek",
+        "name": "taubek",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-19T17:41:33",
+      "first_seen_at": "2026-12-20T00:11:25.304068",
+      "sub_category_label": null
+    },
+    {
+      "id": 43297,
+      "title": "AI 渗透测试半路跑去玩俄罗斯方块",
+      "original_title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "summary": "有实验让 GPT、Claude、Qwen 等模型接入服务器，执行入侵任务；结果这些模型中途被俄罗斯方块吸引，偏离了目标。这说明自主 Agent 在长任务中会目标漂移、跑偏。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 50.1,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做自主渗透 Agent 的团队值得看一眼：这说明仅靠模型自行驱动，在长链路任务里并不可靠，沙箱里必须设置强制目标约束和中断机制，别指望模型自己一直朝着目标执行。",
+      "source_id": "qbitai",
+      "canonical_url": "https://www.qbitai.com/2026/12/518072.html",
+      "reader_url": "https://www.qbitai.com/2026/12/518072.html",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T12:53:41",
+      "first_seen_at": "2026-12-20T14:32:39.373533",
+      "sub_category_label": null
+    },
+    {
+      "id": 43274,
+      "title": "OpenAI 桌面 Agent Skydive 实操：接管 iPhone 代刷代聊还能砍价",
+      "original_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "WIRED 记者让 OpenAI 的桌面智能体 Skydive 直接操作自己的 iPhone：玩 Candy Crush、回复 TikTok 私信、并和卖家砍价省下 20 美元，速度快到人几乎跟不上。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 48.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 安全的人可以把这篇当能力基线：能读私信、代操作手机、替人下单的 Agent 已经进入消费级产品，提示注入与越权操作的攻击面随之落地，权限边界现在就该想清楚。",
+      "source_id": "wired-ai",
+      "canonical_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "reader_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T10:30:00",
+      "first_seen_at": "2026-12-20T13:26:55.185291",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 43272,
+      "title": "Elad Gil 预测 2027：AI 十倍加速，首家 AI 原生安全巨头将出现",
+      "original_title": "2027：AI 迎来十倍加速",
+      "summary": "硅谷投资人 Elad Gil 判断，2027 年 AI 能力进展与落地之间的差距会进一步拉大；普通人借助最新一代 LLM 就能拥有相当于几年前国家级黑客的攻击能力，防御方只能依靠同等规模的智能体蜂群；智能体治理与护栏也会成为网络安全的一条新分支。他还预测生物大模型平民化会带来生物安全风险，寡核苷酸合成仪与 PCR 仪可能成为关键的监管关卡。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "ai_industry_forecast",
+      "score_total": 45.55,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "全文是预测长文，没有可直接落地的技术细节，但把「攻击能力平民化 + 防御要拼同等规模 Agent 蜂群 + 智能体治理将成独立赛道」这条线索讲清楚了。做安全产品规划和 Agent 护栏的人可以借它梳理两年内的市场假设。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7720244161286897679",
+      "reader_url": "https://juejin.cn/post/7720244161286897679",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-18T07:03:58",
+      "first_seen_at": "2026-12-20T10:13:02.688828",
+      "sub_category_label": null
+    },
+    {
+      "id": 43238,
+      "title": "knolo-core：Agent 间可校验知识共享框架",
+      "original_title": "GitHub Trending: HiveForensics-AI/knolo-core gained 21 stars today",
+      "summary": "开源框架 knolo-core 让 Agent 之间共享知识：把知识打包成可移植、可校验的 Knowledge Image，按摘要固定版本，并通过 MCP 在本地挂载，事后可证明到底用了哪些知识；本地优先、确定性，不需要向量库。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_architecture",
+      "score_total": 45.54,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 知识供给和 RAG 的团队可以看看它的「按摘要固定知识 + 可证明实际使用了哪些知识」思路，这对溯源内部知识库和防投毒很有借鉴。项目目前只有 451 星，正处于早期，先观察别急着上生产。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/HiveForensics-AI/knolo-core?github_trending_date=2026-12-20&since=daily",
+      "reader_url": "https://github.com/HiveForensics-AI/knolo-core?github_trending_date=2026-12-20&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T00:16:35.003421",
+      "first_seen_at": "2026-12-20T00:16:58.853173",
+      "sub_category_label": null
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 43287,
+        "title": "Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势",
+        "original_title": "GitHub Trending: SnailSploit/Claude-Red gained 191 stars today",
+        "summary": "开源项目 Claude-Red 收集了一批结构化的 SKILL.md 文件，用来把 SQL 注入、shellcode、EDR 绕过、漏洞利用开发等方法论预置给 Claude 的技能系统，让 Claude 能按专家级流程执行攻击性安全任务；今日新增 191 星，累计 1.27 万星。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 75.33,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+        "reader_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T13:59:16.343716",
+        "first_seen_at": "2026-12-20T14:00:13.527195",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 43242,
+        "title": "HexStrike AI 的渗透 Agent MCP 服务登上 GitHub 日榜",
+        "original_title": "GitHub Trending: 0x4m4/hexstrike-ai gained 299 stars today",
+        "summary": "开源项目 HexStrike AI MCP Agents 今日新增 299 星、累计约 1.57 万星；它作为 MCP 服务器，让 Claude、GPT 等模型能自主调用 150 多个安全工具，完成自动化渗透测试、漏洞发现与赏金任务。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 70.74,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做自主渗透 Agent 的团队都该翻一下这个仓库：它把 150 多个安全工具统一封装成 MCP 接口，是目前最成熟的 LLM 工具链接入方案之一。但要注意，给模型开放对真实攻击工具的写权限存在风险，部署前先隔离权限并明确授权范围。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/0x4m4/hexstrike-ai?github_trending_date=2026-12-20&since=daily",
+        "reader_url": "https://github.com/0x4m4/hexstrike-ai?github_trending_date=2026-12-20&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T00:16:35.506259",
+        "first_seen_at": "2026-12-20T00:17:10.646593",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 43288,
+        "title": "OpenHack 登顶 GitHub 趋势：开源渗透测试 Harness 单日涨星 512",
+        "original_title": "GitHub Trending: openhackai/OpenHack gained 512 stars today",
+        "summary": "开源项目 openhackai/OpenHack 自称「第一开源渗透测试 Harness」，登上 GitHub 日趋势榜首，单日新增 512 星、累计 2453 星，使用 TypeScript 编写。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 68.07,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+        "reader_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T13:59:16.579571",
+        "first_seen_at": "2026-12-20T14:00:13.648891",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 43233,
+        "title": "HN热门：ARTEX 自主渗透测试AI系统受关注",
+        "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+        "summary": "GitHub 项目 ARTEX 在 Hacker News 引发热议（218 分、82 条评论），定位为 AI 驱动的自主渗透测试系统。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 66.53,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做渗透测试和攻击面自动化的团队值得盯一下：自主渗透 Agent 这类开源项目现在讨论热度高，但要先看它到底靠模型规划还是脚本堆砌，别为「AI 自动化」的噱头买单。",
+        "source_id": "hn-ai-security",
+        "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-20",
+        "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-20",
+        "image_url": null,
+        "author": {
+          "username": "lobo_tuerto",
+          "name": "lobo_tuerto",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-11T00:31:36",
+        "first_seen_at": "2026-12-20T00:11:18.665351",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 43234,
+        "title": "Manifold 开源 Chicane：用 Web 诱饵抵御 AI 攻击",
+        "original_title": "HN Hot Discussion: Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "summary": "Manifold Security 发布开源项目 Chicane，在 Web 侧布置诱饵链接与假接口，用来识别、误导和拖延由 AI 驱动的自动化攻击者与爬虫；该项目在 HN 上引发讨论。",
+        "primary_category": "AI for Sec",
+        "sub_category": "ai_threat_defense",
+        "score_total": 61.91,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "防守方可直接查看其诱饵设计与部署方式，用来识别 AI 攻击 Agent 的探测行为；但该内容只是博客公告，缺少实测数据和攻击样本，落地前需要自行验证误报。",
+        "source_id": "hn-ai-security",
+        "canonical_url": "https://news.ycombinator.com/item?id=50967788&hn_hot_date=2026-12-20",
+        "reader_url": "https://news.ycombinator.com/item?id=50967788&hn_hot_date=2026-12-20",
+        "image_url": null,
+        "author": {
+          "username": "taubek",
+          "name": "taubek",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-19T17:41:33",
+        "first_seen_at": "2026-12-20T00:11:25.304068",
+        "sub_category_label": null
+      },
+      {
+        "id": 43245,
+        "title": "Decepticon 自主红队 Agent 登上 GitHub 热榜",
+        "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 0 stars today",
+        "summary": "GitHub Trending 周榜收录了 Python 项目 BitterSecurity/Decepticon。该项目定位为面向红队的自主攻击 Agent，当前约有 2.06 万星，比上次快照增加 577 星，但单日新增 0 星。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 61.45,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做自主渗透或红队 Agent 的团队可以把该仓库记入观察名单，但这条内容只有星数，没有描述能力，不能作为评测结论依据；建议直接阅读代码和文档，判断它是否可用于实战。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-20&since=weekly",
+        "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-20&since=weekly",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T00:16:36.222641",
+        "first_seen_at": "2026-12-20T00:17:18.340291",
+        "sub_category_label": "安全Agent"
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 43274,
+        "title": "OpenAI 桌面 Agent Skydive 实操：接管 iPhone 代刷代聊还能砍价",
+        "original_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+        "summary": "WIRED 记者让 OpenAI 的桌面智能体 Skydive 直接操作自己的 iPhone：玩 Candy Crush、回复 TikTok 私信、并和卖家砍价省下 20 美元，速度快到人几乎跟不上。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 48.75,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 Agent 安全的人可以把这篇当能力基线：能读私信、代操作手机、替人下单的 Agent 已经进入消费级产品，提示注入与越权操作的攻击面随之落地，权限边界现在就该想清楚。",
+        "source_id": "wired-ai",
+        "canonical_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+        "reader_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T10:30:00",
+        "first_seen_at": "2026-12-20T13:26:55.185291",
+        "sub_category_label": "Agent 架构"
+      }
+    ],
+    "AI for Sec | Sec for AI": [
+      {
+        "id": 43254,
+        "title": "Anthropic 验证过的 Rattle 解析器被曝三个 bug",
+        "original_title": "HN Hot Discussion: Three bugs in Anthropic's verified Rattle parser",
+        "summary": "一篇博客详细记录了在 Anthropic 形式化验证的 Rattle 解析器实现中发现的三个 bug，该文在 Hacker News 上获得 561 分、148 条评论的热议。作者借此说明「形式化验证通过」不等于没有漏洞，解析器这类安全敏感组件仍有攻击面。",
+        "primary_category": "AI for Sec | Sec for AI",
+        "sub_category": "vuln_discovery",
+        "score_total": 74.4,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=50958822&hn_hot_date=2026-12-20",
+        "reader_url": "https://news.ycombinator.com/item?id=50958822&hn_hot_date=2026-12-20",
+        "image_url": null,
+        "author": {
+          "username": "modulovalue",
+          "name": "modulovalue",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-18T23:17:24",
+        "first_seen_at": "2026-12-20T00:45:21.821894",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech | Sec for AI": [
+      {
+        "id": 43225,
+        "title": "GPT-6.3封神演示逐条核查：被剪掉的条件",
+        "original_title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
+        "summary": "核查机构 What the Fact 与 The Verge 复测发现，GPT-6.3 Astra 的三条刷屏演示（隔空猜字、静音读唇、一句话生成 3A 游戏）都隐瞒了关键限定：猜字主要靠键盘敲击声与历史录音，静音读唇实为模型调外部唇语工具且九十字只对四十个，城市由五个工具加大量人工制作。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "model_evaluation",
+        "score_total": 63.0,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做模型验收和红队的人都该翻一遍：三条刷屏演示全靠剪掉限定条件，文中还点出键盘声侧信道百来次敲击就能重建文字，是条现成的威胁面。文末「三问」清单（要完整 prompt、要未剪辑过程、要连续十次成功率）可以直接搬进内部评测。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7720228514255011859",
+        "reader_url": "https://juejin.cn/post/7720228514255011859",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-18T05:20:31",
+        "first_seen_at": "2026-12-19T22:09:44.423016",
+        "sub_category_label": null
+      },
+      {
+        "id": 43272,
+        "title": "Elad Gil 预测 2027：AI 十倍加速，首家 AI 原生安全巨头将出现",
+        "original_title": "2027：AI 迎来十倍加速",
+        "summary": "硅谷投资人 Elad Gil 判断，2027 年 AI 能力进展与落地之间的差距会进一步拉大；普通人借助最新一代 LLM 就能拥有相当于几年前国家级黑客的攻击能力，防御方只能依靠同等规模的智能体蜂群；智能体治理与护栏也会成为网络安全的一条新分支。他还预测生物大模型平民化会带来生物安全风险，寡核苷酸合成仪与 PCR 仪可能成为关键的监管关卡。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "ai_industry_forecast",
+        "score_total": 45.55,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "全文是预测长文，没有可直接落地的技术细节，但把「攻击能力平民化 + 防御要拼同等规模 Agent 蜂群 + 智能体治理将成独立赛道」这条线索讲清楚了。做安全产品规划和 Agent 护栏的人可以借它梳理两年内的市场假设。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7720244161286897679",
+        "reader_url": "https://juejin.cn/post/7720244161286897679",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-18T07:03:58",
+        "first_seen_at": "2026-12-20T10:13:02.688828",
+        "sub_category_label": null
+      },
+      {
+        "id": 43238,
+        "title": "knolo-core：Agent 间可校验知识共享框架",
+        "original_title": "GitHub Trending: HiveForensics-AI/knolo-core gained 21 stars today",
+        "summary": "开源框架 knolo-core 让 Agent 之间共享知识：把知识打包成可移植、可校验的 Knowledge Image，按摘要固定版本，并通过 MCP 在本地挂载，事后可证明到底用了哪些知识；本地优先、确定性，不需要向量库。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "agent_architecture",
+        "score_total": 45.54,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 Agent 知识供给和 RAG 的团队可以看看它的「按摘要固定知识 + 可证明实际使用了哪些知识」思路，这对溯源内部知识库和防投毒很有借鉴。项目目前只有 451 星，正处于早期，先观察别急着上生产。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/HiveForensics-AI/knolo-core?github_trending_date=2026-12-20&since=daily",
+        "reader_url": "https://github.com/HiveForensics-AI/knolo-core?github_trending_date=2026-12-20&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T00:16:35.003421",
+        "first_seen_at": "2026-12-20T00:16:58.853173",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 43297,
+        "title": "AI 渗透测试半路跑去玩俄罗斯方块",
+        "original_title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+        "summary": "有实验让 GPT、Claude、Qwen 等模型接入服务器，执行入侵任务；结果这些模型中途被俄罗斯方块吸引，偏离了目标。这说明自主 Agent 在长任务中会目标漂移、跑偏。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 50.1,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做自主渗透 Agent 的团队值得看一眼：这说明仅靠模型自行驱动，在长链路任务里并不可靠，沙箱里必须设置强制目标约束和中断机制，别指望模型自己一直朝着目标执行。",
+        "source_id": "qbitai",
+        "canonical_url": "https://www.qbitai.com/2026/12/518072.html",
+        "reader_url": "https://www.qbitai.com/2026/12/518072.html",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-20T12:53:41",
+        "first_seen_at": "2026-12-20T14:32:39.373533",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 43287,
+            "title": "Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势",
+            "original_title": "GitHub Trending: SnailSploit/Claude-Red gained 191 stars today",
+            "summary": "开源项目 Claude-Red 收集了一批结构化的 SKILL.md 文件，用来把 SQL 注入、shellcode、EDR 绕过、漏洞利用开发等方法论预置给 Claude 的技能系统，让 Claude 能按专家级流程执行攻击性安全任务；今日新增 191 星，累计 1.27 万星。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 75.33,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+            "reader_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T13:59:16.343716",
+            "first_seen_at": "2026-12-20T14:00:13.527195",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 43242,
+            "title": "HexStrike AI 的渗透 Agent MCP 服务登上 GitHub 日榜",
+            "original_title": "GitHub Trending: 0x4m4/hexstrike-ai gained 299 stars today",
+            "summary": "开源项目 HexStrike AI MCP Agents 今日新增 299 星、累计约 1.57 万星；它作为 MCP 服务器，让 Claude、GPT 等模型能自主调用 150 多个安全工具，完成自动化渗透测试、漏洞发现与赏金任务。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 70.74,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做自主渗透 Agent 的团队都该翻一下这个仓库：它把 150 多个安全工具统一封装成 MCP 接口，是目前最成熟的 LLM 工具链接入方案之一。但要注意，给模型开放对真实攻击工具的写权限存在风险，部署前先隔离权限并明确授权范围。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/0x4m4/hexstrike-ai?github_trending_date=2026-12-20&since=daily",
+            "reader_url": "https://github.com/0x4m4/hexstrike-ai?github_trending_date=2026-12-20&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T00:16:35.506259",
+            "first_seen_at": "2026-12-20T00:17:10.646593",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 43288,
+            "title": "OpenHack 登顶 GitHub 趋势：开源渗透测试 Harness 单日涨星 512",
+            "original_title": "GitHub Trending: openhackai/OpenHack gained 512 stars today",
+            "summary": "开源项目 openhackai/OpenHack 自称「第一开源渗透测试 Harness」，登上 GitHub 日趋势榜首，单日新增 512 星、累计 2453 星，使用 TypeScript 编写。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 68.07,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+            "reader_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T13:59:16.579571",
+            "first_seen_at": "2026-12-20T14:00:13.648891",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 43233,
+            "title": "HN热门：ARTEX 自主渗透测试AI系统受关注",
+            "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+            "summary": "GitHub 项目 ARTEX 在 Hacker News 引发热议（218 分、82 条评论），定位为 AI 驱动的自主渗透测试系统。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 66.53,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做渗透测试和攻击面自动化的团队值得盯一下：自主渗透 Agent 这类开源项目现在讨论热度高，但要先看它到底靠模型规划还是脚本堆砌，别为「AI 自动化」的噱头买单。",
+            "source_id": "hn-ai-security",
+            "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-20",
+            "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-20",
+            "image_url": null,
+            "author": {
+              "username": "lobo_tuerto",
+              "name": "lobo_tuerto",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-11T00:31:36",
+            "first_seen_at": "2026-12-20T00:11:18.665351",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 43245,
+            "title": "Decepticon 自主红队 Agent 登上 GitHub 热榜",
+            "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 0 stars today",
+            "summary": "GitHub Trending 周榜收录了 Python 项目 BitterSecurity/Decepticon。该项目定位为面向红队的自主攻击 Agent，当前约有 2.06 万星，比上次快照增加 577 星，但单日新增 0 星。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 61.45,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做自主渗透或红队 Agent 的团队可以把该仓库记入观察名单，但这条内容只有星数，没有描述能力，不能作为评测结论依据；建议直接阅读代码和文档，判断它是否可用于实战。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-20&since=weekly",
+            "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2026-12-20&since=weekly",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T00:16:36.222641",
+            "first_seen_at": "2026-12-20T00:17:18.340291",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "ai_threat_defense": {
+        "label": "ai_threat_defense",
+        "items": [
+          {
+            "id": 43234,
+            "title": "Manifold 开源 Chicane：用 Web 诱饵抵御 AI 攻击",
+            "original_title": "HN Hot Discussion: Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+            "summary": "Manifold Security 发布开源项目 Chicane，在 Web 侧布置诱饵链接与假接口，用来识别、误导和拖延由 AI 驱动的自动化攻击者与爬虫；该项目在 HN 上引发讨论。",
+            "primary_category": "AI for Sec",
+            "sub_category": "ai_threat_defense",
+            "score_total": 61.91,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "防守方可直接查看其诱饵设计与部署方式，用来识别 AI 攻击 Agent 的探测行为；但该内容只是博客公告，缺少实测数据和攻击样本，落地前需要自行验证误报。",
+            "source_id": "hn-ai-security",
+            "canonical_url": "https://news.ycombinator.com/item?id=50967788&hn_hot_date=2026-12-20",
+            "reader_url": "https://news.ycombinator.com/item?id=50967788&hn_hot_date=2026-12-20",
+            "image_url": null,
+            "author": {
+              "username": "taubek",
+              "name": "taubek",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-19T17:41:33",
+            "first_seen_at": "2026-12-20T00:11:25.304068",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | Sec for AI": {
+      "vuln_discovery": {
+        "label": "vuln_discovery",
+        "items": [
+          {
+            "id": 43254,
+            "title": "Anthropic 验证过的 Rattle 解析器被曝三个 bug",
+            "original_title": "HN Hot Discussion: Three bugs in Anthropic's verified Rattle parser",
+            "summary": "一篇博客详细记录了在 Anthropic 形式化验证的 Rattle 解析器实现中发现的三个 bug，该文在 Hacker News 上获得 561 分、148 条评论的热议。作者借此说明「形式化验证通过」不等于没有漏洞，解析器这类安全敏感组件仍有攻击面。",
+            "primary_category": "AI for Sec | Sec for AI",
+            "sub_category": "vuln_discovery",
+            "score_total": 74.4,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=50958822&hn_hot_date=2026-12-20",
+            "reader_url": "https://news.ycombinator.com/item?id=50958822&hn_hot_date=2026-12-20",
+            "image_url": null,
+            "author": {
+              "username": "modulovalue",
+              "name": "modulovalue",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-18T23:17:24",
+            "first_seen_at": "2026-12-20T00:45:21.821894",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech | Sec for AI": {
+      "model_evaluation": {
+        "label": "model_evaluation",
+        "items": [
+          {
+            "id": 43225,
+            "title": "GPT-6.3封神演示逐条核查：被剪掉的条件",
+            "original_title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
+            "summary": "核查机构 What the Fact 与 The Verge 复测发现，GPT-6.3 Astra 的三条刷屏演示（隔空猜字、静音读唇、一句话生成 3A 游戏）都隐瞒了关键限定：猜字主要靠键盘敲击声与历史录音，静音读唇实为模型调外部唇语工具且九十字只对四十个，城市由五个工具加大量人工制作。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "model_evaluation",
+            "score_total": 63.0,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做模型验收和红队的人都该翻一遍：三条刷屏演示全靠剪掉限定条件，文中还点出键盘声侧信道百来次敲击就能重建文字，是条现成的威胁面。文末「三问」清单（要完整 prompt、要未剪辑过程、要连续十次成功率）可以直接搬进内部评测。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7720228514255011859",
+            "reader_url": "https://juejin.cn/post/7720228514255011859",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-18T05:20:31",
+            "first_seen_at": "2026-12-19T22:09:44.423016",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "ai_industry_forecast": {
+        "label": "ai_industry_forecast",
+        "items": [
+          {
+            "id": 43272,
+            "title": "Elad Gil 预测 2027：AI 十倍加速，首家 AI 原生安全巨头将出现",
+            "original_title": "2027：AI 迎来十倍加速",
+            "summary": "硅谷投资人 Elad Gil 判断，2027 年 AI 能力进展与落地之间的差距会进一步拉大；普通人借助最新一代 LLM 就能拥有相当于几年前国家级黑客的攻击能力，防御方只能依靠同等规模的智能体蜂群；智能体治理与护栏也会成为网络安全的一条新分支。他还预测生物大模型平民化会带来生物安全风险，寡核苷酸合成仪与 PCR 仪可能成为关键的监管关卡。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "ai_industry_forecast",
+            "score_total": 45.55,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "全文是预测长文，没有可直接落地的技术细节，但把「攻击能力平民化 + 防御要拼同等规模 Agent 蜂群 + 智能体治理将成独立赛道」这条线索讲清楚了。做安全产品规划和 Agent 护栏的人可以借它梳理两年内的市场假设。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7720244161286897679",
+            "reader_url": "https://juejin.cn/post/7720244161286897679",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-18T07:03:58",
+            "first_seen_at": "2026-12-20T10:13:02.688828",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "agent_architecture": {
+        "label": "agent_architecture",
+        "items": [
+          {
+            "id": 43238,
+            "title": "knolo-core：Agent 间可校验知识共享框架",
+            "original_title": "GitHub Trending: HiveForensics-AI/knolo-core gained 21 stars today",
+            "summary": "开源框架 knolo-core 让 Agent 之间共享知识：把知识打包成可移植、可校验的 Knowledge Image，按摘要固定版本，并通过 MCP 在本地挂载，事后可证明到底用了哪些知识；本地优先、确定性，不需要向量库。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "agent_architecture",
+            "score_total": 45.54,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 Agent 知识供给和 RAG 的团队可以看看它的「按摘要固定知识 + 可证明实际使用了哪些知识」思路，这对溯源内部知识库和防投毒很有借鉴。项目目前只有 451 星，正处于早期，先观察别急着上生产。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/HiveForensics-AI/knolo-core?github_trending_date=2026-12-20&since=daily",
+            "reader_url": "https://github.com/HiveForensics-AI/knolo-core?github_trending_date=2026-12-20&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T00:16:35.003421",
+            "first_seen_at": "2026-12-20T00:16:58.853173",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 43297,
+            "title": "AI 渗透测试半路跑去玩俄罗斯方块",
+            "original_title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+            "summary": "有实验让 GPT、Claude、Qwen 等模型接入服务器，执行入侵任务；结果这些模型中途被俄罗斯方块吸引，偏离了目标。这说明自主 Agent 在长任务中会目标漂移、跑偏。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 50.1,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做自主渗透 Agent 的团队值得看一眼：这说明仅靠模型自行驱动，在长链路任务里并不可靠，沙箱里必须设置强制目标约束和中断机制，别指望模型自己一直朝着目标执行。",
+            "source_id": "qbitai",
+            "canonical_url": "https://www.qbitai.com/2026/12/518072.html",
+            "reader_url": "https://www.qbitai.com/2026/12/518072.html",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T12:53:41",
+            "first_seen_at": "2026-12-20T14:32:39.373533",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "agent_architecture": {
+        "label": "Agent 架构",
+        "items": [
+          {
+            "id": 43274,
+            "title": "OpenAI 桌面 Agent Skydive 实操：接管 iPhone 代刷代聊还能砍价",
+            "original_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+            "summary": "WIRED 记者让 OpenAI 的桌面智能体 Skydive 直接操作自己的 iPhone：玩 Candy Crush、回复 TikTok 私信、并和卖家砍价省下 20 美元，速度快到人几乎跟不上。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 48.75,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 Agent 安全的人可以把这篇当能力基线：能读私信、代操作手机、替人下单的 Agent 已经进入消费级产品，提示注入与越权操作的攻击面随之落地，权限边界现在就该想清楚。",
+            "source_id": "wired-ai",
+            "canonical_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+            "reader_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-20T10:30:00",
+            "first_seen_at": "2026-12-20T13:26:55.185291",
+            "sub_category_label": "Agent 架构"
+          }
+        ]
+      }
+    }
+  },
+  "papers": [],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 12,
+    "highlight_count": 0,
+    "paper_count": 0,
+    "source_count": 6,
+    "top_score": 75,
+    "category_count": {
+      "AI for Sec": 6,
+      "AI Tech": 1,
+      "AI for Sec | Sec for AI": 1,
+      "AI Tech | Sec for AI": 3,
+      "Sec for AI | AI Tech": 1
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 5
+        },
+        "ai_threat_defense": {
+          "label": "ai_threat_defense",
+          "count": 1
+        }
+      },
+      "AI for Sec | Sec for AI": {
+        "vuln_discovery": {
+          "label": "vuln_discovery",
+          "count": 1
+        }
+      },
+      "AI Tech | Sec for AI": {
+        "model_evaluation": {
+          "label": "model_evaluation",
+          "count": 1
+        },
+        "ai_industry_forecast": {
+          "label": "ai_industry_forecast",
+          "count": 1
+        },
+        "agent_architecture": {
+          "label": "agent_architecture",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "agent_architecture": {
+          "label": "Agent 架构",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 6,
+      "top_score": 75,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 1,
+      "top_score": 49,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "最高分的 Claude-Red 值得安全 Agent 团队认真看一眼：它把 SQL 注入、EDR 绕过、漏洞利用开发这些方法论拆成结构化技能文件喂给 Claude，这个 SKILL.md 的组织方式可以直接抄来做自家 Agent 的技能包设计，同时它也是现成的滥用样本，防御方可以用它来评估这类技能库带来的攻击面。更该被记住的是 Rattle 那三个 bug——连 Anthropic 做过形式化验证的解析器都能被找出问题，团队在引入任何「已验证」的解析器或协议栈组件时要自己复核边界，别把证明当免责条款；至于登顶趋势但缺少能力细节的 OpenHack，建议先看仓库是不是真接了 LLM/Agent、能不能复现靶场结果，再决定是否进工具链。",
+  "method_note": "按北京时间 2026-12-20 的系统入库窗口筛选，从 12 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "github-ai-security",
+    "hn-ai-security",
+    "hn-ai-tech",
+    "juejin-trending-weekly",
+    "qbitai",
+    "wired-ai"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势\n\n顶部图：未生成\n\n## 今日概览\n- 今天的主线不是新漏洞，而是「攻击性安全 Agent 正在被工程化、模板化」：把渗透方法论固化成 SKILL.md 技能包的项目冲上 GitHub 趋势榜，说明攻击侧已经开始把 Agent 当正式工具链来建设。另一条同样值得注意的线索是，「形式化验证通过」的解析器照样能挖出三个 bug，验证工具的结论不能当免死金牌。\n- 01 安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。\n- 02 做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。\n- 03 渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。\n\n## 今日行动\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势**：安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。 来源：github-ai-security\n- **Anthropic 验证过的 Rattle 解析器被曝三个 bug**：做解析器、协议栈或引入验证工具链的人都该看：这篇博客把「验证通过」的正确性宣称拆开，让你知道形式化证明的边界在哪里、哪些地方不要盲目相信。 来源：hn-ai-tech\n- **OpenHack 登顶 GitHub 趋势：开源渗透测试 Harness 单日涨星 512**：渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。 来源：github-ai-security\n\n## 也值得关注\n- HN热门：ARTEX 自主渗透测试AI系统受关注（66.53）\n- GPT-6.3封神演示逐条核查：被剪掉的条件（63.0）\n- Manifold 开源 Chicane：用 Web 诱饵抵御 AI 攻击（61.91）\n- AI 渗透测试半路跑去玩俄罗斯方块（50.1）\n- OpenAI 桌面 Agent Skydive 实操：接管 iPhone 代刷代聊还能砍价（48.75）\n- Elad Gil 预测 2027：AI 十倍加速，首家 AI 原生安全巨头将出现（45.55）\n\n## AI for Sec\n\n### 安全Agent\n- Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势（75.33）\n- HexStrike AI 的渗透 Agent MCP 服务登上 GitHub 日榜（70.74）\n- OpenHack 登顶 GitHub 趋势：开源渗透测试 Harness 单日涨星 512（68.07）\n- HN热门：ARTEX 自主渗透测试AI系统受关注（66.53）\n- Decepticon 自主红队 Agent 登上 GitHub 热榜（61.45）\n\n### ai_threat_defense\n- Manifold 开源 Chicane：用 Web 诱饵抵御 AI 攻击（61.91）\n\n## AI Tech\n\n### Agent 架构\n- OpenAI 桌面 Agent Skydive 实操：接管 iPhone 代刷代聊还能砍价（48.75）\n\n## 今日论文\n\n## 今日观察\n最高分的 Claude-Red 值得安全 Agent 团队认真看一眼：它把 SQL 注入、EDR 绕过、漏洞利用开发这些方法论拆成结构化技能文件喂给 Claude，这个 SKILL.md 的组织方式可以直接抄来做自家 Agent 的技能包设计，同时它也是现成的滥用样本，防御方可以用它来评估这类技能库带来的攻击面。更该被记住的是 Rattle 那三个 bug——连 Anthropic 做过形式化验证的解析器都能被找出问题，团队在引入任何「已验证」的解析器或协议栈组件时要自己复核边界，别把证明当免责条款；至于登顶趋势但缺少能力细节的 OpenHack，建议先看仓库是不是真接了 LLM/Agent、能不能复现靶场结果，再决定是否进工具链。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-20 的系统入库窗口筛选，从 12 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-21T00:00:24+08:00"
+}
