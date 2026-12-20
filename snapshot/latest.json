@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T22:21:02+08:00",
+  "updated_at": "2026-12-21T07:52:09+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 2,
+  "item_count": 3,
   "items": [
     {
       "id": 43287,
@@ -43,6 +43,26 @@
       "published_at": "2026-12-20T13:59:16.579571",
       "first_seen_at": "2026-12-20T14:00:13.648891",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 43310,
+      "title": "Cirrus-Search-35B：策略引导任务合成的自进化搜索Agent",
+      "original_title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "论文提出 Cirrus-Search-35B，基于 Qwen3.5-35B-A3B，用 Agent 自身搜索迭代合成更难训练题，在 6.45 亿文档本地模拟环境中先做 SFT 冷启动再做异步 RL，两轮后 BrowseComp 达 85.6%、DeepSearchQA 达 88.0%。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 65.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做安全 Agent 和评测集构建的值得看这套「策略自产难题＋结果门控奖励」闭环：搜索 Agent 的能力上限能被自生成任务推着走。但它只谈能力不谈安全对齐，别把 85% 的刷分当安全保证。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.28290",
+      "reader_url": "https://arxiv.org/pdf/2612.28290",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-18T00:00:00",
+      "first_seen_at": "2026-12-20T23:33:48.302649",
+      "sub_category_label": "Agent 架构"
     }
   ]
 }
