@@ -1,7 +1,48 @@
 {
-  "updated_at": "2026-12-20T20:50:57+08:00",
+  "updated_at": "2026-12-20T22:21:02+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 0,
-  "items": []
+  "item_count": 2,
+  "items": [
+    {
+      "id": 43287,
+      "title": "Claude 攻击性安全技能库 Claude-Red 冲上 GitHub 趋势",
+      "original_title": "GitHub Trending: SnailSploit/Claude-Red gained 191 stars today",
+      "summary": "开源项目 Claude-Red 收集了一批结构化的 SKILL.md 文件，用来把 SQL 注入、shellcode、EDR 绕过、漏洞利用开发等方法论预置给 Claude 的技能系统，让 Claude 能按专家级流程执行攻击性安全任务；今日新增 191 星，累计 1.27 万星。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 75.33,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "安全 Agent 团队该看一眼：它把渗透方法论固化成 SKILL.md 的模式，直接可抄来做自家 Agent 的技能包设计；同时它也是 Claude 被用于攻击性用途的现成样本，防御方可以拿来评估此类技能库带来的滥用面。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+      "reader_url": "https://github.com/SnailSploit/Claude-Red?github_trending_date=2026-12-20&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T13:59:16.343716",
+      "first_seen_at": "2026-12-20T14:00:13.527195",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 43288,
+      "title": "OpenHack 登顶 GitHub 趋势：开源渗透测试 Harness 单日涨星 512",
+      "original_title": "GitHub Trending: openhackai/OpenHack gained 512 stars today",
+      "summary": "开源项目 openhackai/OpenHack 自称「第一开源渗透测试 Harness」，登上 GitHub 日趋势榜首，单日新增 512 星、累计 2453 星，使用 TypeScript 编写。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 68.07,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "渗透测试 Harness 类项目冲上趋势榜值得扫一眼，但这条只有星数没有能力细节。建议先看仓库是否真接 LLM/Agent、能否复现靶场结果，再决定是否纳入工具链，别被榜单热度牵着走。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+      "reader_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-20&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T13:59:16.579571",
+      "first_seen_at": "2026-12-20T14:00:13.648891",
+      "sub_category_label": "安全Agent"
+    }
+  ]
 }
