@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:22:31+08:00",
+  "updated_at": "2026-12-21T18:22:44+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -66,6 +66,26 @@
       "author": null,
       "published_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T03:34:58.987854",
+      "sub_category_label": null
+    },
+    {
+      "id": 43389,
+      "title": "Anthropic 开源验证语言 Rattle：证明过了代码未必对",
+      "original_title": "Claude 这野心有点大啊，连编程语言都自己搞上了！",
+      "summary": "Anthropic 开源研究预览版系统编程语言 Rattle，语法参照 Rust，允许在函数旁写契约并让 AI 生成代码与证明、由机器检查；文中展示了 RattleSQL、llm.rattle 等社区项目，以及「排序函数把数组全置 0 也能通过验证」「varint 把 -1 读成 -129」等规格漏洞反例。",
+      "primary_category": "AI Tech",
+      "sub_category": "formal_verification_codegen",
+      "score_total": 66.8,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI 生成代码可信化的同学该看：Rattle 让 AI 写代码顺带写证明，但排序全置 0 也能过证明，说明规格比实现更难兜底。想用形式化验证兜住 AI 代码的，先看这些反例和 4～6 小时的构建成本。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7720822665620865066",
+      "reader_url": "https://juejin.cn/post/7720822665620865066",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T07:42:03",
+      "first_seen_at": "2026-12-21T10:19:01.150016",
       "sub_category_label": null
     },
     {
@@ -147,26 +167,6 @@
       "published_at": "2026-12-21T00:40:44.655041",
       "first_seen_at": "2026-12-21T00:41:20.824231",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 43355,
-      "title": "TwinEnv-Bench：Agent 环境自适应的反事实评测",
-      "original_title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "summary": "论文提出 TwinEnv-Bench，用 93 个任务在基线与单变量扰动的 Linux 沙箱之间做配对反事实评测：9 个前沿模型 5022 条轨迹显示基线 99.0% 能力在环境迁移后跌至 48.3% 端到端通过率，且任务无关的前置系统提示虽能提升至多 29.5 个点，却带来 62%–149% 的 token 开销，并在外部 harness 中失效。",
-      "primary_category": "AI Tech | Sec for AI",
-      "sub_category": "model_evaluation",
-      "score_total": 62.9,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "把安全 Agent 放到真实异构主机上跑的人该看：温室沙箱里 99% 的成功率，环境一变就跌到 48%，别指望靠前置系统提示兜底。真正要做的是让 Agent 自己探查环境、写出边界安全的代码，并在后训练里做 OS 级域随机化。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.28863",
-      "reader_url": "https://arxiv.org/pdf/2612.28863",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-21T00:00:00",
-      "first_seen_at": "2026-12-21T03:34:44.461418",
-      "sub_category_label": null
     }
   ]
 }
