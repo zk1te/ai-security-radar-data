@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:22:44+08:00",
+  "updated_at": "2026-12-21T19:52:49+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 8,
@@ -89,26 +89,6 @@
       "sub_category_label": null
     },
     {
-      "id": 43310,
-      "title": "Cirrus-Search-35B：策略引导任务合成的自进化搜索Agent",
-      "original_title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "summary": "论文提出 Cirrus-Search-35B，基于 Qwen3.5-35B-A3B，用 Agent 自身搜索迭代合成更难训练题，在 6.45 亿文档本地模拟环境中先做 SFT 冷启动再做异步 RL，两轮后 BrowseComp 达 85.6%、DeepSearchQA 达 88.0%。",
-      "primary_category": "AI Tech",
-      "sub_category": "agent_architecture",
-      "score_total": 65.9,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做安全 Agent 和评测集构建的值得看这套「策略自产难题＋结果门控奖励」闭环：搜索 Agent 的能力上限能被自生成任务推着走。但它只谈能力不谈安全对齐，别把 85% 的刷分当安全保证。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.28290",
-      "reader_url": "https://arxiv.org/pdf/2612.28290",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-18T00:00:00",
-      "first_seen_at": "2026-12-20T23:33:48.302649",
-      "sub_category_label": "Agent 架构"
-    },
-    {
       "id": 43336,
       "title": "开源渗透测试 harness OpenHack 单日涨 511 星登顶 GitHub 日榜",
       "original_title": "GitHub Trending: openhackai/OpenHack gained 511 stars today",
@@ -167,6 +147,26 @@
       "published_at": "2026-12-21T00:40:44.655041",
       "first_seen_at": "2026-12-21T00:41:20.824231",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 43355,
+      "title": "TwinEnv-Bench：Agent 环境自适应的反事实评测",
+      "original_title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "summary": "论文提出 TwinEnv-Bench，用 93 个任务在基线与单变量扰动的 Linux 沙箱之间做配对反事实评测：9 个前沿模型 5022 条轨迹显示基线 99.0% 能力在环境迁移后跌至 48.3% 端到端通过率，且任务无关的前置系统提示虽能提升至多 29.5 个点，却带来 62%–149% 的 token 开销，并在外部 harness 中失效。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "model_evaluation",
+      "score_total": 62.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "把安全 Agent 放到真实异构主机上跑的人该看：温室沙箱里 99% 的成功率，环境一变就跌到 48%，别指望靠前置系统提示兜底。真正要做的是让 Agent 自己探查环境、写出边界安全的代码，并在后训练里做 OS 级域随机化。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.28863",
+      "reader_url": "https://arxiv.org/pdf/2612.28863",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T03:34:44.461418",
+      "sub_category_label": null
     }
   ]
 }
