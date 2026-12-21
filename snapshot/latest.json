@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T06:23:54+08:00",
+  "updated_at": "2026-12-22T06:53:58+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 2,
+  "item_count": 3,
   "items": [
     {
       "id": 43664,
@@ -23,6 +23,26 @@
       "published_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T21:27:11.684444",
       "sub_category_label": "二进制安全"
+    },
+    {
+      "id": 43671,
+      "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，CVE 复现评测达 91.2%",
+      "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，在编码、Agent 任务和视觉空间能力上大幅提升；其内部网络安全评测 CVE Rediscovery 上，Opus 5.6 得 91.2%（Opus 5.5 为 81.2%）。官方称已对网络安全、生物、密码学等高风险领域设置保守防护，可能将相关请求重定向到旧模型。",
+      "primary_category": "AI Tech | AI for Sec",
+      "sub_category": "model_evaluation",
+      "score_total": 73.15,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和安全 Agent 的团队要看两条：CVE 复现能力一年内从 81% 跳到 91%，说明自动化漏洞复现的基线又被抬高；同时官方明确对网络安全请求做保守拦截和降级，选型和提示设计要提前准备退路。",
+      "source_id": "anthropic-news",
+      "canonical_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "reader_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T22:29:36.444346",
+      "sub_category_label": null
     },
     {
       "id": 43635,
