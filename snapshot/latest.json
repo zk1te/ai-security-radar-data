@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T10:22:22+08:00",
+  "updated_at": "2026-12-21T11:52:27+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 9,
   "items": [
     {
       "id": 43334,
@@ -49,6 +49,26 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 43358,
+      "title": "vHarness：微内核形式化验证 Agent 异步安全",
+      "original_title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "summary": "论文定义了 Agent harness 的 async safety 性质，把控制异步安全的有状态核心隔离成经验证的每会话微内核，用 Verus 三层验证架构证明其对宿主异步 I/O 的组合正确性。在 Pi 与 DeepSeek Harness 上集成后 17,719 个上游测试全部通过、63 个失败场景全部阻断，消除 846 个历史 bug 中的 440 个，端到端开销低于 0.5%。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 74.3,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 落地的团队该看：harness 并发控制的 bug 会导致取消后工具调用仍被执行、工具结果错配后 token 空转。论文给出了可验证微内核方案且已集成 Pi 与 DeepSeek Harness，可直接当自研 harness 的检查清单。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.20556",
+      "reader_url": "https://arxiv.org/pdf/2612.20556",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T03:34:58.987854",
+      "sub_category_label": null
+    },
+    {
       "id": 43310,
       "title": "Cirrus-Search-35B：策略引导任务合成的自进化搜索Agent",
       "original_title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
@@ -89,6 +109,26 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 43357,
+      "title": "递归任务进化：让终端 Agent 自己造训练环境",
+      "original_title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "summary": "论文提出 Recursive Task Evolution（RTE），用模型在现有任务上的失败轨迹反向决定下一步造什么训练任务——技能嫁接把新技能塞进旧任务，状态嫁接从模型卡住的中间状态生成新任务，并由 Environment Builder 与独立 Verifier Author 落地环境与测试。两轮进化收集 5.8k 条审核轨迹做 SFT，Qwen3.5-27B 在 Terminal-Bench 2.1 上 pass@1 从 42.70% 升至 62.64%，pass@4 从 61.80% 升至 76.40%。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 63.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "终端 Agent 的能力上限基本被环境规模卡住，这篇把「模型在哪儿卡住」直接变成新环境的生成信号，两轮就涨了近 20 个点。自建安全 Agent 或想复刻 Terminal-Bench 类评测的团队，这套技能/状态嫁接加独立 Verifier 的做法值得直接抄。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.10994",
+      "reader_url": "https://arxiv.org/pdf/2612.10994",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T03:34:56.028683",
+      "sub_category_label": "Agent 架构"
+    },
+    {
       "id": 43337,
       "title": "自主红队攻击 Agent「Decepticon」周榜再涨 550 星",
       "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 0 stars today",
@@ -107,6 +147,26 @@
       "published_at": "2026-12-21T00:40:44.655041",
       "first_seen_at": "2026-12-21T00:41:20.824231",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 43355,
+      "title": "TwinEnv-Bench：Agent 环境自适应的反事实评测",
+      "original_title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "summary": "论文提出 TwinEnv-Bench，用 93 个任务在基线与单变量扰动的 Linux 沙箱之间做配对反事实评测：9 个前沿模型 5022 条轨迹显示基线 99.0% 能力在环境迁移后跌至 48.3% 端到端通过率，且任务无关的前置系统提示虽能提升至多 29.5 个点，却带来 62%–149% 的 token 开销，并在外部 harness 中失效。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "model_evaluation",
+      "score_total": 62.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "把安全 Agent 放到真实异构主机上跑的人该看：温室沙箱里 99% 的成功率，环境一变就跌到 48%，别指望靠前置系统提示兜底。真正要做的是让 Agent 自己探查环境、写出边界安全的代码，并在后训练里做 OS 级域随机化。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.28863",
+      "reader_url": "https://arxiv.org/pdf/2612.28863",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T03:34:44.461418",
+      "sub_category_label": null
     },
     {
       "id": 43329,
