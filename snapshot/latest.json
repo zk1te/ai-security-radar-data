@@ -1,29 +1,9 @@
 {
-  "updated_at": "2026-12-23T00:25:57+08:00",
+  "updated_at": "2026-12-23T03:56:18+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
   "items": [
-    {
-      "id": 43758,
-      "title": "国产AI追查至1996年，老漏洞被批量翻出",
-      "original_title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "summary": "量子位报道，国产AI漏洞挖掘工具从一个小漏洞一路追查到1996年的历史代码，并暗示新一轮「漏洞风暴」将至。该内容体现了AI辅助漏洞发现在国内工程实践中的落地节奏。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 73.3,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做漏洞挖掘和代码审计的团队值得关注：国产AI已能顺藤摸瓜翻出1996年的老漏洞，说明历史代码库里的隐性缺陷会被批量激活。建议现在就安排补扫存量资产并回溯CVE，别等别人先报出来。",
-      "source_id": "qbitai",
-      "canonical_url": "https://www.qbitai.com/2026/12/518752.html",
-      "reader_url": "https://www.qbitai.com/2026/12/518752.html",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-22T05:18:11",
-      "first_seen_at": "2026-12-22T07:35:40.396503",
-      "sub_category_label": "漏洞挖掘"
-    },
     {
       "id": 43514,
       "title": "Glassbox：用小模型内部激活检出大模型错误答案",
@@ -183,6 +163,26 @@
       "published_at": "2026-12-21T05:00:00",
       "first_seen_at": "2026-12-22T12:15:12.170912",
       "sub_category_label": "模型评测"
+    },
+    {
+      "id": 43600,
+      "title": "社区对齐写作器让 X 社区笔记有用率提升近三成",
+      "original_title": "Community Alignment for AI Community Note Writing",
+      "summary": "论文提出 community-aligned writer（CA writer）：先学习历史社区评分，预测每位评阅者的评价，再聚合这些预测，用来引导 LLM 判断何时写、怎么写社区笔记；在 X 的 AI Note Writer API 上开展 45 天实测后，被公开显示为「Currently Rated Helpful」的笔记占比由 5.19% 提升到 6.73%（+29.7%），在 CA writer 与基线意见不一致的帖子上，CA 独家提交的笔记有用率达到 11.4%，而基线独家提交的笔记约为 2%。",
+      "primary_category": "AI Tech",
+      "sub_category": "safety_alignment",
+      "score_total": 65.95,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做内容治理与反信息污染的团队值得看：它用历史社区评分训练「何时出手」的判断，把公开展示率拉高近三成，说明选择性介入比多写更重要。多视角聚合的思路可迁移到自家审核/标注流水线。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.30715",
+      "reader_url": "https://arxiv.org/pdf/2612.30715",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T05:00:00",
+      "first_seen_at": "2026-12-22T12:15:12.170912",
+      "sub_category_label": null
     }
   ]
 }
