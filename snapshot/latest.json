@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T20:25:13+08:00",
+  "updated_at": "2026-12-22T20:55:17+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
     {
       "id": 43737,
@@ -163,6 +163,26 @@
       "published_at": "2026-12-21T05:00:00",
       "first_seen_at": "2026-12-22T12:15:12.170912",
       "sub_category_label": "模型评测"
+    },
+    {
+      "id": 43506,
+      "title": "Argus：小模型运行时监督守护工具调用 Agent",
+      "original_title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+      "summary": "论文提出 Argus，一个与框架无关的运行时控制平面：让大模型任务 Agent 与小型监督模型解耦，配合确定性规则层，对 plan、action、result 事件进行三道关卡校验，并利用历史追踪捕捉多步漂移。实验显示可将违规率降到 1% 以下，多步漂移检出率从 10.5% 提升到 89.5%；1B 监督模型微调后，balanced accuracy 从 30.09% 提升到 74.22%，误放行率从 87.91% 降到 5.58%。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 67.6,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "在工具调用类 Agent 上线的团队值得看：它把「语义判断交给小模型、硬性拦截交给规则」的两层思路做得比较完整，并配有消融实验和误放行率数据，可据此设计自己的运行时拦截层。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.30197",
+      "reader_url": "https://arxiv.org/pdf/2612.30197",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T05:00:00",
+      "first_seen_at": "2026-12-22T12:15:12.170912",
+      "sub_category_label": null
     }
   ]
 }
