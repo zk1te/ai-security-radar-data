@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:55:17+08:00",
+  "updated_at": "2026-12-22T21:25:21+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -125,26 +125,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 43708,
-      "title": "OpenHack 渗透测试 harness 登顶 GitHub 日榜，单日增星 1134",
-      "original_title": "GitHub Trending: openhackai/OpenHack gained 1134 stars today",
-      "summary": "开源项目 openhackai/OpenHack 自称「#1 开源渗透测试 harness」，以 TypeScript 编写，登上 GitHub Trending 日榜第一，单日新增约 1134 星，总星数达 4091。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 68.23,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "渗透测试 harness 突然爆红，说明自动化攻击面工具的需求很旺，值得先 clone 看它是否真的接入了 LLM Agent 编排。别被星数带节奏，目前只有一句口号、没有能力细节，建议读完代码再决定要不要进你的工具链。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-22&since=daily",
-      "reader_url": "https://github.com/openhackai/OpenHack?github_trending_date=2026-12-22&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-22T00:58:46.142322",
-      "first_seen_at": "2026-12-22T00:59:10.165531",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 43560,
       "title": "论文：预训练期学到的知识最难被遗忘",
       "original_title": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
@@ -183,6 +163,26 @@
       "published_at": "2026-12-21T05:00:00",
       "first_seen_at": "2026-12-22T12:15:12.170912",
       "sub_category_label": null
+    },
+    {
+      "id": 43593,
+      "title": "SWE-Carve：用调用图把编码Agent任务挖得更深",
+      "original_title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+      "summary": "论文提出 SWE-Carve：追踪调用图并运行测试，删除支撑函数来扩充已有基准与 RL 数据集，构建 64 题多文件基准 DeeperSWE；五个前沿模型 Pass@1 下降 17.2–32.8 分，并把 4,504 个种子扩成 20,433 个多难度实例。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 67.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做代码审计或漏洞挖掘 Agent 的团队该看：单函数修复类基准已饱和，这种「删支撑函数造深任务」的做法几乎零成本就能把难度和 RL 奖励方差拉回来，也顺手提醒你手里的评测集可能早就刷烂了。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.30583",
+      "reader_url": "https://arxiv.org/pdf/2612.30583",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T05:00:00",
+      "first_seen_at": "2026-12-22T12:15:12.170912",
+      "sub_category_label": "模型评测"
     }
   ]
 }
