@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:56:23+08:00",
+  "updated_at": "2026-12-23T06:56:30+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -45,26 +45,6 @@
       "sub_category_label": "模型评测"
     },
     {
-      "id": 43790,
-      "title": "阿里开源混合式 AI 代码审查工具，内置安全规则集",
-      "original_title": "GitHub Trending: alibaba/open-code-review gained 55 stars today",
-      "summary": "阿里巴巴开源 open-code-review，采用确定性流水线加 LLM Agent 的混合架构，支持行级评论与多语言安全规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic 接口。该项目今日 GitHub 新增 55 星，总星数约 5.97 万。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 71.41,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "想自建代码审计流水线的团队值得看一眼：确定性规则兜底、LLM 补语义，比纯 prompt 方案可控，且能直接替换现有 SAST 的后处理。别指望它自动挖逻辑漏洞，重点是安全规则覆盖率与误报控制。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-22&since=daily",
-      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-22&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-22T10:25:50.565723",
-      "first_seen_at": "2026-12-22T10:26:59.685116",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 43539,
       "title": "MINT：分布式训练中在线监控模型内部信号",
       "original_title": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
@@ -83,26 +63,6 @@
       "published_at": "2026-12-21T05:00:00",
       "first_seen_at": "2026-12-22T12:15:12.170912",
       "sub_category_label": "模型评测"
-    },
-    {
-      "id": 43794,
-      "title": "HexStrike AI MCP：让AI Agent自主调用150+安全工具",
-      "original_title": "GitHub Trending: 0x4m4/hexstrike-ai gained 0 stars today",
-      "summary": "GitHub 上的 HexStrike AI MCP Agents 是一个 MCP 服务器，把 Claude、GPT、Copilot 等模型接入 150 多款真实安全工具，用于自动化渗透测试、漏洞发现与漏洞赏金流程。项目现有约 1.63 万 star，本轮快照新增 584。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 68.95,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做自主渗透或漏洞挖掘 Agent 的团队值得一看：它已经把工具编排做成现成 MCP 接口，省去自建工具层。但要先想清楚授权边界和工具调用审计，别直接对生产目标开放。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/0x4m4/hexstrike-ai?github_trending_date=2026-12-22&since=weekly",
-      "reader_url": "https://github.com/0x4m4/hexstrike-ai?github_trending_date=2026-12-22&since=weekly",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-22T10:25:53.765623",
-      "first_seen_at": "2026-12-22T10:27:06.885028",
-      "sub_category_label": "安全Agent"
     },
     {
       "id": 43868,
@@ -183,6 +143,46 @@
       "published_at": "2026-12-21T05:00:00",
       "first_seen_at": "2026-12-22T12:15:12.170912",
       "sub_category_label": "模型评测"
+    },
+    {
+      "id": 43600,
+      "title": "社区对齐写作器让 X 社区笔记有用率提升近三成",
+      "original_title": "Community Alignment for AI Community Note Writing",
+      "summary": "论文提出 community-aligned writer（CA writer）：先学习历史社区评分，预测每位评阅者的评价，再聚合这些预测，用来引导 LLM 判断何时写、怎么写社区笔记；在 X 的 AI Note Writer API 上开展 45 天实测后，被公开显示为「Currently Rated Helpful」的笔记占比由 5.19% 提升到 6.73%（+29.7%），在 CA writer 与基线意见不一致的帖子上，CA 独家提交的笔记有用率达到 11.4%，而基线独家提交的笔记约为 2%。",
+      "primary_category": "AI Tech",
+      "sub_category": "safety_alignment",
+      "score_total": 65.95,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做内容治理与反信息污染的团队值得看：它用历史社区评分训练「何时出手」的判断，把公开展示率拉高近三成，说明选择性介入比多写更重要。多视角聚合的思路可迁移到自家审核/标注流水线。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.30715",
+      "reader_url": "https://arxiv.org/pdf/2612.30715",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T05:00:00",
+      "first_seen_at": "2026-12-22T12:15:12.170912",
+      "sub_category_label": null
+    },
+    {
+      "id": 43568,
+      "title": "无长度惩罚也能压缩CoT：多题共享预算的推理训练",
+      "original_title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+      "summary": "论文提出把多道题合并进同一提示并共享回答token预算，用PPO做RL后训练，让模型隐式学会按题目难度分配推理长度；在GSM8K-Quiz与Math-Quiz上token减少约35%-50%而准确率基本持平，单题评测仍有9%-10%的省token收益，代码已开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 65.45,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "想压缩CoT成本又不想调长度惩罚的人值得看：只要多道题共享token预算，就能迫使模型采用省token的推理策略，并且附带开源代码，可直接复现到自家评测流水线。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.29871",
+      "reader_url": "https://arxiv.org/pdf/2612.29871",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T05:00:00",
+      "first_seen_at": "2026-12-22T12:15:12.170912",
+      "sub_category_label": "LLM 架构"
     }
   ]
 }
