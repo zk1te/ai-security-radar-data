@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:33:45+08:00",
+  "updated_at": "2026-12-23T19:03:51+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -89,6 +89,26 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 44163,
+      "title": "Claude Code 远端 Skill 哈希门控与规则评测闭环",
+      "original_title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+      "summary": "Anthropic 在 Claude Code 中将 Skills over MCP（SEP-2640）转为正式版，引入三层按需加载、SHA-256 digest 校验重审与禁用远端 allowed-tools/hooks/! 执行的隔离线，并同步推出 /eval-builder，用真实历史 Bug PR 对 REVIEW.md 做召回率与噪音率回归评测。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 70.6,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "Agent 安全团队值得看 SEP-2640 的 digest 校验和「忽略 allowed-tools、hooks、内联 Shell」这条隔离线，它就是远端 Skill 供应链 Rug-Pull 的现成防线；常用 /code-review 的团队建议先拿历史 Bug PR 建小基线再改规则，重点防过拟合和额度消耗。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7720948298132504614",
+      "reader_url": "https://juejin.cn/post/7720948298132504614",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-20T13:39:32",
+      "first_seen_at": "2026-12-23T10:37:23.682057",
+      "sub_category_label": null
+    },
+    {
       "id": 44012,
       "title": "ClickGuard：动态检测 WebXR 点击操纵风险",
       "original_title": "ClickGuard: Dynamic Detection of Click Manipulation Risks in WebXR Applications",
@@ -167,26 +187,6 @@
       "published_at": "2026-12-22T05:00:00",
       "first_seen_at": "2026-12-23T09:03:23.469421",
       "sub_category_label": null
-    },
-    {
-      "id": 44013,
-      "title": "方法级缺陷预测：LLM清洗标签仍难实用",
-      "original_title": "Method-Level Bug Prediction: How Far Are We?",
-      "summary": "该论文在100个开源Java项目上重做了方法级缺陷预测（MLBP）的大规模评估：用LLM拆分混杂提交来清洗缺陷标签、用源码嵌入补充手工度量特征，并区分Inception与Evolution两种真实设定。结果清洗后MCC仅从0.13升到0.16，测试集最优MCC不超过0.224，嵌入特征甚至不如表格基线。",
-      "primary_category": "AI Tech",
-      "sub_category": "model_evaluation",
-      "score_total": 61.8,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做缺陷预测或代码审计排序的团队值得一看：100个Java项目上，即便用LLM清洗标签加代码嵌入，测试集MCC也只有0.2出头，别急着把MLBP塞进CI卡点。要落地先解决极端类不平衡和按项目自适应。",
-      "source_id": "arxiv-ai-security",
-      "canonical_url": "https://arxiv.org/abs/2612.31929",
-      "reader_url": "https://arxiv.org/pdf/2612.31929",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-22T05:00:00",
-      "first_seen_at": "2026-12-23T09:03:23.469421",
-      "sub_category_label": "模型评测"
     }
   ]
 }
