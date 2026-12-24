@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:07:23+08:00",
+  "updated_at": "2026-12-24T13:07:29+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -129,28 +129,24 @@
       "sub_category_label": null
     },
     {
-      "id": 44311,
-      "title": "Anthropic 开源安全扫描器 OSS Scanner 早期结果与进展",
-      "original_title": "HN Hot Discussion: OSS Scanner: Early results and updates",
-      "summary": "Anthropic 公布开源扫描工具 OSS Scanner 的早期结果与更新，Hacker News 围绕其开源漏洞发现效果展开讨论。该工具指向 AI 辅助的开源代码安全审计与漏洞发现。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 70.17,
+      "id": 44335,
+      "title": "Sandswap：用毫秒级 tinyVM 池支撑 AI Agent 沙箱",
+      "original_title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "summary": "论文提出计算与磁盘解耦的 tinyVM 池化架构：tinyVM 是无持久盘、仅保留 PID 1 Warden 的硬件隔离槽位，rootfs（SandFS）通过 virtio-fs 热插拔。温启动网关 P95 为 0.88-0.96ms，单 tinyVM 在理想节奏下每秒最多复用 183 次；六次沙箱调用的层开销为 8.2ms。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_security",
+      "score_total": 70.7,
       "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "Anthropic 亲自下场做开源漏洞扫描，关注其误报率、覆盖范围和披露流程。安全团队和开源维护者现在就该看它能否接入现有审计流水线。",
-      "source_id": "hn-ai-tech",
-      "canonical_url": "https://news.ycombinator.com/item?id=51025439&hn_hot_date=2026-12-24",
-      "reader_url": "https://news.ycombinator.com/item?id=51025439&hn_hot_date=2026-12-24",
+      "item_type": "paper",
+      "recommendation_reason": "自建 Agent 执行沙箱的团队该看：把 rootfs 做成 virtio-fs 热插拔，复用率能到每秒 50-100 次，比每次 resume 整个 microVM 快两个数量级。注意它讲的是延迟与隔离设计，没给跨租户逃逸的对抗测试。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.29884",
+      "reader_url": "https://arxiv.org/pdf/2612.29884",
       "image_url": null,
-      "author": {
-        "username": "dataking",
-        "name": "dataking",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-23T16:41:44",
-      "first_seen_at": "2026-12-24T00:32:21.614129",
-      "sub_category_label": "漏洞挖掘"
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-24T04:40:12.503975",
+      "sub_category_label": null
     }
   ]
 }
