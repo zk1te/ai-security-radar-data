@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:07:50+08:00",
+  "updated_at": "2026-12-24T20:38:01+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 6,
@@ -25,30 +25,6 @@
       "sub_category_label": null
     },
     {
-      "id": 44291,
-      "title": "HN 热议：ARTEX AI 自主渗透测试系统开源",
-      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
-      "summary": "Hacker News 上热度 218、评论 82 的讨论指向 GitHub 开源项目 ARTEX，定位为 AI 自主渗透测试系统。当前快照只有仓库链接与热度数据，尚无具体能力评测细节。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 76.23,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做自主渗透/漏洞挖掘 Agent 的人值得瞄一眼：ARTEX 以开源形式实现 AI 自主渗透测试，HN 200+ 热度说明社区关注度高。但快照缺少评测与复现数据，建议先拉代码看其 Agent 编排与工具链，别急着当生产工具用。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-24",
-      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-24",
-      "image_url": null,
-      "author": {
-        "username": "lobo_tuerto",
-        "name": "lobo_tuerto",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-11T00:31:36",
-      "first_seen_at": "2026-12-24T00:19:49.763067",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 44237,
       "title": "CK-Red：对语音Agent发起多轮口语红队攻击",
       "original_title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
@@ -67,26 +43,6 @@
       "published_at": "2026-12-23T05:00:00",
       "first_seen_at": "2026-12-24T09:04:39.766952",
       "sub_category_label": null
-    },
-    {
-      "id": 44279,
-      "title": "阿里开源 open-code-review：流水线加 LLM Agent 做代码审查",
-      "original_title": "GitHub Trending: alibaba/open-code-review gained 414 stars today",
-      "summary": "阿里开源 Go 编写的代码审查工具 open-code-review 登上 GitHub Trending，采用确定性流水线加 LLM Agent 的混合架构，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，兼容 OpenAI 与 Anthropic 接口；今日新增 414 星，总星数约 6 万。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 74.01,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "想给现有 SAST 加一层 LLM 复核的团队该看一眼：规则引擎保底、Agent 出带行号的评论，接入 OpenAI/Anthropic 即可跑，但需自行验证误报率和数据外发风险。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-24&since=daily",
-      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-24&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-24T00:13:20.269940",
-      "first_seen_at": "2026-12-24T00:13:53.790704",
-      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 43822,
@@ -127,6 +83,46 @@
       "published_at": "2026-12-24T00:00:00",
       "first_seen_at": "2026-12-24T04:40:12.503975",
       "sub_category_label": null
+    },
+    {
+      "id": 44258,
+      "title": "CIPS：用正误前缀对比改进 RLVR 信用分配",
+      "original_title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "summary": "论文提出正误前缀评分（CIPS）：以同一 rollout 组中由组内采样得到的、看似合理的错误答案的似然作为对照，衡量推理前缀是否真正推动正确答案的概率上升，从而替代组均值作为前缀级 baseline。在多种模型规模、两个模型家族和多个推理任务上，该方法稳定优于仅用结果奖励的训练和先前的密集信用分配方法，训练步时几乎不变，约 25% 的训练时间即可达到 Dr. GRPO 的最终性能，并已开源代码。",
+      "primary_category": "AI Tech",
+      "sub_category": "rlvr_training",
+      "score_total": 70.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "如果你们正在用 RLVR 训练安全 Agent 或漏洞推理模型，这个无需额外 rollout、无需奖励模型的 baseline 改动成本很低，可以立刻看下。它会改变 credit assignment 信号质量，值得先在小规模实验里对比组均值。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.36549",
+      "reader_url": "https://arxiv.org/pdf/2612.36549",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-23T05:00:00",
+      "first_seen_at": "2026-12-24T09:04:39.766952",
+      "sub_category_label": null
+    },
+    {
+      "id": 44327,
+      "title": "LiveGeneBench 发布：顶尖科研Agent端到端仅过53.8%",
+      "original_title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "summary": "论文提出 LiveGeneBench，把 2022—2026 年新发表的湿实验与临床发现转成前瞻性任务，在锁定 2022 年前数据的时间锁沙盒中，配合日期门控检索评测 Agent 的基因发现与变体机制推演。16 套前沿系统中表现最强的 GPT-6.3-Astra 端到端通过率也仅 53.8%，工具链显著提升机制保真度，但从原始数据证明机制、非编码变异推理、歧义下拒绝作答仍是共同瓶颈。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 69.65,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做自主Agent评测和安全Benchmark的人该看：时间锁沙盒加日期门控检索的防污染设计，可以直接照搬到 CyberGym 类安全题库上。它也提醒大家，端到端真实通过率只有五成出头，别被演示视频带偏预期。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.34691",
+      "reader_url": "https://arxiv.org/pdf/2612.34691",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-24T04:39:45.565829",
+      "sub_category_label": "模型评测"
     }
   ]
 }
