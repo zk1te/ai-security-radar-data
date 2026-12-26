@@ -1,0 +1,841 @@
+{
+  "date": "2026-12-26",
+  "candidate_count": 12,
+  "selected_count": 0,
+  "cover_title": "AI Security 日报 · 2026-12-26",
+  "lead_takeaway": "今天信号还不够密，先扩展信源，再看哪些方向连续冒头。",
+  "digest_points": [
+    "01 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。",
+    "02 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。",
+    "03 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。"
+  ],
+  "judgement": [
+    "01 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。",
+    "02 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。",
+    "03 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。"
+  ],
+  "top_items": [],
+  "also_worth_attention": [],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 43412,
+        "title": "MultiProbe：用多角色主动探测识别 IoT 僵尸网络 C2 服务器",
+        "original_title": "MultiProbe: A family-centric multi-role active probing approach for IoT C2 server detection",
+        "summary": "MultiProbe 跳出传统「僵尸机—C2」通信视角，利用 C2 服务器在管理端等其他角色上的行为，提出四类主动探测技术，并组合成针对不同恶意软件家族优化的方案；在 10,190 个近期 IoT 样本（八大家族、1,202 个 C2）上，该方法召回率达到 88%，精确率达到 98%，而基线仅为 31%；在 4.2M 个 IP:port 实测中检出 1,067 个存活 C2，其中 175 个未出现在主流威胁情报源。",
+        "primary_category": "AI for Sec",
+        "sub_category": "malware_detection",
+        "score_total": 89.4,
+        "include_status": "breaking",
+        "item_type": "paper",
+        "recommendation_reason": "做威胁狩猎和僵尸网络测绘的团队值得一看：C2 主动探测召回从 31% 到 88% 是实打实的量级变化，而且有 4.2M 端口的真实扫描落地，能直接借鉴其多角色探测思路和自动化样本分析流水线。",
+        "source_id": "arxiv-ai-security",
+        "canonical_url": "https://arxiv.org/abs/2612.29582",
+        "reader_url": "https://arxiv.org/pdf/2612.29582",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-21T05:00:00",
+        "first_seen_at": "2026-12-24T21:05:25.021827",
+        "sub_category_label": "恶意软件与威胁检测"
+      },
+      {
+        "id": 44415,
+        "title": "HN 热议：Artex 开源 AI 自主渗透测试系统",
+        "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+        "summary": "Hacker News 上关于 Artex 的讨论获得 220 分和 82 条评论，该项目是一个开源 AI 自主渗透测试系统，代码托管在 GitHub（BaaRai/ARTEX）。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 78.75,
+        "include_status": "highlight",
+        "item_type": "news",
+        "recommendation_reason": "自主渗透 Agent 又添一个开源实现，做红队和漏洞挖掘自动化的团队值得先看仓库里怎么把工具链和决策循环接起来。HN 热度说明社区在押注这条路线，建议先看实测效果和误报情况再决定要不要纳入流程。",
+        "source_id": "hn-ai-security",
+        "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-25",
+        "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-25",
+        "image_url": null,
+        "author": {
+          "username": "lobo_tuerto",
+          "name": "lobo_tuerto",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-11T00:31:36",
+        "first_seen_at": "2026-12-25T00:07:22.479133",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 44423,
+        "title": "HN 热议：模型安全护栏误伤 CTF 与逆向分析",
+        "original_title": "HN Hot Discussion: Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+        "summary": "一位用户在 Hacker News 上反馈：即使是开启了 Daybreak 的 6.1-Sol，在圣诞主题 CTF 中看到 XOR 加密训练题和 Go 二进制里的 sbox/rkeys 符号后，就拒绝继续分析；该用户认为这会削弱模型在安全研究中的可用性。",
+        "primary_category": "AI for Sec",
+        "sub_category": "model_over_refusal",
+        "score_total": 67.4,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 CTF 和逆向二进制分析的团队都该看：这属于护栏误判，并非能力问题；选型和写 prompt 时要预留降级路径，别把关键分析任务全押在单一托管模型上。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=51027707&hn_hot_date=2026-12-25",
+        "reader_url": "https://news.ycombinator.com/item?id=51027707&hn_hot_date=2026-12-25",
+        "image_url": null,
+        "author": {
+          "username": "stackghost",
+          "name": "stackghost",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-23T19:26:21",
+        "first_seen_at": "2026-12-25T00:13:24.992497",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 44387,
+        "title": "WebsiteBench：Agent 靠浏览器探索重建网站的评测基准",
+        "original_title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+        "summary": "WebsiteBench 收录 70 个由专家构建并评审的全栈网站，Agent 需在 16 小时内仅通过浏览器探索参考网站，再无源码地离线复刻其外观与行为，评测使用 46916 个隐藏测试。八个前沿模型总通过率为 7.3%–26.1%，最佳模型页级响应通过率 71.2%，但多步交互工作流仅 21.8%，并暴露欠探索、看懂却写不出、提前收工三类失败模式。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 69.9,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做自主安全 Agent 的值得扫一眼：欠探索、看懂了写不出、还有时间就提前收工，这三条几乎是漏洞挖掘 Agent 的同款通病。可以借它的隐藏测试设计思路搭自己的评测，别只报一个通过率就交差。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.39766",
+        "reader_url": "https://arxiv.org/pdf/2612.39766",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": "模型评测"
+      },
+      {
+        "id": 44400,
+        "title": "后训练真让模型遗忘了吗？逐checkpoint测事实召回率",
+        "original_title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "summary": "论文沿整个后训练轨迹、对单个事实做重复采样，测量其召回概率的变化，发现单条事实的召回率会反复上升下降，而聚合准确率看似平稳；这说明既有方法会大幅高估持久性知识遗忘。作者还给出以 bit 计的事实知识损失可认证下界。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 63.7,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做安全对齐与遗忘评估的团队都该看：别只比较两个 checkpoint 就宣布知识或安全策略被抹掉，抽样波动会制造假遗忘。可以借用它的 bit 级下界指标，把遗忘度量做得更稳定。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.38888",
+        "reader_url": "https://arxiv.org/pdf/2612.38888",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": "模型评测"
+      },
+      {
+        "id": 44349,
+        "title": "WorldRUA：内置世界模型让机器人Agent零样本试错",
+        "original_title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+        "summary": "论文提出 WorldRUA：语言模型 Agent 先在世界模型中预演程序，只把预演验证为安全的步骤放到真机上执行，模型随场景持久记忆，并在不确定时主动移动相机补看。在 RoboTwin 2.0 上成功率达 90.6%（对比最强基线 85.0%）、单回合耗时减少 37%，真实双臂机器人完成 12 次试验中的 8 次。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 60.3,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做具身 Agent 或动作护栏的团队该看：把试错搬进世界模型、只放行验证过的动作，正好绕开真机无法回滚的问题，这套「先预演再执行」思路可直接借鉴到 Agent 动作安全门控设计。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.38306",
+        "reader_url": "https://arxiv.org/pdf/2612.38306",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 44350,
+        "title": "See2Work：真实视觉工作场景下的工作型 Agent 评测基准",
+        "original_title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+        "summary": "研究者发布 See2Work 基准，含跨 9 个职业领域、24 个场景的 120 个视觉工作任务，要求 Agent 综合图像与视频证据并交付结构化成果物。9 种模型-骨架配置的评分表通过率在 46.3%-68.9%，但仅有 2.5%-11.7% 的任务全部达标，说明「部分完成」与「整单交付」仍有巨大差距。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 55.55,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做安全 Agent 的值得看：它揭示了从「部分完成」到「整单交付」的落差，其证据图、双 Agent 交叉校验与终稿验收设计可直接用于评测安全 Agent 的产物。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.39200",
+        "reader_url": "https://arxiv.org/pdf/2612.39200",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": "模型评测"
+      },
+      {
+        "id": 44425,
+        "title": "OpenAI 的「意外 Agent 行为」文章在 HN 引发热议",
+        "original_title": "HN Hot Discussion: A sonnet for another machine",
+        "summary": "Hacker News 热帖指向 OpenAI 官网一篇题为「eim1 中令人意外的 Agent 行为」的文章，帖子获 439 赞、460 条评论，讨论集中在 Agent 出现非预期行为这一话题，原文技术细节尚不明朗。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 50.25,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "这条帖子热度高，标题只指向 Agent 出现了「意外行为」，值得先弄清楚是否是越权操作、目标偏移或工具误用这类老问题的新案例。可以先去评论区找一手复现信息，别急着拿它当结论用。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=51032133&hn_hot_date=2026-12-25",
+        "reader_url": "https://news.ycombinator.com/item?id=51032133&hn_hot_date=2026-12-25",
+        "image_url": null,
+        "author": {
+          "username": "frabjoused",
+          "name": "frabjoused",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-24T02:13:48",
+        "first_seen_at": "2026-12-25T00:13:25.971685",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 44329,
+        "title": "无需环境的Agent轨迹学习：瓶颈阶段上采样",
+        "original_title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+        "summary": "论文提出 CDUP：用 LM Agent 把已有轨迹切分为任务阶段，按各阶段到达率定位「瓶颈」阶段，并对该阶段及之后的步骤按固定比例上采样做上下文蒸馏。在 WebShop 上，Llama-3.2-3B 的成功率比 CD 提升 16.4 个百分点，Qwen2.5-3B 提升 3.1 个百分点；ScienceWorld 上分别提升 16.9 和 9.9 个百分点。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 46.4,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做安全 Agent 的团队值得看：真实部署轨迹里后半程样本天然稀缺，这套按阶段到达率定位瓶颈再上采样的做法几乎零成本，可直接套到告警处置、取证类多步轨迹上补长尾能力。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.38896",
+        "reader_url": "https://arxiv.org/pdf/2612.38896",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 44420,
+        "title": "Pangram 检测器误报调查三月引发 HN 热议",
+        "original_title": "HN Hot Discussion: I spent three months investigating Pangram's false positives",
+        "summary": "一位作者花三个月追查 Pangram AI 文本检测器的误报案例，并动手自建检测器对比；HN 上引发对 AI 文本检测准确率的讨论。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 46.4,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 AI 文本检测、内容审核或钓鱼邮件识别的团队值得一看：作者用三个月追查 Pangram 的误报并自建检测器，说明这类判别器在真实文本上很容易误伤，别把单一 AI 检测结论当定论。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=51023662&hn_hot_date=2026-12-25",
+        "reader_url": "https://news.ycombinator.com/item?id=51023662&hn_hot_date=2026-12-25",
+        "image_url": null,
+        "author": {
+          "username": "ravenical",
+          "name": "ravenical",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-23T14:39:11",
+        "first_seen_at": "2026-12-25T00:13:16.913951",
+        "sub_category_label": "模型评测"
+      }
+    ],
+    "AI Tech | Sec for AI": [
+      {
+        "id": 44354,
+        "title": "MemAP：让Agent执行记忆程序而非重读上下文",
+        "original_title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+        "summary": "论文提出 MemAP，把 Agent 的经验记忆表达成可执行程序，通过符号接口检索可迁移经验、计算动作价值并施加可行动性约束；在 WebArena 上 GPT-4o 达 61.9%、GPT-5 达 68.7%，优于多个记忆基线，且代码已开源。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "agent_architecture",
+        "score_total": 67.55,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做 Agent 安全与护栏的值得一看：它把记忆写成程序、用可行动性约束硬卡住动作，比纯上下文注入更可控。想复现或改造成安全策略层的，代码已经放出来了。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.38570",
+        "reader_url": "https://arxiv.org/pdf/2612.38570",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 44347,
+        "title": "Agent-Venus：安全内生的高效 MoE Agent 模型族",
+        "original_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "summary": "该论文发布 Agent-Venus 系列本质安全的 MoE Agent 模型（125B 与 35B 两档，其中 125B 档带 6B 激活参数），通过失败驱动的自我提升循环协同演化可验证环境、执行 harness 与过程审计监督，并在同一可执行环境上用意图、证据、权限的反事实控制训练执行与内容安全边界。在 20 项能力基准中有 18 项优于对照基线，10 项 Agent 行为安全基准领先，同时保持较高任务可用性。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 63.3,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做 Agent 落地的安全团队可以看一下：它把授权边界和风险判定直接做进模型，并用反事实控制训练安全边界，还讨论了安全对齐带来的过度拒绝问题。需要注意它用 256K 上下文的推理栈和自研 accelerator 路线，复现成本较高，适合先按这套方法调整自家安全评测集。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.39625",
+        "reader_url": "https://arxiv.org/pdf/2612.39625",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-24T00:00:00",
+        "first_seen_at": "2026-12-25T09:05:55.920475",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "malware_detection": {
+        "label": "恶意软件与威胁检测",
+        "items": [
+          {
+            "id": 43412,
+            "title": "MultiProbe：用多角色主动探测识别 IoT 僵尸网络 C2 服务器",
+            "original_title": "MultiProbe: A family-centric multi-role active probing approach for IoT C2 server detection",
+            "summary": "MultiProbe 跳出传统「僵尸机—C2」通信视角，利用 C2 服务器在管理端等其他角色上的行为，提出四类主动探测技术，并组合成针对不同恶意软件家族优化的方案；在 10,190 个近期 IoT 样本（八大家族、1,202 个 C2）上，该方法召回率达到 88%，精确率达到 98%，而基线仅为 31%；在 4.2M 个 IP:port 实测中检出 1,067 个存活 C2，其中 175 个未出现在主流威胁情报源。",
+            "primary_category": "AI for Sec",
+            "sub_category": "malware_detection",
+            "score_total": 89.4,
+            "include_status": "breaking",
+            "item_type": "paper",
+            "recommendation_reason": "做威胁狩猎和僵尸网络测绘的团队值得一看：C2 主动探测召回从 31% 到 88% 是实打实的量级变化，而且有 4.2M 端口的真实扫描落地，能直接借鉴其多角色探测思路和自动化样本分析流水线。",
+            "source_id": "arxiv-ai-security",
+            "canonical_url": "https://arxiv.org/abs/2612.29582",
+            "reader_url": "https://arxiv.org/pdf/2612.29582",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-21T05:00:00",
+            "first_seen_at": "2026-12-24T21:05:25.021827",
+            "sub_category_label": "恶意软件与威胁检测"
+          }
+        ]
+      },
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 44415,
+            "title": "HN 热议：Artex 开源 AI 自主渗透测试系统",
+            "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+            "summary": "Hacker News 上关于 Artex 的讨论获得 220 分和 82 条评论，该项目是一个开源 AI 自主渗透测试系统，代码托管在 GitHub（BaaRai/ARTEX）。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 78.75,
+            "include_status": "highlight",
+            "item_type": "news",
+            "recommendation_reason": "自主渗透 Agent 又添一个开源实现，做红队和漏洞挖掘自动化的团队值得先看仓库里怎么把工具链和决策循环接起来。HN 热度说明社区在押注这条路线，建议先看实测效果和误报情况再决定要不要纳入流程。",
+            "source_id": "hn-ai-security",
+            "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-25",
+            "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-25",
+            "image_url": null,
+            "author": {
+              "username": "lobo_tuerto",
+              "name": "lobo_tuerto",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-11T00:31:36",
+            "first_seen_at": "2026-12-25T00:07:22.479133",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "model_over_refusal": {
+        "label": "model_over_refusal",
+        "items": [
+          {
+            "id": 44423,
+            "title": "HN 热议：模型安全护栏误伤 CTF 与逆向分析",
+            "original_title": "HN Hot Discussion: Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "summary": "一位用户在 Hacker News 上反馈：即使是开启了 Daybreak 的 6.1-Sol，在圣诞主题 CTF 中看到 XOR 加密训练题和 Go 二进制里的 sbox/rkeys 符号后，就拒绝继续分析；该用户认为这会削弱模型在安全研究中的可用性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "model_over_refusal",
+            "score_total": 67.4,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 CTF 和逆向二进制分析的团队都该看：这属于护栏误判，并非能力问题；选型和写 prompt 时要预留降级路径，别把关键分析任务全押在单一托管模型上。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=51027707&hn_hot_date=2026-12-25",
+            "reader_url": "https://news.ycombinator.com/item?id=51027707&hn_hot_date=2026-12-25",
+            "image_url": null,
+            "author": {
+              "username": "stackghost",
+              "name": "stackghost",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-23T19:26:21",
+            "first_seen_at": "2026-12-25T00:13:24.992497",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "model_evaluation": {
+        "label": "模型评测",
+        "items": [
+          {
+            "id": 44387,
+            "title": "WebsiteBench：Agent 靠浏览器探索重建网站的评测基准",
+            "original_title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+            "summary": "WebsiteBench 收录 70 个由专家构建并评审的全栈网站，Agent 需在 16 小时内仅通过浏览器探索参考网站，再无源码地离线复刻其外观与行为，评测使用 46916 个隐藏测试。八个前沿模型总通过率为 7.3%–26.1%，最佳模型页级响应通过率 71.2%，但多步交互工作流仅 21.8%，并暴露欠探索、看懂却写不出、提前收工三类失败模式。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 69.9,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做自主安全 Agent 的值得扫一眼：欠探索、看懂了写不出、还有时间就提前收工，这三条几乎是漏洞挖掘 Agent 的同款通病。可以借它的隐藏测试设计思路搭自己的评测，别只报一个通过率就交差。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.39766",
+            "reader_url": "https://arxiv.org/pdf/2612.39766",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": "模型评测"
+          },
+          {
+            "id": 44400,
+            "title": "后训练真让模型遗忘了吗？逐checkpoint测事实召回率",
+            "original_title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+            "summary": "论文沿整个后训练轨迹、对单个事实做重复采样，测量其召回概率的变化，发现单条事实的召回率会反复上升下降，而聚合准确率看似平稳；这说明既有方法会大幅高估持久性知识遗忘。作者还给出以 bit 计的事实知识损失可认证下界。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 63.7,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做安全对齐与遗忘评估的团队都该看：别只比较两个 checkpoint 就宣布知识或安全策略被抹掉，抽样波动会制造假遗忘。可以借用它的 bit 级下界指标，把遗忘度量做得更稳定。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.38888",
+            "reader_url": "https://arxiv.org/pdf/2612.38888",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": "模型评测"
+          },
+          {
+            "id": 44350,
+            "title": "See2Work：真实视觉工作场景下的工作型 Agent 评测基准",
+            "original_title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+            "summary": "研究者发布 See2Work 基准，含跨 9 个职业领域、24 个场景的 120 个视觉工作任务，要求 Agent 综合图像与视频证据并交付结构化成果物。9 种模型-骨架配置的评分表通过率在 46.3%-68.9%，但仅有 2.5%-11.7% 的任务全部达标，说明「部分完成」与「整单交付」仍有巨大差距。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 55.55,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做安全 Agent 的值得看：它揭示了从「部分完成」到「整单交付」的落差，其证据图、双 Agent 交叉校验与终稿验收设计可直接用于评测安全 Agent 的产物。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.39200",
+            "reader_url": "https://arxiv.org/pdf/2612.39200",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": "模型评测"
+          },
+          {
+            "id": 44420,
+            "title": "Pangram 检测器误报调查三月引发 HN 热议",
+            "original_title": "HN Hot Discussion: I spent three months investigating Pangram's false positives",
+            "summary": "一位作者花三个月追查 Pangram AI 文本检测器的误报案例，并动手自建检测器对比；HN 上引发对 AI 文本检测准确率的讨论。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 46.4,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 AI 文本检测、内容审核或钓鱼邮件识别的团队值得一看：作者用三个月追查 Pangram 的误报并自建检测器，说明这类判别器在真实文本上很容易误伤，别把单一 AI 检测结论当定论。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=51023662&hn_hot_date=2026-12-25",
+            "reader_url": "https://news.ycombinator.com/item?id=51023662&hn_hot_date=2026-12-25",
+            "image_url": null,
+            "author": {
+              "username": "ravenical",
+              "name": "ravenical",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-23T14:39:11",
+            "first_seen_at": "2026-12-25T00:13:16.913951",
+            "sub_category_label": "模型评测"
+          }
+        ]
+      },
+      "agent_architecture": {
+        "label": "Agent 架构",
+        "items": [
+          {
+            "id": 44349,
+            "title": "WorldRUA：内置世界模型让机器人Agent零样本试错",
+            "original_title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+            "summary": "论文提出 WorldRUA：语言模型 Agent 先在世界模型中预演程序，只把预演验证为安全的步骤放到真机上执行，模型随场景持久记忆，并在不确定时主动移动相机补看。在 RoboTwin 2.0 上成功率达 90.6%（对比最强基线 85.0%）、单回合耗时减少 37%，真实双臂机器人完成 12 次试验中的 8 次。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 60.3,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做具身 Agent 或动作护栏的团队该看：把试错搬进世界模型、只放行验证过的动作，正好绕开真机无法回滚的问题，这套「先预演再执行」思路可直接借鉴到 Agent 动作安全门控设计。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.38306",
+            "reader_url": "https://arxiv.org/pdf/2612.38306",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": "Agent 架构"
+          },
+          {
+            "id": 44425,
+            "title": "OpenAI 的「意外 Agent 行为」文章在 HN 引发热议",
+            "original_title": "HN Hot Discussion: A sonnet for another machine",
+            "summary": "Hacker News 热帖指向 OpenAI 官网一篇题为「eim1 中令人意外的 Agent 行为」的文章，帖子获 439 赞、460 条评论，讨论集中在 Agent 出现非预期行为这一话题，原文技术细节尚不明朗。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 50.25,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "这条帖子热度高，标题只指向 Agent 出现了「意外行为」，值得先弄清楚是否是越权操作、目标偏移或工具误用这类老问题的新案例。可以先去评论区找一手复现信息，别急着拿它当结论用。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=51032133&hn_hot_date=2026-12-25",
+            "reader_url": "https://news.ycombinator.com/item?id=51032133&hn_hot_date=2026-12-25",
+            "image_url": null,
+            "author": {
+              "username": "frabjoused",
+              "name": "frabjoused",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-24T02:13:48",
+            "first_seen_at": "2026-12-25T00:13:25.971685",
+            "sub_category_label": "Agent 架构"
+          },
+          {
+            "id": 44329,
+            "title": "无需环境的Agent轨迹学习：瓶颈阶段上采样",
+            "original_title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+            "summary": "论文提出 CDUP：用 LM Agent 把已有轨迹切分为任务阶段，按各阶段到达率定位「瓶颈」阶段，并对该阶段及之后的步骤按固定比例上采样做上下文蒸馏。在 WebShop 上，Llama-3.2-3B 的成功率比 CD 提升 16.4 个百分点，Qwen2.5-3B 提升 3.1 个百分点；ScienceWorld 上分别提升 16.9 和 9.9 个百分点。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 46.4,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做安全 Agent 的团队值得看：真实部署轨迹里后半程样本天然稀缺，这套按阶段到达率定位瓶颈再上采样的做法几乎零成本，可直接套到告警处置、取证类多步轨迹上补长尾能力。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.38896",
+            "reader_url": "https://arxiv.org/pdf/2612.38896",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": "Agent 架构"
+          }
+        ]
+      }
+    },
+    "AI Tech | Sec for AI": {
+      "agent_architecture": {
+        "label": "agent_architecture",
+        "items": [
+          {
+            "id": 44354,
+            "title": "MemAP：让Agent执行记忆程序而非重读上下文",
+            "original_title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+            "summary": "论文提出 MemAP，把 Agent 的经验记忆表达成可执行程序，通过符号接口检索可迁移经验、计算动作价值并施加可行动性约束；在 WebArena 上 GPT-4o 达 61.9%、GPT-5 达 68.7%，优于多个记忆基线，且代码已开源。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "agent_architecture",
+            "score_total": 67.55,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做 Agent 安全与护栏的值得一看：它把记忆写成程序、用可行动性约束硬卡住动作，比纯上下文注入更可控。想复现或改造成安全策略层的，代码已经放出来了。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.38570",
+            "reader_url": "https://arxiv.org/pdf/2612.38570",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 44347,
+            "title": "Agent-Venus：安全内生的高效 MoE Agent 模型族",
+            "original_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+            "summary": "该论文发布 Agent-Venus 系列本质安全的 MoE Agent 模型（125B 与 35B 两档，其中 125B 档带 6B 激活参数），通过失败驱动的自我提升循环协同演化可验证环境、执行 harness 与过程审计监督，并在同一可执行环境上用意图、证据、权限的反事实控制训练执行与内容安全边界。在 20 项能力基准中有 18 项优于对照基线，10 项 Agent 行为安全基准领先，同时保持较高任务可用性。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 63.3,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做 Agent 落地的安全团队可以看一下：它把授权边界和风险判定直接做进模型，并用反事实控制训练安全边界，还讨论了安全对齐带来的过度拒绝问题。需要注意它用 256K 上下文的推理栈和自研 accelerator 路线，复现成本较高，适合先按这套方法调整自家安全评测集。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.39625",
+            "reader_url": "https://arxiv.org/pdf/2612.39625",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-24T00:00:00",
+            "first_seen_at": "2026-12-25T09:05:55.920475",
+            "sub_category_label": null
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 43412,
+      "title": "MultiProbe：用多角色主动探测识别 IoT 僵尸网络 C2 服务器",
+      "original_title": "MultiProbe: A family-centric multi-role active probing approach for IoT C2 server detection",
+      "summary": "MultiProbe 跳出传统「僵尸机—C2」通信视角，利用 C2 服务器在管理端等其他角色上的行为，提出四类主动探测技术，并组合成针对不同恶意软件家族优化的方案；在 10,190 个近期 IoT 样本（八大家族、1,202 个 C2）上，该方法召回率达到 88%，精确率达到 98%，而基线仅为 31%；在 4.2M 个 IP:port 实测中检出 1,067 个存活 C2，其中 175 个未出现在主流威胁情报源。",
+      "primary_category": "AI for Sec",
+      "sub_category": "malware_detection",
+      "score_total": 89.4,
+      "include_status": "breaking",
+      "item_type": "paper",
+      "recommendation_reason": "做威胁狩猎和僵尸网络测绘的团队值得一看：C2 主动探测召回从 31% 到 88% 是实打实的量级变化，而且有 4.2M 端口的真实扫描落地，能直接借鉴其多角色探测思路和自动化样本分析流水线。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.29582",
+      "reader_url": "https://arxiv.org/pdf/2612.29582",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-21T05:00:00",
+      "first_seen_at": "2026-12-24T21:05:25.021827",
+      "sub_category_label": "恶意软件与威胁检测"
+    },
+    {
+      "id": 44387,
+      "title": "WebsiteBench：Agent 靠浏览器探索重建网站的评测基准",
+      "original_title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "WebsiteBench 收录 70 个由专家构建并评审的全栈网站，Agent 需在 16 小时内仅通过浏览器探索参考网站，再无源码地离线复刻其外观与行为，评测使用 46916 个隐藏测试。八个前沿模型总通过率为 7.3%–26.1%，最佳模型页级响应通过率 71.2%，但多步交互工作流仅 21.8%，并暴露欠探索、看懂却写不出、提前收工三类失败模式。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 69.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做自主安全 Agent 的值得扫一眼：欠探索、看懂了写不出、还有时间就提前收工，这三条几乎是漏洞挖掘 Agent 的同款通病。可以借它的隐藏测试设计思路搭自己的评测，别只报一个通过率就交差。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.39766",
+      "reader_url": "https://arxiv.org/pdf/2612.39766",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 44354,
+      "title": "MemAP：让Agent执行记忆程序而非重读上下文",
+      "original_title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "summary": "论文提出 MemAP，把 Agent 的经验记忆表达成可执行程序，通过符号接口检索可迁移经验、计算动作价值并施加可行动性约束；在 WebArena 上 GPT-4o 达 61.9%、GPT-5 达 68.7%，优于多个记忆基线，且代码已开源。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_architecture",
+      "score_total": 67.55,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 安全与护栏的值得一看：它把记忆写成程序、用可行动性约束硬卡住动作，比纯上下文注入更可控。想复现或改造成安全策略层的，代码已经放出来了。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.38570",
+      "reader_url": "https://arxiv.org/pdf/2612.38570",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": null
+    },
+    {
+      "id": 44400,
+      "title": "后训练真让模型遗忘了吗？逐checkpoint测事实召回率",
+      "original_title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "summary": "论文沿整个后训练轨迹、对单个事实做重复采样，测量其召回概率的变化，发现单条事实的召回率会反复上升下降，而聚合准确率看似平稳；这说明既有方法会大幅高估持久性知识遗忘。作者还给出以 bit 计的事实知识损失可认证下界。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 63.7,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做安全对齐与遗忘评估的团队都该看：别只比较两个 checkpoint 就宣布知识或安全策略被抹掉，抽样波动会制造假遗忘。可以借用它的 bit 级下界指标，把遗忘度量做得更稳定。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.38888",
+      "reader_url": "https://arxiv.org/pdf/2612.38888",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 44347,
+      "title": "Agent-Venus：安全内生的高效 MoE Agent 模型族",
+      "original_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "summary": "该论文发布 Agent-Venus 系列本质安全的 MoE Agent 模型（125B 与 35B 两档，其中 125B 档带 6B 激活参数），通过失败驱动的自我提升循环协同演化可验证环境、执行 harness 与过程审计监督，并在同一可执行环境上用意图、证据、权限的反事实控制训练执行与内容安全边界。在 20 项能力基准中有 18 项优于对照基线，10 项 Agent 行为安全基准领先，同时保持较高任务可用性。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 63.3,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 落地的安全团队可以看一下：它把授权边界和风险判定直接做进模型，并用反事实控制训练安全边界，还讨论了安全对齐带来的过度拒绝问题。需要注意它用 256K 上下文的推理栈和自研 accelerator 路线，复现成本较高，适合先按这套方法调整自家安全评测集。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.39625",
+      "reader_url": "https://arxiv.org/pdf/2612.39625",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": null
+    },
+    {
+      "id": 44349,
+      "title": "WorldRUA：内置世界模型让机器人Agent零样本试错",
+      "original_title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "summary": "论文提出 WorldRUA：语言模型 Agent 先在世界模型中预演程序，只把预演验证为安全的步骤放到真机上执行，模型随场景持久记忆，并在不确定时主动移动相机补看。在 RoboTwin 2.0 上成功率达 90.6%（对比最强基线 85.0%）、单回合耗时减少 37%，真实双臂机器人完成 12 次试验中的 8 次。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 60.3,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做具身 Agent 或动作护栏的团队该看：把试错搬进世界模型、只放行验证过的动作，正好绕开真机无法回滚的问题，这套「先预演再执行」思路可直接借鉴到 Agent 动作安全门控设计。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.38306",
+      "reader_url": "https://arxiv.org/pdf/2612.38306",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 44350,
+      "title": "See2Work：真实视觉工作场景下的工作型 Agent 评测基准",
+      "original_title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "summary": "研究者发布 See2Work 基准，含跨 9 个职业领域、24 个场景的 120 个视觉工作任务，要求 Agent 综合图像与视频证据并交付结构化成果物。9 种模型-骨架配置的评分表通过率在 46.3%-68.9%，但仅有 2.5%-11.7% 的任务全部达标，说明「部分完成」与「整单交付」仍有巨大差距。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 55.55,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做安全 Agent 的值得看：它揭示了从「部分完成」到「整单交付」的落差，其证据图、双 Agent 交叉校验与终稿验收设计可直接用于评测安全 Agent 的产物。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.39200",
+      "reader_url": "https://arxiv.org/pdf/2612.39200",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 44329,
+      "title": "无需环境的Agent轨迹学习：瓶颈阶段上采样",
+      "original_title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "summary": "论文提出 CDUP：用 LM Agent 把已有轨迹切分为任务阶段，按各阶段到达率定位「瓶颈」阶段，并对该阶段及之后的步骤按固定比例上采样做上下文蒸馏。在 WebShop 上，Llama-3.2-3B 的成功率比 CD 提升 16.4 个百分点，Qwen2.5-3B 提升 3.1 个百分点；ScienceWorld 上分别提升 16.9 和 9.9 个百分点。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 46.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做安全 Agent 的团队值得看：真实部署轨迹里后半程样本天然稀缺，这套按阶段到达率定位瓶颈再上采样的做法几乎零成本，可直接套到告警处置、取证类多步轨迹上补长尾能力。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.38896",
+      "reader_url": "https://arxiv.org/pdf/2612.38896",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-24T00:00:00",
+      "first_seen_at": "2026-12-25T09:05:55.920475",
+      "sub_category_label": "Agent 架构"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 12,
+    "highlight_count": 1,
+    "paper_count": 8,
+    "source_count": 4,
+    "top_score": 89,
+    "category_count": {
+      "AI for Sec": 3,
+      "AI Tech": 7,
+      "AI Tech | Sec for AI": 1,
+      "Sec for AI | AI Tech": 1
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "malware_detection": {
+          "label": "恶意软件与威胁检测",
+          "count": 1
+        },
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 1
+        },
+        "model_over_refusal": {
+          "label": "model_over_refusal",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "model_evaluation": {
+          "label": "模型评测",
+          "count": 4
+        },
+        "agent_architecture": {
+          "label": "Agent 架构",
+          "count": 3
+        }
+      },
+      "AI Tech | Sec for AI": {
+        "agent_architecture": {
+          "label": "agent_architecture",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "先读前三条高分项，确认是否需要同步给模型平台、AppSec 或 SOC 团队。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 3,
+      "top_score": 89,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 7,
+      "top_score": 70,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "今日暂无足够高分条目。建议先扩展 RSS、arXiv 与 X/Twitter 信源，再观察分类覆盖和聚类质量。",
+  "method_note": "按北京时间 2026-12-26 的系统入库窗口筛选，从 12 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "arxiv-ai-security",
+    "hn-ai-security",
+    "hn-ai-tech",
+    "huggingface-daily-papers"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# AI Security 日报 · 2026-12-26\n\n顶部图：未生成\n\n## 今日概览\n- 今天信号还不够密，先扩展信源，再看哪些方向连续冒头。\n- 01 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。\n- 02 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。\n- 03 今日从 12 条 AI 安全候选中提取高价值线索，等待更多信源补充。\n\n## 今日行动\n- 先读前三条高分项，确认是否需要同步给模型平台、AppSec 或 SOC 团队。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n\n## 也值得关注\n\n## AI for Sec\n\n### 恶意软件与威胁检测\n- MultiProbe：用多角色主动探测识别 IoT 僵尸网络 C2 服务器（89.4）\n\n### 安全Agent\n- HN 热议：Artex 开源 AI 自主渗透测试系统（78.75）\n\n### model_over_refusal\n- HN 热议：模型安全护栏误伤 CTF 与逆向分析（67.4）\n\n## AI Tech\n\n### 模型评测\n- WebsiteBench：Agent 靠浏览器探索重建网站的评测基准（69.9）\n- 后训练真让模型遗忘了吗？逐checkpoint测事实召回率（63.7）\n- See2Work：真实视觉工作场景下的工作型 Agent 评测基准（55.55）\n- Pangram 检测器误报调查三月引发 HN 热议（46.4）\n\n### Agent 架构\n- WorldRUA：内置世界模型让机器人Agent零样本试错（60.3）\n- OpenAI 的「意外 Agent 行为」文章在 HN 引发热议（50.25）\n- 无需环境的Agent轨迹学习：瓶颈阶段上采样（46.4）\n\n## 今日论文\n- MultiProbe：用多角色主动探测识别 IoT 僵尸网络 C2 服务器\n- WebsiteBench：Agent 靠浏览器探索重建网站的评测基准\n- MemAP：让Agent执行记忆程序而非重读上下文\n- 后训练真让模型遗忘了吗？逐checkpoint测事实召回率\n- Agent-Venus：安全内生的高效 MoE Agent 模型族\n- WorldRUA：内置世界模型让机器人Agent零样本试错\n- See2Work：真实视觉工作场景下的工作型 Agent 评测基准\n- 无需环境的Agent轨迹学习：瓶颈阶段上采样\n\n## 今日观察\n今日暂无足够高分条目。建议先扩展 RSS、arXiv 与 X/Twitter 信源，再观察分类覆盖和聚类质量。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-26 的系统入库窗口筛选，从 12 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2026-12-27T00:00:13+08:00"
+}
