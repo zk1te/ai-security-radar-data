@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T11:00:47+08:00",
+  "updated_at": "2026-12-29T11:30:51+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 8,
+  "item_count": 10,
   "items": [
     {
       "id": 44529,
@@ -79,6 +79,31 @@
       "sub_category_label": "漏洞挖掘"
     },
     {
+      "id": 44792,
+      "title": "AI Agent 流水线审计 Linux USB 驱动并负责任披露漏洞",
+      "original_title": "AI agents pipeline to review part of the Linux kernel’s USB drivers, find vulnerabilities and disclose them responsibly (@0xabe_io)  Part 1: https://t.co/MEYAYNJbTm Part 2: https:/",
+      "summary": "有研究者用 AI Agent 流水线审查 Linux 内核 USB 驱动子集，自动挖出漏洞并按负责任披露流程上报，长帖分三部分给出过程细节。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 78.18,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "用 Agent 在内核这种真实大代码库上跑通挖掘和披露，比玩 CTF 更能说明工程可行性。做漏洞挖掘 Agent 的团队该看它的误报控制、验证环节和披露流程。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2136372294981222653",
+      "reader_url": "https://x.com/0xor0ne/status/2136372294981222653",
+      "image_url": "https://pbs.twimg.com/media/HaXrR_VXQAAAOqI.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-25T08:03:41",
+      "first_seen_at": "2026-12-29T03:19:38.609414",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 44450,
       "title": "Artex：开源 AI 自主渗透测试系统登上 HN 热榜",
       "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
@@ -151,6 +176,51 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 44708,
+      "title": "Harness 工程：LLM 漏洞研究的脚手架实践",
+      "original_title": "Harness Engineering For Vulnerability Research (Graham Helton and Ryan Basden)  https://t.co/QXK36iAKQe  #infosec #llm",
+      "summary": "Graham Helton 与 Ryan Basden 分享了把「Harness 工程」用于 LLM 漏洞研究的方法论，讨论如何为模型搭建工具链与执行脚手架，让自动化漏洞挖掘更可控、可复现。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 72.09,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 LLM 漏洞挖掘的团队该看：效果上限往往取决于外壳工程而非模型本身。推文只给了链接，先去拿 slides 或视频，重点看它的 harness 结构与评测方式。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2136009810122350676",
+      "reader_url": "https://x.com/0xor0ne/status/2136009810122350676",
+      "image_url": null,
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-24T08:03:18",
+      "first_seen_at": "2026-12-29T03:01:06.550926",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 44752,
+      "title": "阿里开源混合架构代码审查工具登上GitHub热榜",
+      "original_title": "GitHub Trending: alibaba/open-code-review gained 444 stars today",
+      "summary": "阿里开源仓库 open-code-review 登上 GitHub Trending，日增 444 星、累计约 6 万星。该项目将确定性流水线与 LLM Agent 结合的代码审查工具，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，输出行级评论，并兼容 OpenAI 与 Anthropic 接口。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 71.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做代码审计和 SAST 落地的团队值得看一眼：规则流水线加 LLM Agent 的混合设计就是为了降低误报，还支持 OpenAI/Anthropic 双接口。建议拿内部 Go/Java 仓库跑一轮，看行级评论准确率和规则覆盖，再决定是否替换现有流程。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-25&since=daily",
+      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-25&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-25T00:50:35.321885",
+      "first_seen_at": "2026-12-29T03:13:35.166133",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 44686,
       "title": "Perplexity 上线密码学 Agent 做后量子迁移审计",
       "original_title": "Perplexity Teammates can now audit your stack for post-quantum readiness.  The Cryptography Engineer maps public-key cryptography across GitHub, Wiz, and Cloudflare, rates each use",
@@ -174,31 +244,6 @@
       "published_at": "2026-12-23T20:59:02",
       "first_seen_at": "2026-12-29T03:00:22.885203",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 44444,
-      "title": "Google 推汇编验证框架 Kraken，应对 AI 加速漏洞发现",
-      "original_title": "LLMs are simultaneously accelerating code creation and vulnerability discovery. Can formal verification and LLMs themselves help us keep pace? Our post discusses the challenges of ",
-      "summary": "谷歌发布文章，讨论 LLM 同时加速代码生成与漏洞发现的挑战，并介绍其汇编级形式化验证框架 Kraken；文章探讨如何用形式化验证结合 LLM 的方式赶上漏洞发现的速度。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 69.26,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做漏洞挖掘和二进制审计的都该看：Kraken 把形式化验证下沉到汇编层，是少数能对冲 LLM 加速挖洞的防御手段。重点看它的可落地范围、成本和是否开源，别当成概念宣传带过。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/GoogleVRP/status/2132883385492045865",
-      "reader_url": "https://x.com/GoogleVRP/status/2132883385492045865",
-      "image_url": null,
-      "author": {
-        "username": "GoogleVRP",
-        "name": "Google VRP (Google Bug Hunters)",
-        "avatar_url": null,
-        "followers_count": 42615
-      },
-      "published_at": "2026-12-15T17:00:00",
-      "first_seen_at": "2026-12-29T02:03:17.510449",
-      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
