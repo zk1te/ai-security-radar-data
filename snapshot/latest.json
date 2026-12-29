@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:00:56+08:00",
+  "updated_at": "2026-12-29T12:30:59+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -196,6 +196,26 @@
       "sub_category_label": "安全Agent"
     },
     {
+      "id": 45028,
+      "title": "阿里开源代码审查工具 open-code-review 冲上热榜",
+      "original_title": "GitHub Trending: alibaba/open-code-review gained 433 stars today",
+      "summary": "阿里开源混合架构代码审查工具 alibaba/open-code-review：用确定性流水线配合 LLM Agent，给出行级精确评论，内置含 NPE、线程安全、XSS、SQL 注入的多语言规则集，兼容 OpenAI 与 Anthropic 接口。单日新增 433 星，累计约 6.19 万星。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 75.46,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "想了解 LLM 代码审计如何与确定性静态分析配合，这个仓库值得仔细研究：规则负责确定性检查，Agent 补充上下文，并给出行级定位。安全团队可直接拿去对标内部代码审计流水线。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-27&since=daily",
+      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-27&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-27T00:07:28.672802",
+      "first_seen_at": "2026-12-29T04:10:02.039835",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 44708,
       "title": "Harness 工程：LLM 漏洞研究的脚手架实践",
       "original_title": "Harness Engineering For Vulnerability Research (Graham Helton and Ryan Basden)  https://t.co/QXK36iAKQe  #infosec #llm",
@@ -218,26 +238,6 @@
       },
       "published_at": "2026-12-24T08:03:18",
       "first_seen_at": "2026-12-29T03:01:06.550926",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 44752,
-      "title": "阿里开源混合架构代码审查工具登上GitHub热榜",
-      "original_title": "GitHub Trending: alibaba/open-code-review gained 444 stars today",
-      "summary": "阿里开源仓库 open-code-review 登上 GitHub Trending，日增 444 星、累计约 6 万星。该项目将确定性流水线与 LLM Agent 结合的代码审查工具，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，输出行级评论，并兼容 OpenAI 与 Anthropic 接口。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 71.75,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做代码审计和 SAST 落地的团队值得看一眼：规则流水线加 LLM Agent 的混合设计就是为了降低误报，还支持 OpenAI/Anthropic 双接口。建议拿内部 Go/Java 仓库跑一轮，看行级评论准确率和规则覆盖，再决定是否替换现有流程。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-25&since=daily",
-      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-25&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-25T00:50:35.321885",
-      "first_seen_at": "2026-12-29T03:13:35.166133",
       "sub_category_label": "漏洞挖掘"
     }
   ]
