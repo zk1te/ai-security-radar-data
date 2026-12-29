@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:01:52+08:00",
+  "updated_at": "2026-12-30T00:31:58+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -145,26 +145,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 45028,
-      "title": "阿里开源代码审查工具 open-code-review 冲上热榜",
-      "original_title": "GitHub Trending: alibaba/open-code-review gained 433 stars today",
-      "summary": "阿里开源混合架构代码审查工具 alibaba/open-code-review：用确定性流水线配合 LLM Agent，给出行级精确评论，内置含 NPE、线程安全、XSS、SQL 注入的多语言规则集，兼容 OpenAI 与 Anthropic 接口。单日新增 433 星，累计约 6.19 万星。",
-      "primary_category": "AI for Sec",
-      "sub_category": "vuln_discovery",
-      "score_total": 75.46,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "想了解 LLM 代码审计如何与确定性静态分析配合，这个仓库值得仔细研究：规则负责确定性检查，Agent 补充上下文，并给出行级定位。安全团队可直接拿去对标内部代码审计流水线。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-27&since=daily",
-      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-27&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-27T00:07:28.672802",
-      "first_seen_at": "2026-12-29T04:10:02.039835",
-      "sub_category_label": "漏洞挖掘"
-    },
-    {
       "id": 45288,
       "title": "自进化LLM技能库会静默保留有害技能",
       "original_title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
@@ -182,6 +162,26 @@
       "author": null,
       "published_at": "2026-12-25T05:00:00",
       "first_seen_at": "2026-12-29T05:08:49.403967",
+      "sub_category_label": null
+    },
+    {
+      "id": 45271,
+      "title": "SMASH：用超图组织Agent会话记忆，拦截失效写入",
+      "original_title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "summary": "SMASH 在原始会话日志之上用超边和跨会话依赖，记录决策链路的上下文，并区分「读时披露」与「任务级写授权」两类权限，在压缩检查点和状态变更后阻止基于已失效流程的写入，还用 Lean 4 给出机械化证明。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 73.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做长时程Agent的人该看：上下文压缩会让早期观察丢失或过期，而这里把「读过什么」和「能否写入」拆开，并给出失效流程阻断机制。把上下文裁剪和记忆权限当安全边界来设计Agent的团队，能直接借鉴它的超边追踪与Lean形式化思路。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.38062",
+      "reader_url": "https://arxiv.org/pdf/2612.38062",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-25T05:00:00",
+      "first_seen_at": "2026-12-29T05:02:23.350560",
       "sub_category_label": null
     }
   ]
