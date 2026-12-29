@@ -1,7 +1,155 @@
 {
-  "updated_at": "2026-12-26T05:11:02+08:00",
+  "updated_at": "2026-12-29T10:30:43+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 0,
-  "items": []
+  "item_count": 6,
+  "items": [
+    {
+      "id": 44529,
+      "title": "GPT-6.2 Cyber 发布：主打漏洞发现、补丁编写与修复红队",
+      "original_title": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.  Working with maintainers, we’ve also heard how importan",
+      "summary": "厂商推出 GPT-6.2 Cyber，声称它是最强的漏洞发现、补丁编写与修复前红队模型；同时扩大 Daybreak Blue alpha 覆盖 GPT-6 Astra 与 GPT-6.1 Sol，并计划新年后向防御方开放更多网络安全专用模型。",
+      "primary_category": "AI for Sec | Sec for AI",
+      "sub_category": "vuln_discovery",
+      "score_total": 82.4,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘与自动修复流水线的团队要关注：厂商把找洞、写补丁、修复后红队压进专用模型，通用模型的短板会更明显。这类能力一旦开放，攻击面也同步放大，接入前得想清权限与滥用防护。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/OpenAI/status/2135114759423078503",
+      "reader_url": "https://x.com/OpenAI/status/2135114759423078503",
+      "image_url": "https://pbs.twimg.com/media/HaFwv9UbEAAnfVm.jpg",
+      "author": {
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "avatar_url": null,
+        "followers_count": 5355398
+      },
+      "published_at": "2026-12-21T20:46:41",
+      "first_seen_at": "2026-12-29T02:22:37.054867",
+      "sub_category_label": null
+    },
+    {
+      "id": 44507,
+      "title": "Artex：AI 自主渗透测试系统登 HN 热榜",
+      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+      "summary": "开源项目 Artex 主打 AI 自主渗透测试，在 Hacker News 获 220 分、82 条讨论，项目仓库已公开。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 82.0,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "自主渗透测试 Agent 是 AI for Sec 现在最值得跟踪的方向之一。这个项目已经引起 HN 社区集中讨论，值得拆开仓库查看它的工具编排和覆盖面，再判断能否接入自有测试流程。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-26",
+      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-26",
+      "image_url": null,
+      "author": {
+        "username": "lobo_tuerto",
+        "name": "lobo_tuerto",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-11T00:31:36",
+      "first_seen_at": "2026-12-29T02:21:45.454280",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 44530,
+      "title": "GPT-6.2 Cyber 自主挖洞并修补固件漏洞",
+      "original_title": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software.   The model wrote, tested, and installed a firm",
+      "summary": "在 GPT-6.2 Cyber 的初期测试中，@gdb 提示该模型在运行最新软件的热门设备上寻找漏洞；模型随后自行编写、测试并安装固件补丁，在设备上验证修复效果，并起草给厂商的披露报告。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 81.55,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做自主漏洞挖掘 Agent 的团队应关注这条：它演示了从发现漏洞到编写并测试补丁、在实机验证、起草披露报告的完整流程；但目前只有厂商自述，缺少 CVE 与复现细节，别急着拿它当基线。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/OpenAI/status/2135114765362180551",
+      "reader_url": "https://x.com/OpenAI/status/2135114765362180551",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2135114588580700160/img/G922KwNVwHR4iLUe.jpg",
+      "author": {
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "avatar_url": null,
+        "followers_count": 5355398
+      },
+      "published_at": "2026-12-21T20:46:43",
+      "first_seen_at": "2026-12-29T02:22:44.139995",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 44450,
+      "title": "Artex：开源 AI 自主渗透测试系统登上 HN 热榜",
+      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+      "summary": "Hacker News 上，一个名为 Artex（GitHub 仓库 BaaRai/ARTEX）的 AI 自主渗透测试系统引发热议，帖子获得 220 分和 82 条评论。该项目定位为端到端自动化渗透测试。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 77.95,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "准备引入自主渗透测试的团队可以立刻翻这个开源仓库：它自称是端到端 AI 自主渗透系统，HN 上 82 条讨论把夸大宣传和实际落地时的问题都摆了出来，别急着接入生产环境。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-29",
+      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-29",
+      "image_url": null,
+      "author": {
+        "username": "lobo_tuerto",
+        "name": "lobo_tuerto",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-11T00:31:36",
+      "first_seen_at": "2026-12-29T02:08:49.761138",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 44508,
+      "title": "Artex：开源 AI 自主渗透测试系统登上 HN 热榜",
+      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+      "summary": "Hacker News 上关于 GitHub 项目 Artex 的热帖，该项目定位为 AI 自主渗透测试系统，获 220 分、82 条讨论。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 76.4,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做自动化渗透和红队 Agent 的团队值得看一眼：这是开源自主渗透系统的早期样本，可从其任务编排和授权边界设计上借鉴，也顺便看评论区对误报率和可控性的吐槽。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-27",
+      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-27",
+      "image_url": null,
+      "author": {
+        "username": "lobo_tuerto",
+        "name": "lobo_tuerto",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-11T00:31:36",
+      "first_seen_at": "2026-12-29T02:21:51.414792",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 44444,
+      "title": "Google 推汇编验证框架 Kraken，应对 AI 加速漏洞发现",
+      "original_title": "LLMs are simultaneously accelerating code creation and vulnerability discovery. Can formal verification and LLMs themselves help us keep pace? Our post discusses the challenges of ",
+      "summary": "谷歌发布文章，讨论 LLM 同时加速代码生成与漏洞发现的挑战，并介绍其汇编级形式化验证框架 Kraken；文章探讨如何用形式化验证结合 LLM 的方式赶上漏洞发现的速度。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.26,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和二进制审计的都该看：Kraken 把形式化验证下沉到汇编层，是少数能对冲 LLM 加速挖洞的防御手段。重点看它的可落地范围、成本和是否开源，别当成概念宣传带过。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/GoogleVRP/status/2132883385492045865",
+      "reader_url": "https://x.com/GoogleVRP/status/2132883385492045865",
+      "image_url": null,
+      "author": {
+        "username": "GoogleVRP",
+        "name": "Google VRP (Google Bug Hunters)",
+        "avatar_url": null,
+        "followers_count": 42615
+      },
+      "published_at": "2026-12-15T17:00:00",
+      "first_seen_at": "2026-12-29T02:03:17.510449",
+      "sub_category_label": "漏洞挖掘"
+    }
+  ]
 }
