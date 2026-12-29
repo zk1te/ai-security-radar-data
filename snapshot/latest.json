@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:31:50+08:00",
+  "updated_at": "2026-12-30T00:01:52+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
@@ -85,26 +85,6 @@
       "sub_category_label": null
     },
     {
-      "id": 44847,
-      "title": "阿里开源 open-code-review：流水线+LLM Agent 代码审查",
-      "original_title": "GitHub Trending: alibaba/open-code-review gained 469 stars today",
-      "summary": "阿里开源的 Go 语言代码审查工具 open-code-review 登上 GitHub Trending，单日新增 469 星；它采用确定性流水线加 LLM Agent 的混合架构，输出行级注释，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，并兼容 OpenAI 与 Anthropic 接口。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 76.25,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "想落地 AI 代码审计的团队可以看看它如何把确定性规则流水线和 LLM Agent 拼在一起；这种方式务实，内置 XSS/SQL 注入规则也接地气。不过它侧重通用代码审查，缺少漏洞挖掘评测基准，不要指望它直接替代 SAST。",
-      "source_id": "github-ai-security",
-      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-26&since=daily",
-      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-26&since=daily",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-25T15:47:01",
-      "first_seen_at": "2026-12-29T03:32:04.229861",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 45315,
       "title": "Iris 安全评测开源：跨15类危害的拒答基准",
       "original_title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
@@ -183,6 +163,26 @@
       "published_at": "2026-12-27T00:07:28.672802",
       "first_seen_at": "2026-12-29T04:10:02.039835",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45288,
+      "title": "自进化LLM技能库会静默保留有害技能",
+      "original_title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+      "summary": "论文指出自进化智能体技能库在稀疏使用、乐观反馈与路由变化下会把有害技能长期锁定；提出PAWL生命周期方法，通过对技能使用任务做配对估计并用随时有效置信界管理准入与淘汰，在四个求解器家族中更有效识别和移除有害技能。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 73.7,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做自进化Agent技能库的团队该看：它说明只看成功率统计会把有害技能悄悄留下来，PAWL的随机留出和随时有效置信界可直接借鉴到技能准入与下线策略。",
+      "source_id": "arxiv-ai-security",
+      "canonical_url": "https://arxiv.org/abs/2612.38463",
+      "reader_url": "https://arxiv.org/pdf/2612.38463",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-25T05:00:00",
+      "first_seen_at": "2026-12-29T05:08:49.403967",
+      "sub_category_label": null
     }
   ]
 }
