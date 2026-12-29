@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T10:30:43+08:00",
+  "updated_at": "2026-12-29T11:00:47+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 8,
   "items": [
     {
       "id": 44529,
@@ -124,6 +124,55 @@
       },
       "published_at": "2026-12-11T00:31:36",
       "first_seen_at": "2026-12-29T02:21:51.414792",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 44566,
+      "title": "HN 热议：Artex 自主 AI 渗透测试系统开源",
+      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
+      "summary": "Hacker News 上一条关于开源项目 Artex 的讨论引发关注，该项目定位为自主 AI 渗透测试系统，获得 220 分、82 条评论。目前公开信息有限，主要价值在于观察社区对自主渗透测试 Agent 的关注程度与质疑点。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 76.2,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "做自主渗透测试 Agent 的团队应该翻一下这个仓库和评论区的争论，能快速摸清当前开源方案的成熟度和社区痛点；但别急着上生产，先看它是否真有可复现的端到端跑通案例。",
+      "source_id": "hn-ai-security",
+      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-28",
+      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-28",
+      "image_url": null,
+      "author": {
+        "username": "lobo_tuerto",
+        "name": "lobo_tuerto",
+        "avatar_url": null
+      },
+      "published_at": "2026-12-11T00:31:36",
+      "first_seen_at": "2026-12-29T02:34:55.635632",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 44686,
+      "title": "Perplexity 上线密码学 Agent 做后量子迁移审计",
+      "original_title": "Perplexity Teammates can now audit your stack for post-quantum readiness.  The Cryptography Engineer maps public-key cryptography across GitHub, Wiz, and Cloudflare, rates each use",
+      "summary": "Perplexity Teammates 新增「密码学工程师」Agent：它跨 GitHub、Wiz、Cloudflare 梳理公钥密码的使用情况，对照 NIST 与 NSA 指南逐项评级，并起草修复方案供人工复核。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 70.66,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "在做 PQC 迁移盘点的人可以看一下：这类 Agent 直接接手「找加密资产和开发改造建议」中比较费人力的部分。不过，它是否真能读懂业务代码还存疑，建议先在小范围仓库里验证其准确性，再让它上线生产环境。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/perplexity_ai/status/2135842641875284434",
+      "reader_url": "https://x.com/perplexity_ai/status/2135842641875284434",
+      "image_url": null,
+      "author": {
+        "username": "perplexity_ai",
+        "name": "Perplexity",
+        "avatar_url": null,
+        "followers_count": 505904
+      },
+      "published_at": "2026-12-23T20:59:02",
+      "first_seen_at": "2026-12-29T03:00:22.885203",
       "sub_category_label": "安全Agent"
     },
     {
