@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:31:41+08:00",
+  "updated_at": "2026-12-29T23:01:45+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 10,
@@ -150,30 +150,6 @@
       "sub_category_label": null
     },
     {
-      "id": 44566,
-      "title": "HN 热议：Artex 自主 AI 渗透测试系统开源",
-      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
-      "summary": "Hacker News 上一条关于开源项目 Artex 的讨论引发关注，该项目定位为自主 AI 渗透测试系统，获得 220 分、82 条评论。目前公开信息有限，主要价值在于观察社区对自主渗透测试 Agent 的关注程度与质疑点。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 76.2,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做自主渗透测试 Agent 的团队应该翻一下这个仓库和评论区的争论，能快速摸清当前开源方案的成熟度和社区痛点；但别急着上生产，先看它是否真有可复现的端到端跑通案例。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-28",
-      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2026-12-28",
-      "image_url": null,
-      "author": {
-        "username": "lobo_tuerto",
-        "name": "lobo_tuerto",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-11T00:31:36",
-      "first_seen_at": "2026-12-29T02:34:55.635632",
-      "sub_category_label": "安全Agent"
-    },
-    {
       "id": 45455,
       "title": "SteerGen：用数据时序策略引导Agent纠错",
       "original_title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
@@ -212,6 +188,26 @@
       "published_at": "2026-12-29T00:24:43.315494",
       "first_seen_at": "2026-12-29T04:47:46.230856",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 45028,
+      "title": "阿里开源代码审查工具 open-code-review 冲上热榜",
+      "original_title": "GitHub Trending: alibaba/open-code-review gained 433 stars today",
+      "summary": "阿里开源混合架构代码审查工具 alibaba/open-code-review：用确定性流水线配合 LLM Agent，给出行级精确评论，内置含 NPE、线程安全、XSS、SQL 注入的多语言规则集，兼容 OpenAI 与 Anthropic 接口。单日新增 433 星，累计约 6.19 万星。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 75.46,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "想了解 LLM 代码审计如何与确定性静态分析配合，这个仓库值得仔细研究：规则负责确定性检查，Agent 补充上下文，并给出行级定位。安全团队可直接拿去对标内部代码审计流水线。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-27&since=daily",
+      "reader_url": "https://github.com/alibaba/open-code-review?github_trending_date=2026-12-27&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-27T00:07:28.672802",
+      "first_seen_at": "2026-12-29T04:10:02.039835",
+      "sub_category_label": "漏洞挖掘"
     }
   ]
 }
