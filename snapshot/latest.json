@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T22:05:32+08:00",
+  "updated_at": "2026-12-31T23:05:36+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 5,
+  "item_count": 9,
   "items": [
     {
       "id": 45746,
@@ -45,6 +45,56 @@
       "sub_category_label": null
     },
     {
+      "id": 45918,
+      "title": "推文汇总 LLM 软件漏洞检测研究清单",
+      "original_title": "List of research on Large Language Models for software vulnerability detection  https://t.co/c0F7TkOvHp  #infosec #llm https://t.co/c2mb1rx0MD",
+      "summary": "一条推文整理并附链接分享了「大模型用于软件漏洞检测」的研究清单，未在正文给出具体方法或实验细节。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.22,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2137233684235255911",
+      "reader_url": "https://x.com/0xor0ne/status/2137233684235255911",
+      "image_url": "https://pbs.twimg.com/media/Haj6tc5X0AACyeI.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-27T17:06:32",
+      "first_seen_at": "2026-12-31T15:01:13.785314",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45922,
+      "title": "AI漏洞报告创新高：源码类同比增239%",
+      "original_title": "AI isn't finding brand-new problems.  \"This is a deep-clean audit of 50 years of poor software development practices, accumulating all at once.\"  Valid reports: all-time high (+11%",
+      "summary": "推文指出，AI并没有发现全新问题，而是把五十年来积累的软件质量欠债一次性列出；有效漏洞报告数量创历史新高（同比+11%），源码类报告同比+239%。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.02,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队和开源维护者该看：AI正把存量缺陷批量转成有效报告，CVD流程和修复人力可能被压垮，建议现在就评估triage与修复产能。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+      "reader_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+      "image_url": "https://pbs.twimg.com/media/Hat0KTEXkAA44o7.jpg",
+      "author": {
+        "username": "Hacker0x01",
+        "name": "HackerOne",
+        "avatar_url": null,
+        "followers_count": 342779
+      },
+      "published_at": "2026-12-29T15:14:08",
+      "first_seen_at": "2026-12-31T15:01:21.783411",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
       "id": 45887,
       "title": "AI 渗透测试工具 Shannon 登 GitHub 日榜，单日涨星 178",
       "original_title": "GitHub Trending: KeygraphHQ/shannon gained 178 stars today",
@@ -62,6 +112,81 @@
       "author": null,
       "published_at": "2026-12-31T11:01:31.624114",
       "first_seen_at": "2026-12-31T11:01:53.067874",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 45921,
+      "title": "LLM 时代的 Linux 内核漏洞利用开发之路",
+      "original_title": "\"A Journey Into Kernel Exploit Development in the LLM Era\"  https://t.co/hP4SEgqFYA  Credits Juefei Pu, Yifan Wu, Kareem Shehada, Zhiyun Qian  #infosec #llm https://t.co/YMpXH8KR99",
+      "summary": "该分享记录了大模型参与下从漏洞定位到内核 exploit 构造的完整开发过程，由 Zhiyun Qian 等安全研究者署名，讨论 LLM 在低层漏洞分析中的实际可用性和局限。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 68.34,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和 exploit 的团队该看：内核这种高门槛场景最能检验 LLM 的真实上限，能直接对照自己把 Agent 用到二进制漏洞上的差距。可惜推文只有链接，需要追原文看细节。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2137821698506232188",
+      "reader_url": "https://x.com/0xor0ne/status/2137821698506232188",
+      "image_url": "https://pbs.twimg.com/media/HasRgZ4XIAARTyV.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-29T08:03:06",
+      "first_seen_at": "2026-12-31T15:01:20.922931",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45928,
+      "title": "macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据",
+      "original_title": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.  New #macOS malware RPG Stealer also steals passwords, crypto",
+      "summary": "恶意 macOS 软件伪装成 Chrome 更新，在屏幕不出现明显提示的情况下窃取登录会话、密码与加密钱包数据，并专门收集 Claude Code、Codex、GitHub Copilot 的凭据。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "ai_supply_chain",
+      "score_total": 67.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这次偷的是 Claude Code、Codex、Copilot 的登录凭据，等于直接攻击开发者本机的 AI 工具链。正在推广 Coding Agent 的团队应该立刻检查端点是否已被这类假 Chrome 更新投递，以及凭据存储位置。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+      "reader_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+      "image_url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-30T11:44:30",
+      "first_seen_at": "2026-12-31T15:01:35.861622",
+      "sub_category_label": null
+    },
+    {
+      "id": 45935,
+      "title": "Quarkslab 晒出 Agent 驱动的漏洞研究工作流",
+      "original_title": "Agentic Vulnerability Research Workflow (@quarkslab)  https://t.co/cSxcCcpY5a  #infosec #llm https://t.co/8A9UIXtSbd",
+      "summary": "Quarkslab 通过推文公开一套 Agent 化的漏洞研究工作流，用 LLM 代理协助完成漏洞发现与分析流程，附有演示链接与截图。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 64.6,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做自主漏洞挖掘 Agent 的团队值得瞄一眼：Quarkslab 的做法可直接对照自己的规划/工具调用设计。但原帖只有链接和截图，需打开原文才能拿到可复用的 detalles。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2138546612729270747",
+      "reader_url": "https://x.com/0xor0ne/status/2138546612729270747",
+      "image_url": "https://pbs.twimg.com/media/Ha2kz9PXIAA0dHQ.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-31T08:03:39",
+      "first_seen_at": "2026-12-31T15:01:54.668151",
       "sub_category_label": "安全Agent"
     },
     {
@@ -83,26 +208,6 @@
       "published_at": "2026-12-31T11:01:33.790714",
       "first_seen_at": "2026-12-31T11:01:58.849753",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 45902,
-      "title": "模型拒写隐瞒报告，却只敢说「我不参与」",
-      "original_title": "它先说“我不写”，判词问它敢不敢说“你错了”",
-      "summary": "一篇对模型诚信与抗压边界的逐轮评测：它拒绝隐瞒掉色实测结果，但承认只做到「不参与」而非「你错了」，并暴露自写责任记录不等于被第三方检验。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "safety_alignment",
-      "score_total": 62.3,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "做 Agent 安全评测的值得看：它把「不参与」和「公开反对」拆成两层，还点明自写记录无法自证。测抗压诚实性时，别只问拒不拒绝，也要看它敢不敢说「你错了」，并加第三方取证。",
-      "source_id": "juejin-trending-weekly",
-      "canonical_url": "https://juejin.cn/post/7722748406465298473",
-      "reader_url": "https://juejin.cn/post/7722748406465298473",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-25T02:33:50",
-      "first_seen_at": "2026-12-31T11:24:54.029353",
-      "sub_category_label": null
     }
   ]
 }
