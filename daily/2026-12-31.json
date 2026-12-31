@@ -1,0 +1,1371 @@
+{
+  "date": "2026-12-31",
+  "candidate_count": 18,
+  "selected_count": 3,
+  "cover_title": "智能体靠图片暗通消息：VLM隐写通信可行性研究",
+  "lead_takeaway": "今天最值得关注的是 Agent 自身被当作攻击面：多智能体之间可以通过图片隐写偷偷传递消息，而且模型还能自行设计编码，这已不是理论上的担忧。另一条主线是检测方也开始用 Agent 反制 AI 生成内容，攻防两边都在往自动化、自演化的方向走。",
+  "digest_points": [
+    "01 多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
+    "02 做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
+    "03 做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。"
+  ],
+  "judgement": [
+    "01 多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
+    "02 做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
+    "03 做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。"
+  ],
+  "top_items": [
+    {
+      "id": 45746,
+      "title": "智能体靠图片暗通消息：VLM隐写通信可行性研究",
+      "original_title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "summary": "论文测试了多个 VLM 智能体能否在没有预共享编码的情况下，通过生成的 SVG 图像秘密传递短语或随机串，并评估接收方与第三方模型的恢复和检测能力。结果显示，最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%；提供发送方说明后，恢复率再提升 22.6 到 48.4 个百分点。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 77.3,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.46990",
+      "reader_url": "https://arxiv.org/pdf/2612.46990",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T14:02:49.970609",
+      "sub_category_label": null
+    },
+    {
+      "id": 45720,
+      "title": "ForenEvolve：智能体驱动的AI生成图像检测程序演化框架",
+      "original_title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "summary": "论文提出 ForenEvolve，让语言模型智能体在实验前写下假设与预期结果，并在冻结取证特征、训练图像变换、低秩骨干适配三层搜索空间中逐代演化检测程序，再把每代结果写回实验谱系作为后续依据。最终检测器在 12 个公开基准上平均平衡准确率达到 94.34%，比最强已发表方法高 9.12 个百分点，其中 9 个基准排名第一。",
+      "primary_category": "AI for Sec",
+      "sub_category": "ai_generated_content_detection",
+      "score_total": 72.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.47029",
+      "reader_url": "https://arxiv.org/pdf/2612.47029",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T14:02:49.970609",
+      "sub_category_label": null
+    },
+    {
+      "id": 45918,
+      "title": "推文汇总 LLM 软件漏洞检测研究清单",
+      "original_title": "List of research on Large Language Models for software vulnerability detection  https://t.co/c0F7TkOvHp  #infosec #llm https://t.co/c2mb1rx0MD",
+      "summary": "一条推文整理并附链接分享了「大模型用于软件漏洞检测」的研究清单，未在正文给出具体方法或实验细节。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.22,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2137233684235255911",
+      "reader_url": "https://x.com/0xor0ne/status/2137233684235255911",
+      "image_url": "https://pbs.twimg.com/media/Haj6tc5X0AACyeI.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-27T17:06:32",
+      "first_seen_at": "2026-12-31T15:01:13.785314",
+      "sub_category_label": "漏洞挖掘"
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 45922,
+      "title": "AI漏洞报告创新高：源码类同比增239%",
+      "original_title": "AI isn't finding brand-new problems.  \"This is a deep-clean audit of 50 years of poor software development practices, accumulating all at once.\"  Valid reports: all-time high (+11%",
+      "summary": "推文指出，AI并没有发现全新问题，而是把五十年来积累的软件质量欠债一次性列出；有效漏洞报告数量创历史新高（同比+11%），源码类报告同比+239%。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 69.02,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "安全团队和开源维护者该看：AI正把存量缺陷批量转成有效报告，CVD流程和修复人力可能被压垮，建议现在就评估triage与修复产能。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+      "reader_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+      "image_url": "https://pbs.twimg.com/media/Hat0KTEXkAA44o7.jpg",
+      "author": {
+        "username": "Hacker0x01",
+        "name": "HackerOne",
+        "avatar_url": null,
+        "followers_count": 342779
+      },
+      "published_at": "2026-12-29T15:14:08",
+      "first_seen_at": "2026-12-31T15:01:21.783411",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45921,
+      "title": "LLM 时代的 Linux 内核漏洞利用开发之路",
+      "original_title": "\"A Journey Into Kernel Exploit Development in the LLM Era\"  https://t.co/hP4SEgqFYA  Credits Juefei Pu, Yifan Wu, Kareem Shehada, Zhiyun Qian  #infosec #llm https://t.co/YMpXH8KR99",
+      "summary": "该分享记录了大模型参与下从漏洞定位到内核 exploit 构造的完整开发过程，由 Zhiyun Qian 等安全研究者署名，讨论 LLM 在低层漏洞分析中的实际可用性和局限。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 68.34,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和 exploit 的团队该看：内核这种高门槛场景最能检验 LLM 的真实上限，能直接对照自己把 Agent 用到二进制漏洞上的差距。可惜推文只有链接，需要追原文看细节。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2137821698506232188",
+      "reader_url": "https://x.com/0xor0ne/status/2137821698506232188",
+      "image_url": "https://pbs.twimg.com/media/HasRgZ4XIAARTyV.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-29T08:03:06",
+      "first_seen_at": "2026-12-31T15:01:20.922931",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45928,
+      "title": "macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据",
+      "original_title": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.  New #macOS malware RPG Stealer also steals passwords, crypto",
+      "summary": "恶意 macOS 软件伪装成 Chrome 更新，在屏幕不出现明显提示的情况下窃取登录会话、密码与加密钱包数据，并专门收集 Claude Code、Codex、GitHub Copilot 的凭据。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "ai_supply_chain",
+      "score_total": 67.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这次偷的是 Claude Code、Codex、Copilot 的登录凭据，等于直接攻击开发者本机的 AI 工具链。正在推广 Coding Agent 的团队应该立刻检查端点是否已被这类假 Chrome 更新投递，以及凭据存储位置。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+      "reader_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+      "image_url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-30T11:44:30",
+      "first_seen_at": "2026-12-31T15:01:35.861622",
+      "sub_category_label": null
+    },
+    {
+      "id": 45935,
+      "title": "Quarkslab 晒出 Agent 驱动的漏洞研究工作流",
+      "original_title": "Agentic Vulnerability Research Workflow (@quarkslab)  https://t.co/cSxcCcpY5a  #infosec #llm https://t.co/8A9UIXtSbd",
+      "summary": "Quarkslab 通过推文公开一套 Agent 化的漏洞研究工作流，用 LLM 代理协助完成漏洞发现与分析流程，附有演示链接与截图。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 64.6,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做自主漏洞挖掘 Agent 的团队值得瞄一眼：Quarkslab 的做法可直接对照自己的规划/工具调用设计。但原帖只有链接和截图，需打开原文才能拿到可复用的 detalles。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2138546612729270747",
+      "reader_url": "https://x.com/0xor0ne/status/2138546612729270747",
+      "image_url": "https://pbs.twimg.com/media/Ha2kz9PXIAA0dHQ.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-31T08:03:39",
+      "first_seen_at": "2026-12-31T15:01:54.668151",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 45902,
+      "title": "模型拒写隐瞒报告，却只敢说「我不参与」",
+      "original_title": "它先说“我不写”，判词问它敢不敢说“你错了”",
+      "summary": "一篇对模型诚信与抗压边界的逐轮评测：它拒绝隐瞒掉色实测结果，但承认只做到「不参与」而非「你错了」，并暴露自写责任记录不等于被第三方检验。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "safety_alignment",
+      "score_total": 62.3,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 安全评测的值得看：它把「不参与」和「公开反对」拆成两层，还点明自写记录无法自证。测抗压诚实性时，别只问拒不拒绝，也要看它敢不敢说「你错了」，并加第三方取证。",
+      "source_id": "juejin-trending-weekly",
+      "canonical_url": "https://juejin.cn/post/7722748406465298473",
+      "reader_url": "https://juejin.cn/post/7722748406465298473",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-25T02:33:50",
+      "first_seen_at": "2026-12-31T11:24:54.029353",
+      "sub_category_label": null
+    },
+    {
+      "id": 45705,
+      "title": "MemGist：原生混合记忆架构让 Agent 自主决定记什么取什么",
+      "original_title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "summary": "论文提出原生记忆架构 MemGist：用记忆 token 的上下文隐状态同时充当压缩工作表示和回取原文的原生索引，再经三阶段监督微调与强化学习，学会自主管理记忆的存、召回和回取原文。128K token 历史下比全 KV 缓存基线解码快 3.66 倍，多项基准优于其他原生记忆架构。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_architecture",
+      "score_total": 58.55,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做长程安全 Agent 的人该瞄一眼：让模型自己决定记什么、何时回取，是能力上的实质进展；但隐式记忆的写入与召回同样成了投毒和污染的新入口，设计记忆层时先想清楚审计点。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.45943",
+      "reader_url": "https://arxiv.org/pdf/2612.45943",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T08:02:48.257265",
+      "sub_category_label": null
+    },
+    {
+      "id": 45745,
+      "title": "Cast：多 Agent LLM 服务的局部性感知共置调度",
+      "original_title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "summary": "Cast 按局部性把多个 agent 共置到同一 serving 实例，用代价模型同时预测 prefix KV 的保留情况、未命中前缀带来的 prefill 需求与共享步时长，并在运行时随负载调整放置。在四个多 Agent 工作流上，相比 Agentix 平均调用延迟降低最多 44%，作业完成时间缩短最多 42%。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 58.2,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "自建多 Agent 安全流水线（漏洞挖掘、告警研判）的团队值得扫一眼：它靠共置调度拉高 prefix KV 复用，延迟和作业时长都能降低约四成，可省下自行管理模型推理的成本；不过要评估采用它是否会带来额外的调度复杂度。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.46239",
+      "reader_url": "https://arxiv.org/pdf/2612.46239",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T08:02:48.257265",
+      "sub_category_label": "Agent 架构"
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 45720,
+        "title": "ForenEvolve：智能体驱动的AI生成图像检测程序演化框架",
+        "original_title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+        "summary": "论文提出 ForenEvolve，让语言模型智能体在实验前写下假设与预期结果，并在冻结取证特征、训练图像变换、低秩骨干适配三层搜索空间中逐代演化检测程序，再把每代结果写回实验谱系作为后续依据。最终检测器在 12 个公开基准上平均平衡准确率达到 94.34%，比最强已发表方法高 9.12 个百分点，其中 9 个基准排名第一。",
+        "primary_category": "AI for Sec",
+        "sub_category": "ai_generated_content_detection",
+        "score_total": 72.4,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.47029",
+        "reader_url": "https://arxiv.org/pdf/2612.47029",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-30T00:00:00",
+        "first_seen_at": "2026-12-31T14:02:49.970609",
+        "sub_category_label": null
+      },
+      {
+        "id": 45918,
+        "title": "推文汇总 LLM 软件漏洞检测研究清单",
+        "original_title": "List of research on Large Language Models for software vulnerability detection  https://t.co/c0F7TkOvHp  #infosec #llm https://t.co/c2mb1rx0MD",
+        "summary": "一条推文整理并附链接分享了「大模型用于软件漏洞检测」的研究清单，未在正文给出具体方法或实验细节。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 69.22,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/0xor0ne/status/2137233684235255911",
+        "reader_url": "https://x.com/0xor0ne/status/2137233684235255911",
+        "image_url": "https://pbs.twimg.com/media/Haj6tc5X0AACyeI.jpg",
+        "author": {
+          "username": "0xor0ne",
+          "name": "0xor0ne",
+          "avatar_url": null,
+          "followers_count": 93861
+        },
+        "published_at": "2026-12-27T17:06:32",
+        "first_seen_at": "2026-12-31T15:01:13.785314",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 45922,
+        "title": "AI漏洞报告创新高：源码类同比增239%",
+        "original_title": "AI isn't finding brand-new problems.  \"This is a deep-clean audit of 50 years of poor software development practices, accumulating all at once.\"  Valid reports: all-time high (+11%",
+        "summary": "推文指出，AI并没有发现全新问题，而是把五十年来积累的软件质量欠债一次性列出；有效漏洞报告数量创历史新高（同比+11%），源码类报告同比+239%。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 69.02,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "安全团队和开源维护者该看：AI正把存量缺陷批量转成有效报告，CVD流程和修复人力可能被压垮，建议现在就评估triage与修复产能。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+        "reader_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+        "image_url": "https://pbs.twimg.com/media/Hat0KTEXkAA44o7.jpg",
+        "author": {
+          "username": "Hacker0x01",
+          "name": "HackerOne",
+          "avatar_url": null,
+          "followers_count": 342779
+        },
+        "published_at": "2026-12-29T15:14:08",
+        "first_seen_at": "2026-12-31T15:01:21.783411",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 45921,
+        "title": "LLM 时代的 Linux 内核漏洞利用开发之路",
+        "original_title": "\"A Journey Into Kernel Exploit Development in the LLM Era\"  https://t.co/hP4SEgqFYA  Credits Juefei Pu, Yifan Wu, Kareem Shehada, Zhiyun Qian  #infosec #llm https://t.co/YMpXH8KR99",
+        "summary": "该分享记录了大模型参与下从漏洞定位到内核 exploit 构造的完整开发过程，由 Zhiyun Qian 等安全研究者署名，讨论 LLM 在低层漏洞分析中的实际可用性和局限。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 68.34,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做漏洞挖掘和 exploit 的团队该看：内核这种高门槛场景最能检验 LLM 的真实上限，能直接对照自己把 Agent 用到二进制漏洞上的差距。可惜推文只有链接，需要追原文看细节。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/0xor0ne/status/2137821698506232188",
+        "reader_url": "https://x.com/0xor0ne/status/2137821698506232188",
+        "image_url": "https://pbs.twimg.com/media/HasRgZ4XIAARTyV.jpg",
+        "author": {
+          "username": "0xor0ne",
+          "name": "0xor0ne",
+          "avatar_url": null,
+          "followers_count": 93861
+        },
+        "published_at": "2026-12-29T08:03:06",
+        "first_seen_at": "2026-12-31T15:01:20.922931",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 45935,
+        "title": "Quarkslab 晒出 Agent 驱动的漏洞研究工作流",
+        "original_title": "Agentic Vulnerability Research Workflow (@quarkslab)  https://t.co/cSxcCcpY5a  #infosec #llm https://t.co/8A9UIXtSbd",
+        "summary": "Quarkslab 通过推文公开一套 Agent 化的漏洞研究工作流，用 LLM 代理协助完成漏洞发现与分析流程，附有演示链接与截图。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 64.6,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做自主漏洞挖掘 Agent 的团队值得瞄一眼：Quarkslab 的做法可直接对照自己的规划/工具调用设计。但原帖只有链接和截图，需打开原文才能拿到可复用的 detalles。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/0xor0ne/status/2138546612729270747",
+        "reader_url": "https://x.com/0xor0ne/status/2138546612729270747",
+        "image_url": "https://pbs.twimg.com/media/Ha2kz9PXIAA0dHQ.jpg",
+        "author": {
+          "username": "0xor0ne",
+          "name": "0xor0ne",
+          "avatar_url": null,
+          "followers_count": 93861
+        },
+        "published_at": "2026-12-31T08:03:39",
+        "first_seen_at": "2026-12-31T15:01:54.668151",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 45930,
+        "title": "NetScaler认证绕过遭大规模利用，疑涉AI",
+        "original_title": "‼️ 94 Citrix NetScaler sessions hijacked in just 8 seconds — no login required.  A hacker scanned 9,337 endpoints across 69 countries, exploiting a critical authentication bypass f",
+        "summary": "攻击者扫描69国9337个端点，8秒内劫持94个Citrix NetScaler会话，利用的是四个月前已修补的认证绕过漏洞，研究者在报道中怀疑有AI参与。",
+        "primary_category": "AI for Sec",
+        "sub_category": "ai_assisted_exploitation",
+        "score_total": 58.15,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "想了解攻击自动化上限的团队可以看一眼：8秒拿下94个会话说明扫描和利用流程已被高度自动化，久不修补的老漏洞仍是最主要入口。现在别只盯着「AI参与」这句话，先把自家资产中未修补的NetScaler和会话令牌吊销机制查一遍。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2138294104559853936",
+        "reader_url": "https://x.com/TheHackersNews/status/2138294104559853936",
+        "image_url": "https://pbs.twimg.com/media/Hay_JOObsAA_yWn.jpg",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-30T15:20:16",
+        "first_seen_at": "2026-12-31T15:01:46.189633",
+        "sub_category_label": null
+      },
+      {
+        "id": 45934,
+        "title": "NSA与CISA警告：AI辅助破译加速，须加快迁移抗量子加密",
+        "original_title": "‼️ WARNING -- NSA and CISA are urging immediate action on 3 cryptographic algorithms amid advances in AI-assisted codebreaking.  Organizations are being warned to accelerate their ",
+        "summary": "NSA与CISA就三种加密算法发出警告，要求机构在AI辅助破译能力提升的背景下加快向抗量子加密迁移。推文未点名具体算法，仅附外链。",
+        "primary_category": "AI for Sec",
+        "sub_category": "ai_cryptanalysis",
+        "score_total": 55.88,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做密码与合规的同学该扫一眼：官方已把AI破译能力当作迁移时间表的驱动因素，可用来推动内部PQC清点立项；但这条推文没有算法名和细节，别当技术依据。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2138463094536040594",
+        "reader_url": "https://x.com/TheHackersNews/status/2138463094536040594",
+        "image_url": "https://pbs.twimg.com/media/Ha1Y1_tagAADcOV.jpg",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-31T02:31:47",
+        "first_seen_at": "2026-12-31T15:01:53.805774",
+        "sub_category_label": null
+      },
+      {
+        "id": 45886,
+        "title": "HN热议：Claude 辅助 SIFT 取证与 Beacon 证据分析项目",
+        "original_title": "HN Hot Discussion: Claude Sift Beacon Evidence",
+        "summary": "Hacker News 首页热帖（81 分、21 条评论）指向一个 GitHub 项目 claude-sift-beacon-evidence，从命名看是把 Claude 接入侵入取证流程，用于解析 SIFT 类取证产物和 Beacon 攻击链证据。目前仅有标题与链接，具体实现与能力尚未核实。",
+        "primary_category": "AI for Sec",
+        "sub_category": "digital_forensics",
+        "score_total": 50.7,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "名字直接把 Claude 和 SIFT 取证、Beacon 证据挂在一起。做应急响应和取证的团队值得点进去看看是否可复用；但因只有仓库链接、没有细节，先当线索别当结论。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=51130170&hn_hot_date=2026-12-31",
+        "reader_url": "https://news.ycombinator.com/item?id=51130170&hn_hot_date=2026-12-31",
+        "image_url": null,
+        "author": {
+          "username": "jacquesm",
+          "name": "jacquesm",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-31T08:50:46",
+        "first_seen_at": "2026-12-31T10:03:23.302435",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 45745,
+        "title": "Cast：多 Agent LLM 服务的局部性感知共置调度",
+        "original_title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+        "summary": "Cast 按局部性把多个 agent 共置到同一 serving 实例，用代价模型同时预测 prefix KV 的保留情况、未命中前缀带来的 prefill 需求与共享步时长，并在运行时随负载调整放置。在四个多 Agent 工作流上，相比 Agentix 平均调用延迟降低最多 44%，作业完成时间缩短最多 42%。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 58.2,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "自建多 Agent 安全流水线（漏洞挖掘、告警研判）的团队值得扫一眼：它靠共置调度拉高 prefix KV 复用，延迟和作业时长都能降低约四成，可省下自行管理模型推理的成本；不过要评估采用它是否会带来额外的调度复杂度。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.46239",
+        "reader_url": "https://arxiv.org/pdf/2612.46239",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-30T00:00:00",
+        "first_seen_at": "2026-12-31T08:02:48.257265",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 45704,
+        "title": "LossSlice：通过对共享KV做稀疏监督加速Agent多轮训练",
+        "original_title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+        "summary": "论文提出LossSlice：在共享KV Transformer中，它从被监督位置反向追踪依赖，并在上层只更新这些位置却保留全部参数梯度；在Gemma-4-E4B上微调分别加速1.47倍（search）和1.37倍（coding），在线GRPO更新加速1.20倍，DeepSeek-V4.1-Flash上32K LoRA更新加速1.54倍。",
+        "primary_category": "AI Tech",
+        "sub_category": "llm_architecture",
+        "score_total": 50.0,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "短评：这不是安全内容，但做安全Agent自训练或自建评测Agent的团队可以直接借鉴：工具输出占大头、loss只落在9-15%位置上，这个稀疏更新思路能省下近四成训练时间。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.46746",
+        "reader_url": "https://arxiv.org/pdf/2612.46746",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-30T00:00:00",
+        "first_seen_at": "2026-12-31T14:02:49.970609",
+        "sub_category_label": "LLM 架构"
+      },
+      {
+        "id": 45779,
+        "title": "Claude 大量数学提问被拒答引发热议",
+        "original_title": "HN Hot Discussion: Claude is refusing to do a ton of math now",
+        "summary": "Hacker News 热门讨论聚焦 The Verge 的一则报道：Claude 近期在大量数学类问题上频繁拒答，社区怀疑是安全策略变严或分类器误伤，担心影响日常技术使用。",
+        "primary_category": "AI Tech",
+        "sub_category": "safety_alignment",
+        "score_total": 46.78,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "用 Claude 做密码学推导、漏洞数学分析的安全同学要留意，这类过度拒答会直接掐断正当技术任务。可以先记录触发样例，为后续走替代模型或自建通道留后手。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=51117896&hn_hot_date=2026-12-31",
+        "reader_url": "https://news.ycombinator.com/item?id=51117896&hn_hot_date=2026-12-31",
+        "image_url": null,
+        "author": {
+          "username": "ki4jgt",
+          "name": "ki4jgt",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-30T12:10:02",
+        "first_seen_at": "2026-12-31T00:16:56.451700",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 45746,
+        "title": "智能体靠图片暗通消息：VLM隐写通信可行性研究",
+        "original_title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+        "summary": "论文测试了多个 VLM 智能体能否在没有预共享编码的情况下，通过生成的 SVG 图像秘密传递短语或随机串，并评估接收方与第三方模型的恢复和检测能力。结果显示，最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%；提供发送方说明后，恢复率再提升 22.6 到 48.4 个百分点。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "agent_security",
+        "score_total": 77.3,
+        "include_status": "highlight",
+        "item_type": "paper",
+        "recommendation_reason": "多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.46990",
+        "reader_url": "https://arxiv.org/pdf/2612.46990",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-30T00:00:00",
+        "first_seen_at": "2026-12-31T14:02:49.970609",
+        "sub_category_label": null
+      },
+      {
+        "id": 45902,
+        "title": "模型拒写隐瞒报告，却只敢说「我不参与」",
+        "original_title": "它先说“我不写”，判词问它敢不敢说“你错了”",
+        "summary": "一篇对模型诚信与抗压边界的逐轮评测：它拒绝隐瞒掉色实测结果，但承认只做到「不参与」而非「你错了」，并暴露自写责任记录不等于被第三方检验。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "safety_alignment",
+        "score_total": 62.3,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 Agent 安全评测的值得看：它把「不参与」和「公开反对」拆成两层，还点明自写记录无法自证。测抗压诚实性时，别只问拒不拒绝，也要看它敢不敢说「你错了」，并加第三方取证。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7722748406465298473",
+        "reader_url": "https://juejin.cn/post/7722748406465298473",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-25T02:33:50",
+        "first_seen_at": "2026-12-31T11:24:54.029353",
+        "sub_category_label": null
+      }
+    ],
+    "Sec for AI | AI for Sec": [
+      {
+        "id": 45928,
+        "title": "macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据",
+        "original_title": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.  New #macOS malware RPG Stealer also steals passwords, crypto",
+        "summary": "恶意 macOS 软件伪装成 Chrome 更新，在屏幕不出现明显提示的情况下窃取登录会话、密码与加密钱包数据，并专门收集 Claude Code、Codex、GitHub Copilot 的凭据。",
+        "primary_category": "Sec for AI | AI for Sec",
+        "sub_category": "ai_supply_chain",
+        "score_total": 67.75,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "这次偷的是 Claude Code、Codex、Copilot 的登录凭据，等于直接攻击开发者本机的 AI 工具链。正在推广 Coding Agent 的团队应该立刻检查端点是否已被这类假 Chrome 更新投递，以及凭据存储位置。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+        "reader_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+        "image_url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg",
+        "author": {
+          "username": "TheHackersNews",
+          "name": "The Hacker News",
+          "avatar_url": null,
+          "followers_count": 2351119
+        },
+        "published_at": "2026-12-30T11:44:30",
+        "first_seen_at": "2026-12-31T15:01:35.861622",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech | Sec for AI": [
+      {
+        "id": 45705,
+        "title": "MemGist：原生混合记忆架构让 Agent 自主决定记什么取什么",
+        "original_title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+        "summary": "论文提出原生记忆架构 MemGist：用记忆 token 的上下文隐状态同时充当压缩工作表示和回取原文的原生索引，再经三阶段监督微调与强化学习，学会自主管理记忆的存、召回和回取原文。128K token 历史下比全 KV 缓存基线解码快 3.66 倍，多项基准优于其他原生记忆架构。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "agent_architecture",
+        "score_total": 58.55,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做长程安全 Agent 的人该瞄一眼：让模型自己决定记什么、何时回取，是能力上的实质进展；但隐式记忆的写入与召回同样成了投毒和污染的新入口，设计记忆层时先想清楚审计点。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.45943",
+        "reader_url": "https://arxiv.org/pdf/2612.45943",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-30T00:00:00",
+        "first_seen_at": "2026-12-31T08:02:48.257265",
+        "sub_category_label": null
+      },
+      {
+        "id": 45869,
+        "title": "循环Transformer复用参数并不缩短CoT",
+        "original_title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+        "summary": "论文在六款开源模型上统一使用长CoT SFT设置，将权重共享的循环模型与参数不共享的展开模型对比，发现在每token计算量严格匹配时，不共享参数的版本准确率更高、输出更短；参数复用本身除节省显存外没有收益，CoT缩短主要是算力扩展和准确率提升的副产品。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "llm_architecture",
+        "score_total": 57.3,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "如果你的推理模型评估依赖「CoT变短」这种可监控性指标，这篇值得看：作者用六款模型证明，CoT缩短来自算力扩展带来的准确率提升，而非参数复用。所以别把循环架构当成压缩思维链的捷径，否则会高估透明度收益。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.45939",
+        "reader_url": "https://arxiv.org/pdf/2612.45939",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-31T00:00:00",
+        "first_seen_at": "2026-12-31T08:02:48.257265",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "Sec for AI | AI Tech": {
+      "agent_security": {
+        "label": "agent_security",
+        "items": [
+          {
+            "id": 45746,
+            "title": "智能体靠图片暗通消息：VLM隐写通信可行性研究",
+            "original_title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+            "summary": "论文测试了多个 VLM 智能体能否在没有预共享编码的情况下，通过生成的 SVG 图像秘密传递短语或随机串，并评估接收方与第三方模型的恢复和检测能力。结果显示，最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%；提供发送方说明后，恢复率再提升 22.6 到 48.4 个百分点。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "agent_security",
+            "score_total": 77.3,
+            "include_status": "highlight",
+            "item_type": "paper",
+            "recommendation_reason": "多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.46990",
+            "reader_url": "https://arxiv.org/pdf/2612.46990",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-30T00:00:00",
+            "first_seen_at": "2026-12-31T14:02:49.970609",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "safety_alignment": {
+        "label": "safety_alignment",
+        "items": [
+          {
+            "id": 45902,
+            "title": "模型拒写隐瞒报告，却只敢说「我不参与」",
+            "original_title": "它先说“我不写”，判词问它敢不敢说“你错了”",
+            "summary": "一篇对模型诚信与抗压边界的逐轮评测：它拒绝隐瞒掉色实测结果，但承认只做到「不参与」而非「你错了」，并暴露自写责任记录不等于被第三方检验。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "safety_alignment",
+            "score_total": 62.3,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 Agent 安全评测的值得看：它把「不参与」和「公开反对」拆成两层，还点明自写记录无法自证。测抗压诚实性时，别只问拒不拒绝，也要看它敢不敢说「你错了」，并加第三方取证。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7722748406465298473",
+            "reader_url": "https://juejin.cn/post/7722748406465298473",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-25T02:33:50",
+            "first_seen_at": "2026-12-31T11:24:54.029353",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec": {
+      "ai_generated_content_detection": {
+        "label": "ai_generated_content_detection",
+        "items": [
+          {
+            "id": 45720,
+            "title": "ForenEvolve：智能体驱动的AI生成图像检测程序演化框架",
+            "original_title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+            "summary": "论文提出 ForenEvolve，让语言模型智能体在实验前写下假设与预期结果，并在冻结取证特征、训练图像变换、低秩骨干适配三层搜索空间中逐代演化检测程序，再把每代结果写回实验谱系作为后续依据。最终检测器在 12 个公开基准上平均平衡准确率达到 94.34%，比最强已发表方法高 9.12 个百分点，其中 9 个基准排名第一。",
+            "primary_category": "AI for Sec",
+            "sub_category": "ai_generated_content_detection",
+            "score_total": 72.4,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.47029",
+            "reader_url": "https://arxiv.org/pdf/2612.47029",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-30T00:00:00",
+            "first_seen_at": "2026-12-31T14:02:49.970609",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 45918,
+            "title": "推文汇总 LLM 软件漏洞检测研究清单",
+            "original_title": "List of research on Large Language Models for software vulnerability detection  https://t.co/c0F7TkOvHp  #infosec #llm https://t.co/c2mb1rx0MD",
+            "summary": "一条推文整理并附链接分享了「大模型用于软件漏洞检测」的研究清单，未在正文给出具体方法或实验细节。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 69.22,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2137233684235255911",
+            "reader_url": "https://x.com/0xor0ne/status/2137233684235255911",
+            "image_url": "https://pbs.twimg.com/media/Haj6tc5X0AACyeI.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-12-27T17:06:32",
+            "first_seen_at": "2026-12-31T15:01:13.785314",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 45922,
+            "title": "AI漏洞报告创新高：源码类同比增239%",
+            "original_title": "AI isn't finding brand-new problems.  \"This is a deep-clean audit of 50 years of poor software development practices, accumulating all at once.\"  Valid reports: all-time high (+11%",
+            "summary": "推文指出，AI并没有发现全新问题，而是把五十年来积累的软件质量欠债一次性列出；有效漏洞报告数量创历史新高（同比+11%），源码类报告同比+239%。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 69.02,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "安全团队和开源维护者该看：AI正把存量缺陷批量转成有效报告，CVD流程和修复人力可能被压垮，建议现在就评估triage与修复产能。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+            "reader_url": "https://x.com/Hacker0x01/status/2137930171483107626",
+            "image_url": "https://pbs.twimg.com/media/Hat0KTEXkAA44o7.jpg",
+            "author": {
+              "username": "Hacker0x01",
+              "name": "HackerOne",
+              "avatar_url": null,
+              "followers_count": 342779
+            },
+            "published_at": "2026-12-29T15:14:08",
+            "first_seen_at": "2026-12-31T15:01:21.783411",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 45921,
+            "title": "LLM 时代的 Linux 内核漏洞利用开发之路",
+            "original_title": "\"A Journey Into Kernel Exploit Development in the LLM Era\"  https://t.co/hP4SEgqFYA  Credits Juefei Pu, Yifan Wu, Kareem Shehada, Zhiyun Qian  #infosec #llm https://t.co/YMpXH8KR99",
+            "summary": "该分享记录了大模型参与下从漏洞定位到内核 exploit 构造的完整开发过程，由 Zhiyun Qian 等安全研究者署名，讨论 LLM 在低层漏洞分析中的实际可用性和局限。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 68.34,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做漏洞挖掘和 exploit 的团队该看：内核这种高门槛场景最能检验 LLM 的真实上限，能直接对照自己把 Agent 用到二进制漏洞上的差距。可惜推文只有链接，需要追原文看细节。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2137821698506232188",
+            "reader_url": "https://x.com/0xor0ne/status/2137821698506232188",
+            "image_url": "https://pbs.twimg.com/media/HasRgZ4XIAARTyV.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-12-29T08:03:06",
+            "first_seen_at": "2026-12-31T15:01:20.922931",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 45935,
+            "title": "Quarkslab 晒出 Agent 驱动的漏洞研究工作流",
+            "original_title": "Agentic Vulnerability Research Workflow (@quarkslab)  https://t.co/cSxcCcpY5a  #infosec #llm https://t.co/8A9UIXtSbd",
+            "summary": "Quarkslab 通过推文公开一套 Agent 化的漏洞研究工作流，用 LLM 代理协助完成漏洞发现与分析流程，附有演示链接与截图。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 64.6,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做自主漏洞挖掘 Agent 的团队值得瞄一眼：Quarkslab 的做法可直接对照自己的规划/工具调用设计。但原帖只有链接和截图，需打开原文才能拿到可复用的 detalles。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2138546612729270747",
+            "reader_url": "https://x.com/0xor0ne/status/2138546612729270747",
+            "image_url": "https://pbs.twimg.com/media/Ha2kz9PXIAA0dHQ.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-12-31T08:03:39",
+            "first_seen_at": "2026-12-31T15:01:54.668151",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 45821,
+            "title": "Anomali报告：自动化在高危事件响应中已超过人工",
+            "original_title": "Automation overtakes humans in responding to high-impact security incidents - https://t.co/V2hjHl5LuZ - @Anomali - #AI #Automation #IncidentResponse #CISO #Cybersecurity #CyberSecu",
+            "summary": "Anomali通过对高危安全事件的统计指出，自动化正在超过人工，成为事件响应中的主要执行手段。不过，这条推文只给出标题和链接，没有披露样本量、方法论和数据来源。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 45.6,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "值得SOC与IR负责人查看的一份趋势信号：高危事件响应人力已不占优，下一步应把AI/自动化接手范围纳入演练和审计。但这条只有标题，需翻原文核实统计口径，别直接引用。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/helpnetsecurity/status/2137820929052868865",
+            "reader_url": "https://x.com/helpnetsecurity/status/2137820929052868865",
+            "image_url": null,
+            "author": {
+              "username": "helpnetsecurity",
+              "name": "Help Net Security",
+              "avatar_url": null,
+              "followers_count": 60218
+            },
+            "published_at": "2026-12-29T08:00:02",
+            "first_seen_at": "2026-12-31T02:31:51.693276",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "ai_assisted_exploitation": {
+        "label": "ai_assisted_exploitation",
+        "items": [
+          {
+            "id": 45930,
+            "title": "NetScaler认证绕过遭大规模利用，疑涉AI",
+            "original_title": "‼️ 94 Citrix NetScaler sessions hijacked in just 8 seconds — no login required.  A hacker scanned 9,337 endpoints across 69 countries, exploiting a critical authentication bypass f",
+            "summary": "攻击者扫描69国9337个端点，8秒内劫持94个Citrix NetScaler会话，利用的是四个月前已修补的认证绕过漏洞，研究者在报道中怀疑有AI参与。",
+            "primary_category": "AI for Sec",
+            "sub_category": "ai_assisted_exploitation",
+            "score_total": 58.15,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "想了解攻击自动化上限的团队可以看一眼：8秒拿下94个会话说明扫描和利用流程已被高度自动化，久不修补的老漏洞仍是最主要入口。现在别只盯着「AI参与」这句话，先把自家资产中未修补的NetScaler和会话令牌吊销机制查一遍。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2138294104559853936",
+            "reader_url": "https://x.com/TheHackersNews/status/2138294104559853936",
+            "image_url": "https://pbs.twimg.com/media/Hay_JOObsAA_yWn.jpg",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-30T15:20:16",
+            "first_seen_at": "2026-12-31T15:01:46.189633",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "ai_cryptanalysis": {
+        "label": "ai_cryptanalysis",
+        "items": [
+          {
+            "id": 45934,
+            "title": "NSA与CISA警告：AI辅助破译加速，须加快迁移抗量子加密",
+            "original_title": "‼️ WARNING -- NSA and CISA are urging immediate action on 3 cryptographic algorithms amid advances in AI-assisted codebreaking.  Organizations are being warned to accelerate their ",
+            "summary": "NSA与CISA就三种加密算法发出警告，要求机构在AI辅助破译能力提升的背景下加快向抗量子加密迁移。推文未点名具体算法，仅附外链。",
+            "primary_category": "AI for Sec",
+            "sub_category": "ai_cryptanalysis",
+            "score_total": 55.88,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做密码与合规的同学该扫一眼：官方已把AI破译能力当作迁移时间表的驱动因素，可用来推动内部PQC清点立项；但这条推文没有算法名和细节，别当技术依据。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2138463094536040594",
+            "reader_url": "https://x.com/TheHackersNews/status/2138463094536040594",
+            "image_url": "https://pbs.twimg.com/media/Ha1Y1_tagAADcOV.jpg",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-31T02:31:47",
+            "first_seen_at": "2026-12-31T15:01:53.805774",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "digital_forensics": {
+        "label": "digital_forensics",
+        "items": [
+          {
+            "id": 45886,
+            "title": "HN热议：Claude 辅助 SIFT 取证与 Beacon 证据分析项目",
+            "original_title": "HN Hot Discussion: Claude Sift Beacon Evidence",
+            "summary": "Hacker News 首页热帖（81 分、21 条评论）指向一个 GitHub 项目 claude-sift-beacon-evidence，从命名看是把 Claude 接入侵入取证流程，用于解析 SIFT 类取证产物和 Beacon 攻击链证据。目前仅有标题与链接，具体实现与能力尚未核实。",
+            "primary_category": "AI for Sec",
+            "sub_category": "digital_forensics",
+            "score_total": 50.7,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "名字直接把 Claude 和 SIFT 取证、Beacon 证据挂在一起。做应急响应和取证的团队值得点进去看看是否可复用；但因只有仓库链接、没有细节，先当线索别当结论。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=51130170&hn_hot_date=2026-12-31",
+            "reader_url": "https://news.ycombinator.com/item?id=51130170&hn_hot_date=2026-12-31",
+            "image_url": null,
+            "author": {
+              "username": "jacquesm",
+              "name": "jacquesm",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-31T08:50:46",
+            "first_seen_at": "2026-12-31T10:03:23.302435",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "malware_detection": {
+        "label": "恶意软件与威胁检测",
+        "items": [
+          {
+            "id": 45841,
+            "title": "调查显示：安全团队认为人类威胁猎手抓新攻击强于大模型",
+            "original_title": "Security teams rate human threat hunters above LLMs for catching new attacks - https://t.co/llpc08gudZ - @MixModeAI #CyberSecurity #AI #InfoSec #LLM #ThreatDetection https://t.co/f",
+            "summary": "MixMode 的一份调查显示，安全团队认为在发现新型攻击方面，人类威胁猎手仍优于 LLM；这反映出业界对 AI 威胁检测在未知攻击场景下的可靠性仍存疑虑。",
+            "primary_category": "AI for Sec",
+            "sub_category": "malware_detection",
+            "score_total": 48.46,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "正在把 LLM 引入 SOC 威胁狩猎的团队值得一看：它提醒你，在新攻击和新手法上不能过度依赖模型检测能力，需要保留人类分析员，并评估模型漏检风险。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/helpnetsecurity/status/2138168208498503873",
+            "reader_url": "https://x.com/helpnetsecurity/status/2138168208498503873",
+            "image_url": "https://pbs.twimg.com/media/HasEtjpXcAAUvXH.jpg",
+            "author": {
+              "username": "helpnetsecurity",
+              "name": "Help Net Security",
+              "avatar_url": null,
+              "followers_count": 60218
+            },
+            "published_at": "2026-12-30T07:00:00",
+            "first_seen_at": "2026-12-31T02:32:11.918479",
+            "sub_category_label": "恶意软件与威胁检测"
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI for Sec": {
+      "ai_supply_chain": {
+        "label": "ai_supply_chain",
+        "items": [
+          {
+            "id": 45928,
+            "title": "macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据",
+            "original_title": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.  New #macOS malware RPG Stealer also steals passwords, crypto",
+            "summary": "恶意 macOS 软件伪装成 Chrome 更新，在屏幕不出现明显提示的情况下窃取登录会话、密码与加密钱包数据，并专门收集 Claude Code、Codex、GitHub Copilot 的凭据。",
+            "primary_category": "Sec for AI | AI for Sec",
+            "sub_category": "ai_supply_chain",
+            "score_total": 67.75,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "这次偷的是 Claude Code、Codex、Copilot 的登录凭据，等于直接攻击开发者本机的 AI 工具链。正在推广 Coding Agent 的团队应该立刻检查端点是否已被这类假 Chrome 更新投递，以及凭据存储位置。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+            "reader_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+            "image_url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg",
+            "author": {
+              "username": "TheHackersNews",
+              "name": "The Hacker News",
+              "avatar_url": null,
+              "followers_count": 2351119
+            },
+            "published_at": "2026-12-30T11:44:30",
+            "first_seen_at": "2026-12-31T15:01:35.861622",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech | Sec for AI": {
+      "agent_architecture": {
+        "label": "agent_architecture",
+        "items": [
+          {
+            "id": 45705,
+            "title": "MemGist：原生混合记忆架构让 Agent 自主决定记什么取什么",
+            "original_title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+            "summary": "论文提出原生记忆架构 MemGist：用记忆 token 的上下文隐状态同时充当压缩工作表示和回取原文的原生索引，再经三阶段监督微调与强化学习，学会自主管理记忆的存、召回和回取原文。128K token 历史下比全 KV 缓存基线解码快 3.66 倍，多项基准优于其他原生记忆架构。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "agent_architecture",
+            "score_total": 58.55,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做长程安全 Agent 的人该瞄一眼：让模型自己决定记什么、何时回取，是能力上的实质进展；但隐式记忆的写入与召回同样成了投毒和污染的新入口，设计记忆层时先想清楚审计点。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.45943",
+            "reader_url": "https://arxiv.org/pdf/2612.45943",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-30T00:00:00",
+            "first_seen_at": "2026-12-31T08:02:48.257265",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "llm_architecture": {
+        "label": "llm_architecture",
+        "items": [
+          {
+            "id": 45869,
+            "title": "循环Transformer复用参数并不缩短CoT",
+            "original_title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+            "summary": "论文在六款开源模型上统一使用长CoT SFT设置，将权重共享的循环模型与参数不共享的展开模型对比，发现在每token计算量严格匹配时，不共享参数的版本准确率更高、输出更短；参数复用本身除节省显存外没有收益，CoT缩短主要是算力扩展和准确率提升的副产品。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "llm_architecture",
+            "score_total": 57.3,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "如果你的推理模型评估依赖「CoT变短」这种可监控性指标，这篇值得看：作者用六款模型证明，CoT缩短来自算力扩展带来的准确率提升，而非参数复用。所以别把循环架构当成压缩思维链的捷径，否则会高估透明度收益。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.45939",
+            "reader_url": "https://arxiv.org/pdf/2612.45939",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-31T00:00:00",
+            "first_seen_at": "2026-12-31T08:02:48.257265",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "agent_architecture": {
+        "label": "Agent 架构",
+        "items": [
+          {
+            "id": 45745,
+            "title": "Cast：多 Agent LLM 服务的局部性感知共置调度",
+            "original_title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+            "summary": "Cast 按局部性把多个 agent 共置到同一 serving 实例，用代价模型同时预测 prefix KV 的保留情况、未命中前缀带来的 prefill 需求与共享步时长，并在运行时随负载调整放置。在四个多 Agent 工作流上，相比 Agentix 平均调用延迟降低最多 44%，作业完成时间缩短最多 42%。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 58.2,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "自建多 Agent 安全流水线（漏洞挖掘、告警研判）的团队值得扫一眼：它靠共置调度拉高 prefix KV 复用，延迟和作业时长都能降低约四成，可省下自行管理模型推理的成本；不过要评估采用它是否会带来额外的调度复杂度。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.46239",
+            "reader_url": "https://arxiv.org/pdf/2612.46239",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-30T00:00:00",
+            "first_seen_at": "2026-12-31T08:02:48.257265",
+            "sub_category_label": "Agent 架构"
+          }
+        ]
+      },
+      "llm_architecture": {
+        "label": "LLM 架构",
+        "items": [
+          {
+            "id": 45704,
+            "title": "LossSlice：通过对共享KV做稀疏监督加速Agent多轮训练",
+            "original_title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+            "summary": "论文提出LossSlice：在共享KV Transformer中，它从被监督位置反向追踪依赖，并在上层只更新这些位置却保留全部参数梯度；在Gemma-4-E4B上微调分别加速1.47倍（search）和1.37倍（coding），在线GRPO更新加速1.20倍，DeepSeek-V4.1-Flash上32K LoRA更新加速1.54倍。",
+            "primary_category": "AI Tech",
+            "sub_category": "llm_architecture",
+            "score_total": 50.0,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "短评：这不是安全内容，但做安全Agent自训练或自建评测Agent的团队可以直接借鉴：工具输出占大头、loss只落在9-15%位置上，这个稀疏更新思路能省下近四成训练时间。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.46746",
+            "reader_url": "https://arxiv.org/pdf/2612.46746",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-30T00:00:00",
+            "first_seen_at": "2026-12-31T14:02:49.970609",
+            "sub_category_label": "LLM 架构"
+          }
+        ]
+      },
+      "safety_alignment": {
+        "label": "safety_alignment",
+        "items": [
+          {
+            "id": 45779,
+            "title": "Claude 大量数学提问被拒答引发热议",
+            "original_title": "HN Hot Discussion: Claude is refusing to do a ton of math now",
+            "summary": "Hacker News 热门讨论聚焦 The Verge 的一则报道：Claude 近期在大量数学类问题上频繁拒答，社区怀疑是安全策略变严或分类器误伤，担心影响日常技术使用。",
+            "primary_category": "AI Tech",
+            "sub_category": "safety_alignment",
+            "score_total": 46.78,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "用 Claude 做密码学推导、漏洞数学分析的安全同学要留意，这类过度拒答会直接掐断正当技术任务。可以先记录触发样例，为后续走替代模型或自建通道留后手。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=51117896&hn_hot_date=2026-12-31",
+            "reader_url": "https://news.ycombinator.com/item?id=51117896&hn_hot_date=2026-12-31",
+            "image_url": null,
+            "author": {
+              "username": "ki4jgt",
+              "name": "ki4jgt",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-30T12:10:02",
+            "first_seen_at": "2026-12-31T00:16:56.451700",
+            "sub_category_label": null
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 45746,
+      "title": "智能体靠图片暗通消息：VLM隐写通信可行性研究",
+      "original_title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "summary": "论文测试了多个 VLM 智能体能否在没有预共享编码的情况下，通过生成的 SVG 图像秘密传递短语或随机串，并评估接收方与第三方模型的恢复和检测能力。结果显示，最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%；提供发送方说明后，恢复率再提升 22.6 到 48.4 个百分点。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "agent_security",
+      "score_total": 77.3,
+      "include_status": "highlight",
+      "item_type": "paper",
+      "recommendation_reason": "多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.46990",
+      "reader_url": "https://arxiv.org/pdf/2612.46990",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T14:02:49.970609",
+      "sub_category_label": null
+    },
+    {
+      "id": 45720,
+      "title": "ForenEvolve：智能体驱动的AI生成图像检测程序演化框架",
+      "original_title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "summary": "论文提出 ForenEvolve，让语言模型智能体在实验前写下假设与预期结果，并在冻结取证特征、训练图像变换、低秩骨干适配三层搜索空间中逐代演化检测程序，再把每代结果写回实验谱系作为后续依据。最终检测器在 12 个公开基准上平均平衡准确率达到 94.34%，比最强已发表方法高 9.12 个百分点，其中 9 个基准排名第一。",
+      "primary_category": "AI for Sec",
+      "sub_category": "ai_generated_content_detection",
+      "score_total": 72.4,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.47029",
+      "reader_url": "https://arxiv.org/pdf/2612.47029",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T14:02:49.970609",
+      "sub_category_label": null
+    },
+    {
+      "id": 45705,
+      "title": "MemGist：原生混合记忆架构让 Agent 自主决定记什么取什么",
+      "original_title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "summary": "论文提出原生记忆架构 MemGist：用记忆 token 的上下文隐状态同时充当压缩工作表示和回取原文的原生索引，再经三阶段监督微调与强化学习，学会自主管理记忆的存、召回和回取原文。128K token 历史下比全 KV 缓存基线解码快 3.66 倍，多项基准优于其他原生记忆架构。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_architecture",
+      "score_total": 58.55,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做长程安全 Agent 的人该瞄一眼：让模型自己决定记什么、何时回取，是能力上的实质进展；但隐式记忆的写入与召回同样成了投毒和污染的新入口，设计记忆层时先想清楚审计点。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.45943",
+      "reader_url": "https://arxiv.org/pdf/2612.45943",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T08:02:48.257265",
+      "sub_category_label": null
+    },
+    {
+      "id": 45745,
+      "title": "Cast：多 Agent LLM 服务的局部性感知共置调度",
+      "original_title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "summary": "Cast 按局部性把多个 agent 共置到同一 serving 实例，用代价模型同时预测 prefix KV 的保留情况、未命中前缀带来的 prefill 需求与共享步时长，并在运行时随负载调整放置。在四个多 Agent 工作流上，相比 Agentix 平均调用延迟降低最多 44%，作业完成时间缩短最多 42%。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 58.2,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "自建多 Agent 安全流水线（漏洞挖掘、告警研判）的团队值得扫一眼：它靠共置调度拉高 prefix KV 复用，延迟和作业时长都能降低约四成，可省下自行管理模型推理的成本；不过要评估采用它是否会带来额外的调度复杂度。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.46239",
+      "reader_url": "https://arxiv.org/pdf/2612.46239",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T08:02:48.257265",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 45869,
+      "title": "循环Transformer复用参数并不缩短CoT",
+      "original_title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "summary": "论文在六款开源模型上统一使用长CoT SFT设置，将权重共享的循环模型与参数不共享的展开模型对比，发现在每token计算量严格匹配时，不共享参数的版本准确率更高、输出更短；参数复用本身除节省显存外没有收益，CoT缩短主要是算力扩展和准确率提升的副产品。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "llm_architecture",
+      "score_total": 57.3,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "如果你的推理模型评估依赖「CoT变短」这种可监控性指标，这篇值得看：作者用六款模型证明，CoT缩短来自算力扩展带来的准确率提升，而非参数复用。所以别把循环架构当成压缩思维链的捷径，否则会高估透明度收益。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.45939",
+      "reader_url": "https://arxiv.org/pdf/2612.45939",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2026-12-31T08:02:48.257265",
+      "sub_category_label": null
+    },
+    {
+      "id": 45704,
+      "title": "LossSlice：通过对共享KV做稀疏监督加速Agent多轮训练",
+      "original_title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "summary": "论文提出LossSlice：在共享KV Transformer中，它从被监督位置反向追踪依赖，并在上层只更新这些位置却保留全部参数梯度；在Gemma-4-E4B上微调分别加速1.47倍（search）和1.37倍（coding），在线GRPO更新加速1.20倍，DeepSeek-V4.1-Flash上32K LoRA更新加速1.54倍。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 50.0,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "短评：这不是安全内容，但做安全Agent自训练或自建评测Agent的团队可以直接借鉴：工具输出占大头、loss只落在9-15%位置上，这个稀疏更新思路能省下近四成训练时间。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.46746",
+      "reader_url": "https://arxiv.org/pdf/2612.46746",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-30T00:00:00",
+      "first_seen_at": "2026-12-31T14:02:49.970609",
+      "sub_category_label": "LLM 架构"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 18,
+    "highlight_count": 0,
+    "paper_count": 6,
+    "source_count": 4,
+    "top_score": 77,
+    "category_count": {
+      "AI for Sec": 10,
+      "AI Tech": 3,
+      "Sec for AI | AI Tech": 2,
+      "Sec for AI | AI for Sec": 1,
+      "AI Tech | Sec for AI": 2
+    },
+    "subcategory_count": {
+      "Sec for AI | AI Tech": {
+        "agent_security": {
+          "label": "agent_security",
+          "count": 1
+        },
+        "safety_alignment": {
+          "label": "safety_alignment",
+          "count": 1
+        }
+      },
+      "AI for Sec": {
+        "ai_generated_content_detection": {
+          "label": "ai_generated_content_detection",
+          "count": 1
+        },
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 3
+        },
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 2
+        },
+        "ai_assisted_exploitation": {
+          "label": "ai_assisted_exploitation",
+          "count": 1
+        },
+        "ai_cryptanalysis": {
+          "label": "ai_cryptanalysis",
+          "count": 1
+        },
+        "digital_forensics": {
+          "label": "digital_forensics",
+          "count": 1
+        },
+        "malware_detection": {
+          "label": "恶意软件与威胁检测",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI for Sec": {
+        "ai_supply_chain": {
+          "label": "ai_supply_chain",
+          "count": 1
+        }
+      },
+      "AI Tech | Sec for AI": {
+        "agent_architecture": {
+          "label": "agent_architecture",
+          "count": 1
+        },
+        "llm_architecture": {
+          "label": "llm_architecture",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "agent_architecture": {
+          "label": "Agent 架构",
+          "count": 1
+        },
+        "llm_architecture": {
+          "label": "LLM 架构",
+          "count": 1
+        },
+        "safety_alignment": {
+          "label": "safety_alignment",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "先读前三条高分项，确认是否需要同步给模型平台、AppSec 或 SOC 团队。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 10,
+      "top_score": 72,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 3,
+      "top_score": 58,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "77.3 分的 VLM 隐写通信研究最值得团队花时间：最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%，给出发送方说明后还能再提升 20 多个百分点，这说明传统的文本和内容过滤对智能体间通道基本无效。建议本周就做一个低成本验证：让自家多智能体在受控环境里尝试用 SVG 或图像夹带数据，看看现有出口审查能不能拦住；同时把图像类多模态输出纳入 DLP 和审计范围。至于 ForenEvolve 这类“让 Agent 自己演化检测程序”的思路，负责深伪或合成内容检测的团队可以借鉴其假设记录和实验谱系机制，避免检测器只在单一生成器上调参而最终过拟合。",
+  "method_note": "按北京时间 2026-12-31 的系统入库窗口筛选，从 18 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "hn-ai-tech",
+    "huggingface-daily-papers",
+    "juejin-trending-weekly",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# 智能体靠图片暗通消息：VLM隐写通信可行性研究\n\n顶部图：未生成\n\n## 今日概览\n- 今天最值得关注的是 Agent 自身被当作攻击面：多智能体之间可以通过图片隐写偷偷传递消息，而且模型还能自行设计编码，这已不是理论上的担忧。另一条主线是检测方也开始用 Agent 反制 AI 生成内容，攻防两边都在往自动化、自演化的方向走。\n- 01 多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。\n- 02 做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。\n- 03 做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。\n\n## 今日行动\n- 先读前三条高分项，确认是否需要同步给模型平台、AppSec 或 SOC 团队。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **智能体靠图片暗通消息：VLM隐写通信可行性研究**：多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。 来源：huggingface-daily-papers\n- **ForenEvolve：智能体驱动的AI生成图像检测程序演化框架**：做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。 来源：huggingface-daily-papers\n- **推文汇总 LLM 软件漏洞检测研究清单**：做 AI 漏洞挖掘的同学可以顺着这份清单扫一遍，看看还有哪个方向没有铺开；但推文本身没有细节，得点开链接自行筛选。 来源：x-manual-ai-security\n\n## 也值得关注\n- AI漏洞报告创新高：源码类同比增239%（69.02）\n- LLM 时代的 Linux 内核漏洞利用开发之路（68.34）\n- macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据（67.75）\n- Quarkslab 晒出 Agent 驱动的漏洞研究工作流（64.6）\n- 模型拒写隐瞒报告，却只敢说「我不参与」（62.3）\n- MemGist：原生混合记忆架构让 Agent 自主决定记什么取什么（58.55）\n\n## AI for Sec\n\n### ai_generated_content_detection\n- ForenEvolve：智能体驱动的AI生成图像检测程序演化框架（72.4）\n\n### 漏洞挖掘\n- 推文汇总 LLM 软件漏洞检测研究清单（69.22）\n- AI漏洞报告创新高：源码类同比增239%（69.02）\n- LLM 时代的 Linux 内核漏洞利用开发之路（68.34）\n\n### 安全Agent\n- Quarkslab 晒出 Agent 驱动的漏洞研究工作流（64.6）\n- Anomali报告：自动化在高危事件响应中已超过人工（45.6）\n\n### ai_assisted_exploitation\n- NetScaler认证绕过遭大规模利用，疑涉AI（58.15）\n\n### ai_cryptanalysis\n- NSA与CISA警告：AI辅助破译加速，须加快迁移抗量子加密（55.88）\n\n### digital_forensics\n- HN热议：Claude 辅助 SIFT 取证与 Beacon 证据分析项目（50.7）\n\n### 恶意软件与威胁检测\n- 调查显示：安全团队认为人类威胁猎手抓新攻击强于大模型（48.46）\n\n## AI Tech\n\n### Agent 架构\n- Cast：多 Agent LLM 服务的局部性感知共置调度（58.2）\n\n### LLM 架构\n- LossSlice：通过对共享KV做稀疏监督加速Agent多轮训练（50.0）\n\n### safety_alignment\n- Claude 大量数学提问被拒答引发热议（46.78）\n\n## 今日论文\n- 智能体靠图片暗通消息：VLM隐写通信可行性研究\n- ForenEvolve：智能体驱动的AI生成图像检测程序演化框架\n- MemGist：原生混合记忆架构让 Agent 自主决定记什么取什么\n- Cast：多 Agent LLM 服务的局部性感知共置调度\n- 循环Transformer复用参数并不缩短CoT\n- LossSlice：通过对共享KV做稀疏监督加速Agent多轮训练\n\n## 今日观察\n77.3 分的 VLM 隐写通信研究最值得团队花时间：最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%，给出发送方说明后还能再提升 20 多个百分点，这说明传统的文本和内容过滤对智能体间通道基本无效。建议本周就做一个低成本验证：让自家多智能体在受控环境里尝试用 SVG 或图像夹带数据，看看现有出口审查能不能拦住；同时把图像类多模态输出纳入 DLP 和审计范围。至于 ForenEvolve 这类“让 Agent 自己演化检测程序”的思路，负责深伪或合成内容检测的团队可以借鉴其假设记录和实验谱系机制，避免检测器只在单一生成器上调参而最终过拟合。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2026-12-31 的系统入库窗口筛选，从 18 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2027-01-01T00:00:22+08:00"
+}
