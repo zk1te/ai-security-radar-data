@@ -1,33 +1,9 @@
 {
-  "updated_at": "2027-01-01T20:07:22+08:00",
+  "updated_at": "2027-01-01T20:37:47+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 9,
   "items": [
-    {
-      "id": 45992,
-      "title": "HN 热议开源 Artex：AI 自主渗透测试系统",
-      "original_title": "HN Hot Discussion: Artex: AI autonomous penetration testing system",
-      "summary": "Hacker News 上开源项目 Artex（BaaRai/ARTEX）获得 220 分、82 条评论，定位为 AI 自主渗透测试系统。",
-      "primary_category": "AI for Sec",
-      "sub_category": "security_agent",
-      "score_total": 80.5,
-      "include_status": "highlight",
-      "item_type": "news",
-      "recommendation_reason": "做渗透测试自动化的人应该关注这条：这是又一个宣称端到端自主渗透测试的开源 Agent。先别信宣传语，去仓库核对工具链、授权边界和误报控制，再决定是否放进实验环境。",
-      "source_id": "hn-ai-security",
-      "canonical_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2027-01-01",
-      "reader_url": "https://news.ycombinator.com/item?id=50846892&hn_hot_date=2027-01-01",
-      "image_url": null,
-      "author": {
-        "username": "lobo_tuerto",
-        "name": "lobo_tuerto",
-        "avatar_url": null
-      },
-      "published_at": "2026-12-11T00:31:36",
-      "first_seen_at": "2027-01-01T00:11:13.109281",
-      "sub_category_label": "安全Agent"
-    },
     {
       "id": 45995,
       "title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
@@ -197,6 +173,31 @@
       "published_at": "2027-01-01T00:00:00",
       "first_seen_at": "2027-01-01T07:18:32.092005",
       "sub_category_label": "模型评测"
+    },
+    {
+      "id": 46060,
+      "title": "新安全评测发布：最强模型 Opus 5.6 仅得 62.34 分",
+      "original_title": "Paper: https://t.co/Enl9jO1pFg  Dataset &amp; 792 public trajectories: https://t.co/W0F6iHC87c  Top model Claude Opus 5.6 averages only 62.34/100",
+      "summary": "一篇新论文公开了安全能力评测数据集与 792 条可复现的公开轨迹，并给出最强 Claude Opus 5.6 平均得分仅 62.34/100 的结果。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_benchmark",
+      "score_total": 62.17,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全评测和 Agent 落地的人都该看一眼：792 条公开轨迹能直接复现比较各家模型的攻防表现，顺带判断自家 Agent 距离实用还差多远，别只看分数就照搬结论。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+      "reader_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+      "image_url": null,
+      "author": {
+        "username": "HuggingPapers",
+        "name": "DailyPapers",
+        "avatar_url": null,
+        "followers_count": 21406
+      },
+      "published_at": "2026-12-31T12:09:29",
+      "first_seen_at": "2027-01-01T08:18:28.843972",
+      "sub_category_label": "安全评测与Benchmark"
     }
   ]
 }
