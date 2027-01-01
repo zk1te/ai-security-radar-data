@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T11:06:40+08:00",
+  "updated_at": "2027-01-01T15:36:50+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 4,
+  "item_count": 5,
   "items": [
     {
       "id": 45992,
@@ -87,6 +87,26 @@
       "published_at": "2026-12-31T23:33:36",
       "first_seen_at": "2027-01-01T00:54:42.951620",
       "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 46030,
+      "title": "webProgramBench：黑盒交互重建真实应用的评测基准",
+      "original_title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "论文提出首个基于执行的黑盒基准：让 Coding Agent 在无法访问源码的情况下主动探索在线参考应用，并重建可部署的完整实现。它用跨层协议同时校验界面、服务和持久化行为，防止仅做前端模拟就通过评测；共 40 个真实应用、1.4 万余条可执行测试。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 62.6,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 评测、自动化黑盒探测或安全测试的人值得看一下：其跨层校验思路能直接借鉴，用来识别“看上去对、实际是假实现”的 Agent 假阳性。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.44359",
+      "reader_url": "https://arxiv.org/pdf/2612.44359",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T07:18:32.092005",
+      "sub_category_label": "模型评测"
     }
   ]
 }
