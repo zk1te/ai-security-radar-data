@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T18:37:16+08:00",
+  "updated_at": "2027-01-01T20:07:22+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 9,
   "items": [
     {
       "id": 45992,
@@ -132,6 +132,71 @@
       "published_at": "2027-01-01T00:48:41.031748",
       "first_seen_at": "2027-01-01T00:49:14.993612",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 46145,
+      "title": "研究者用 Claude Code 逆向 Papercut NG 零日漏洞",
+      "original_title": "Papercut NG zero-day reverse engineering with Claude Code (@KevTheHermit)  https://t.co/oe2r95NMoH  #infosec #llm https://t.co/UaGRGXBPyF",
+      "summary": "安全研究者 @KevTheHermit 展示了用 Claude Code 对 Papercut NG 做零日漏洞逆向分析的过程，并附上原文链接。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 65.12,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和逆向的同行的可以参考：这是把编码 Agent 用在实际零日逆向上的第一手案例，但推文只给了链接，细节需要点进去查看。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2138668621685518478",
+      "reader_url": "https://x.com/0xor0ne/status/2138668621685518478",
+      "image_url": "https://pbs.twimg.com/media/Ha4TxzjXEAAPoxg.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-31T16:08:28",
+      "first_seen_at": "2027-01-01T09:54:46.999130",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 46007,
+      "title": "Grok 5 与开源 River-1-Base 同日发布，训练透明度罕见",
+      "original_title": "Grok 5 and River-1-Base",
+      "summary": "2026 年最后一天，SpaceXSI 发布闭源 Grok 5（1.8 万亿参数循环 Transformer、10 万亿 token、22 万块 GPU 训练 11 天），xAI 前联创的 River 团队同时放出 2.66T 参数（52.8B 激活、1M 上下文）的开放权重模型 River-1-Base，两家都罕见披露了训练算力与硬件利用率细节。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 63.8,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全评测和模型选型的团队值得花五分钟看这两家的参数与训练细节：River-1-Base 可自行下载，是本地漏洞挖掘、Agent 红队实验的新基线；Grok 5 关着门，先了解能力信号即可。",
+      "source_id": "simon-willison",
+      "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "reader_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T23:33:36",
+      "first_seen_at": "2027-01-01T00:54:42.951620",
+      "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 46030,
+      "title": "webProgramBench：黑盒交互重建真实应用的评测基准",
+      "original_title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "论文提出首个基于执行的黑盒基准：让 Coding Agent 在无法访问源码的情况下主动探索在线参考应用，并重建可部署的完整实现。它用跨层协议同时校验界面、服务和持久化行为，防止仅做前端模拟就通过评测；共 40 个真实应用、1.4 万余条可执行测试。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 62.6,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 评测、自动化黑盒探测或安全测试的人值得看一下：其跨层校验思路能直接借鉴，用来识别“看上去对、实际是假实现”的 Agent 假阳性。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.44359",
+      "reader_url": "https://arxiv.org/pdf/2612.44359",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T07:18:32.092005",
+      "sub_category_label": "模型评测"
     }
   ]
 }
