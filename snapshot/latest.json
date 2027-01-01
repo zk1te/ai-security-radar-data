@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T15:36:50+08:00",
+  "updated_at": "2027-01-01T16:06:52+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 5,
+  "item_count": 6,
   "items": [
     {
       "id": 45992,
@@ -47,6 +47,26 @@
       "published_at": "2027-01-01T00:48:38.838487",
       "first_seen_at": "2027-01-01T00:49:03.214356",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 45876,
+      "title": "Dory2.0 4B：单权重可调循环深度的开源语言模型",
+      "original_title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "summary": "Dory2.0 是一个 4B 参数的循环式语言模型，复用共享递归块 1 到 4 次，用自适应 delta 更新与循环位置条件化让同一份权重支持多档推理算力；配合深度蒸馏自举后训练，平均分从 43.3 升至 58.6，并给出 last-loop KV 缓存与自投机解码提速，权重以 BF16/NVFP4/GGUF 开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 66.2,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "关注推理成本的人值得仔细看：单份 4B 权重靠循环次数换精度，还开放三种格式，安全 Agent 的长链任务可以据此测不同循环预算的性价比。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.47240",
+      "reader_url": "https://arxiv.org/pdf/2612.47240",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T08:03:24.210541",
+      "sub_category_label": "LLM 架构"
     },
     {
       "id": 46003,
