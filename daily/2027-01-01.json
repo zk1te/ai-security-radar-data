@@ -1,0 +1,1418 @@
+{
+  "date": "2027-01-01",
+  "candidate_count": 19,
+  "selected_count": 3,
+  "cover_title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
+  "lead_takeaway": "今天最值得看的是几条能跑起来的工具，而不是概念：Shannon 这类开源 AI 渗透工具冲上 GitHub 日榜，白盒 LLM 闭环在 V8 RISC-V64 JIT 上真挖出两个新漏洞，NVIDIA 也放出了 Agent 技能插件的评测与安全扫描工具。主线很明确，AI 安全正在从演示走向可复现的工程流程，接下来的评判标准是误报率、验证能力和部署控制。",
+  "digest_points": [
+    "01 做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。",
+    "02 做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。",
+    "03 做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。"
+  ],
+  "judgement": [
+    "01 做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。",
+    "02 做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。",
+    "03 做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。"
+  ],
+  "top_items": [
+    {
+      "id": 45995,
+      "title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
+      "original_title": "GitHub Trending: KeygraphHQ/shannon gained 207 stars today",
+      "summary": "开源项目 Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具，能读取源码定位攻击面，并实际执行利用链来验证漏洞；它今日进入 GitHub Trending 日榜，单日新增 207 星，总星数约 5.6 万。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.51,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+      "reader_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:48:38.838487",
+      "first_seen_at": "2027-01-01T00:49:03.214356",
+      "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 46150,
+      "title": "白盒 LLM 漏洞挖掘循环在 V8 RISC-V64 JIT 挖出两个新漏洞",
+      "original_title": "White-box LLM bug-hunting loop finds two new bugs in V8's RISC-V64 JI  https://t.co/mlzRjq71I1  #infosec #llm https://t.co/YH8wlzkADg",
+      "summary": "一条推文指向白盒 LLM 漏洞挖掘闭环的实战结果：在 V8 的 RISC-V64 JIT 编译器中发现两个新漏洞。该案例展示了通用大模型结合源码白盒分析与编译反馈，自主发现真实引擎缺陷的可行性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 67.79,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2138908904415277090",
+      "reader_url": "https://x.com/0xor0ne/status/2138908904415277090",
+      "image_url": "https://pbs.twimg.com/media/Ha7uUILWUAIHB7P.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2027-01-01T08:03:16",
+      "first_seen_at": "2027-01-01T09:54:56.458518",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 46168,
+      "title": "NVIDIA 开源 SkillEvaluator：Agent 技能插件评测与安全扫描",
+      "original_title": "GitHub Trending: NVIDIA/SkillEvaluator gained 153 stars today",
+      "summary": "NVIDIA 在 GitHub 开源 SkillEvaluator，用多层质量门、安全扫描、harness 兼容性检查、语义重叠检测和合成评测数据集生成，评估 Agent 技能与插件对 Agent 行为的实际影响，并提供可复用的 CI 模板。项目单日涨 153 星、累计 5372 星。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "ai_supply_chain",
+      "score_total": 67.42,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-01&since=daily",
+      "reader_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-01&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T10:25:23.367602",
+      "first_seen_at": "2027-01-01T10:26:28.887390",
+      "sub_category_label": null
+    }
+  ],
+  "also_worth_attention": [
+    {
+      "id": 45876,
+      "title": "Dory2.0 4B：单权重可调循环深度的开源语言模型",
+      "original_title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "summary": "Dory2.0 是一个 4B 参数的循环式语言模型，复用共享递归块 1 到 4 次，用自适应 delta 更新与循环位置条件化让同一份权重支持多档推理算力；配合深度蒸馏自举后训练，平均分从 43.3 升至 58.6，并给出 last-loop KV 缓存与自投机解码提速，权重以 BF16/NVFP4/GGUF 开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 66.2,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "关注推理成本的人值得仔细看：单份 4B 权重靠循环次数换精度，还开放三种格式，安全 Agent 的长链任务可以据此测不同循环预算的性价比。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.47240",
+      "reader_url": "https://arxiv.org/pdf/2612.47240",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T08:03:24.210541",
+      "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 46145,
+      "title": "研究者用 Claude Code 逆向 Papercut NG 零日漏洞",
+      "original_title": "Papercut NG zero-day reverse engineering with Claude Code (@KevTheHermit)  https://t.co/oe2r95NMoH  #infosec #llm https://t.co/UaGRGXBPyF",
+      "summary": "安全研究者 @KevTheHermit 展示了用 Claude Code 对 Papercut NG 做零日漏洞逆向分析的过程，并附上原文链接。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 65.12,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做漏洞挖掘和逆向的同行的可以参考：这是把编码 Agent 用在实际零日逆向上的第一手案例，但推文只给了链接，细节需要点进去查看。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2138668621685518478",
+      "reader_url": "https://x.com/0xor0ne/status/2138668621685518478",
+      "image_url": "https://pbs.twimg.com/media/Ha4TxzjXEAAPoxg.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2026-12-31T16:08:28",
+      "first_seen_at": "2027-01-01T09:54:46.999130",
+      "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 46007,
+      "title": "Grok 5 与开源 River-1-Base 同日发布，训练透明度罕见",
+      "original_title": "Grok 5 and River-1-Base",
+      "summary": "2026 年最后一天，SpaceXSI 发布闭源 Grok 5（1.8 万亿参数循环 Transformer、10 万亿 token、22 万块 GPU 训练 11 天），xAI 前联创的 River 团队同时放出 2.66T 参数（52.8B 激活、1M 上下文）的开放权重模型 River-1-Base，两家都罕见披露了训练算力与硬件利用率细节。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 63.8,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全评测和模型选型的团队值得花五分钟看这两家的参数与训练细节：River-1-Base 可自行下载，是本地漏洞挖掘、Agent 红队实验的新基线；Grok 5 关着门，先了解能力信号即可。",
+      "source_id": "simon-willison",
+      "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "reader_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T23:33:36",
+      "first_seen_at": "2027-01-01T00:54:42.951620",
+      "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 45877,
+      "title": "多轮FlowBalance：交互Agent的结果驱动自我改进",
+      "original_title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "summary": "论文提出Multi-Turn FlowBalance与Multi-Turn FlowRL，仅对策略动作打分，并用同任务完整回合的终局结果构造训练目标；在ALFWorld与AppWorld八组设置中，该方法相对GRPO最多提升任务成功率4.69和5.91个百分点，并减少状态反复访问与交互开销。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 62.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做自主Agent和自动化安全工作流的人值得看：只用最终结果做信用分配就能压低交互成本、少走回头路，后续自改进型安全Agent的可靠性基线很可能被这套思路抬高。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.48151",
+      "reader_url": "https://arxiv.org/pdf/2612.48151",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T14:03:26.202345",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 46030,
+      "title": "webProgramBench：黑盒交互重建真实应用的评测基准",
+      "original_title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "论文提出首个基于执行的黑盒基准：让 Coding Agent 在无法访问源码的情况下主动探索在线参考应用，并重建可部署的完整实现。它用跨层协议同时校验界面、服务和持久化行为，防止仅做前端模拟就通过评测；共 40 个真实应用、1.4 万余条可执行测试。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 62.6,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 评测、自动化黑盒探测或安全测试的人值得看一下：其跨层校验思路能直接借鉴，用来识别“看上去对、实际是假实现”的 Agent 假阳性。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.44359",
+      "reader_url": "https://arxiv.org/pdf/2612.44359",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T07:18:32.092005",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 46060,
+      "title": "新安全评测发布：最强模型 Opus 5.6 仅得 62.34 分",
+      "original_title": "Paper: https://t.co/Enl9jO1pFg  Dataset &amp; 792 public trajectories: https://t.co/W0F6iHC87c  Top model Claude Opus 5.6 averages only 62.34/100",
+      "summary": "一篇新论文公开了安全能力评测数据集与 792 条可复现的公开轨迹，并给出最强 Claude Opus 5.6 平均得分仅 62.34/100 的结果。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_benchmark",
+      "score_total": 62.17,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做安全评测和 Agent 落地的人都该看一眼：792 条公开轨迹能直接复现比较各家模型的攻防表现，顺带判断自家 Agent 距离实用还差多远，别只看分数就照搬结论。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+      "reader_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+      "image_url": null,
+      "author": {
+        "username": "HuggingPapers",
+        "name": "DailyPapers",
+        "avatar_url": null,
+        "followers_count": 21406
+      },
+      "published_at": "2026-12-31T12:09:29",
+      "first_seen_at": "2027-01-01T08:18:28.843972",
+      "sub_category_label": "安全评测与Benchmark"
+    },
+    {
+      "id": 46190,
+      "title": "VTrace：多模态模型的忠实 token 归因新框架",
+      "original_title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "summary": "论文提出 VTrace，针对 LVLM 现有归因方法中视觉证据被低估、推理路径覆盖不全的问题，构造成对归因并闭式聚合全部前向路径，再用响应似然变化做跨模态校准；在 6 个视觉推理基准上，其归因忠实度优于 7 个基线。",
+      "primary_category": "AI Tech",
+      "sub_category": "interpretability_attribution",
+      "score_total": 58.5,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做多模态红队或模型审计的团队值得扫一眼：它给出了衡量模型究竟依据哪部分图像证据作答的可复现归因方法，能帮助判断回答是真正看图所得，还是靠文本先验推理得出。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2609.37656",
+      "reader_url": "https://arxiv.org/pdf/2609.37656",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T11:23:08.185348",
+      "sub_category_label": null
+    }
+  ],
+  "groups": {
+    "AI for Sec": [
+      {
+        "id": 45995,
+        "title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
+        "original_title": "GitHub Trending: KeygraphHQ/shannon gained 207 stars today",
+        "summary": "开源项目 Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具，能读取源码定位攻击面，并实际执行利用链来验证漏洞；它今日进入 GitHub Trending 日榜，单日新增 207 星，总星数约 5.6 万。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 73.51,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+        "reader_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2027-01-01T00:48:38.838487",
+        "first_seen_at": "2027-01-01T00:49:03.214356",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 46150,
+        "title": "白盒 LLM 漏洞挖掘循环在 V8 RISC-V64 JIT 挖出两个新漏洞",
+        "original_title": "White-box LLM bug-hunting loop finds two new bugs in V8's RISC-V64 JI  https://t.co/mlzRjq71I1  #infosec #llm https://t.co/YH8wlzkADg",
+        "summary": "一条推文指向白盒 LLM 漏洞挖掘闭环的实战结果：在 V8 的 RISC-V64 JIT 编译器中发现两个新漏洞。该案例展示了通用大模型结合源码白盒分析与编译反馈，自主发现真实引擎缺陷的可行性。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 67.79,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/0xor0ne/status/2138908904415277090",
+        "reader_url": "https://x.com/0xor0ne/status/2138908904415277090",
+        "image_url": "https://pbs.twimg.com/media/Ha7uUILWUAIHB7P.jpg",
+        "author": {
+          "username": "0xor0ne",
+          "name": "0xor0ne",
+          "avatar_url": null,
+          "followers_count": 93861
+        },
+        "published_at": "2027-01-01T08:03:16",
+        "first_seen_at": "2027-01-01T09:54:56.458518",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 46145,
+        "title": "研究者用 Claude Code 逆向 Papercut NG 零日漏洞",
+        "original_title": "Papercut NG zero-day reverse engineering with Claude Code (@KevTheHermit)  https://t.co/oe2r95NMoH  #infosec #llm https://t.co/UaGRGXBPyF",
+        "summary": "安全研究者 @KevTheHermit 展示了用 Claude Code 对 Papercut NG 做零日漏洞逆向分析的过程，并附上原文链接。",
+        "primary_category": "AI for Sec",
+        "sub_category": "vuln_discovery",
+        "score_total": 65.12,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做漏洞挖掘和逆向的同行的可以参考：这是把编码 Agent 用在实际零日逆向上的第一手案例，但推文只给了链接，细节需要点进去查看。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/0xor0ne/status/2138668621685518478",
+        "reader_url": "https://x.com/0xor0ne/status/2138668621685518478",
+        "image_url": "https://pbs.twimg.com/media/Ha4TxzjXEAAPoxg.jpg",
+        "author": {
+          "username": "0xor0ne",
+          "name": "0xor0ne",
+          "avatar_url": null,
+          "followers_count": 93861
+        },
+        "published_at": "2026-12-31T16:08:28",
+        "first_seen_at": "2027-01-01T09:54:46.999130",
+        "sub_category_label": "漏洞挖掘"
+      },
+      {
+        "id": 46060,
+        "title": "新安全评测发布：最强模型 Opus 5.6 仅得 62.34 分",
+        "original_title": "Paper: https://t.co/Enl9jO1pFg  Dataset &amp; 792 public trajectories: https://t.co/W0F6iHC87c  Top model Claude Opus 5.6 averages only 62.34/100",
+        "summary": "一篇新论文公开了安全能力评测数据集与 792 条可复现的公开轨迹，并给出最强 Claude Opus 5.6 平均得分仅 62.34/100 的结果。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_benchmark",
+        "score_total": 62.17,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做安全评测和 Agent 落地的人都该看一眼：792 条公开轨迹能直接复现比较各家模型的攻防表现，顺带判断自家 Agent 距离实用还差多远，别只看分数就照搬结论。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+        "reader_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+        "image_url": null,
+        "author": {
+          "username": "HuggingPapers",
+          "name": "DailyPapers",
+          "avatar_url": null,
+          "followers_count": 21406
+        },
+        "published_at": "2026-12-31T12:09:29",
+        "first_seen_at": "2027-01-01T08:18:28.843972",
+        "sub_category_label": "安全评测与Benchmark"
+      },
+      {
+        "id": 46131,
+        "title": "AI 框架 ARTEX 与 Cairn 三小时链式打穿弗吉尼亚州机构",
+        "original_title": "AI-driven frameworks ARTEX and Cairn moved from reconnaissance to privileged access across Virginia state agencies in under three hours—automated exploit chaining, token harvesting",
+        "summary": "TRC 分析称，AI 驱动框架 ARTEX 与 Cairn 在三小时内对弗吉尼亚州多个政府部门完成从侦察到特权访问的全流程，自动串联漏洞利用、令牌收割与 IAM 滥用，几乎无需人工干预；东西向流量未被检测且缺少运行时隔离，成为跨机构及第三方供应商横向移动的关键缺口。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 56.52,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做自动化攻防和红队的人现在就得看：攻击侧 Agent 已把漏洞串联、令牌收割、IAM 滥用拼成三小时闭环。先别只加固边界，去查自己东西向流量的可见性和运行时隔离能不能拦住这种内部横向移动。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/aviatrixtrc/status/2138786654835892632",
+        "reader_url": "https://x.com/aviatrixtrc/status/2138786654835892632",
+        "image_url": null,
+        "author": {
+          "username": "aviatrixtrc",
+          "name": "Aviatrix Threat Research Center",
+          "avatar_url": null,
+          "followers_count": 1977
+        },
+        "published_at": "2026-12-31T23:57:29",
+        "first_seen_at": "2027-01-01T09:28:13.050326",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 46139,
+        "title": "Artex 让「git clone 到 pwn」门槛骤降，OpSec 却近乎裸奔",
+        "original_title": "The upside of Artex is that the FBI is probably going to put up some impressive arrest numbers in 2027. You have people going from git clone to pwn with the Opsec equivalent of wal",
+        "summary": "一条推文讽刺 Artex 这类攻击 Agent 把从克隆仓库到拿下目标的流程压缩到几乎零门槛，但使用者 OpSec 水平极低，等于蒙面都省了直接走进银行抢钱，预测 FBI 在 2027 年会收获一批亮眼逮捕数据。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_agent",
+        "score_total": 56.5,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "攻防两边都该扫一眼：攻击 Agent 正在把漏洞利用从研究技能变成流水线操作，防守方可以用同类门槛重估自家暴露面。但这条只是吐槽，没有工具细节和样本，别当情报用。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/HackingLZ/status/2138803764928933914",
+        "reader_url": "https://x.com/HackingLZ/status/2138803764928933914",
+        "image_url": null,
+        "author": {
+          "username": "HackingLZ",
+          "name": "Justin Elze",
+          "avatar_url": null,
+          "followers_count": 73559
+        },
+        "published_at": "2027-01-01T01:05:29",
+        "first_seen_at": "2027-01-01T09:28:22.223887",
+        "sub_category_label": "安全Agent"
+      },
+      {
+        "id": 46196,
+        "title": "ProjectDiscovery 红队演练泄露凭证并误发签名模板",
+        "original_title": "‼️ ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes  Details: https://t.co/yoEPmqHPIE  ProjectDiscovery’s internal security test spilled into pub",
+        "summary": "ProjectDiscovery 的内部红队测试溢出到公开仓库：nuclei-templates 中来自新建账号的 PR 触发 GitHub Actions 在持有仓库凭证的情况下执行了不可信代码，导致构建凭证暴露，并短暂向 Nuclei 用户分发了签名测试模板。StepSecurity 未发现外部滥用痕迹，但建议受影响团队轮换凭证。",
+        "primary_category": "AI for Sec",
+        "sub_category": "security_tool_supply_chain",
+        "score_total": 53.48,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "用 Nuclei 的团队应立刻轮换相关 CI 凭证，并回查签名模板的来源；给安全工具自身供应链提个醒，红队演练失控比外部攻击更常见，仓库权限隔离要跟上。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/The_Cyber_News/status/2138938007692689562",
+        "reader_url": "https://x.com/The_Cyber_News/status/2138938007692689562",
+        "image_url": "https://pbs.twimg.com/media/Ha8IilTacAAvoro.jpg",
+        "author": {
+          "username": "The_Cyber_News",
+          "name": "Cyber Security News",
+          "avatar_url": null,
+          "followers_count": 73656
+        },
+        "published_at": "2027-01-01T09:58:55",
+        "first_seen_at": "2027-01-01T11:34:10.085537",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech": [
+      {
+        "id": 45876,
+        "title": "Dory2.0 4B：单权重可调循环深度的开源语言模型",
+        "original_title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "summary": "Dory2.0 是一个 4B 参数的循环式语言模型，复用共享递归块 1 到 4 次，用自适应 delta 更新与循环位置条件化让同一份权重支持多档推理算力；配合深度蒸馏自举后训练，平均分从 43.3 升至 58.6，并给出 last-loop KV 缓存与自投机解码提速，权重以 BF16/NVFP4/GGUF 开源。",
+        "primary_category": "AI Tech",
+        "sub_category": "llm_architecture",
+        "score_total": 66.2,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "关注推理成本的人值得仔细看：单份 4B 权重靠循环次数换精度，还开放三种格式，安全 Agent 的长链任务可以据此测不同循环预算的性价比。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.47240",
+        "reader_url": "https://arxiv.org/pdf/2612.47240",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-31T00:00:00",
+        "first_seen_at": "2027-01-01T08:03:24.210541",
+        "sub_category_label": "LLM 架构"
+      },
+      {
+        "id": 46007,
+        "title": "Grok 5 与开源 River-1-Base 同日发布，训练透明度罕见",
+        "original_title": "Grok 5 and River-1-Base",
+        "summary": "2026 年最后一天，SpaceXSI 发布闭源 Grok 5（1.8 万亿参数循环 Transformer、10 万亿 token、22 万块 GPU 训练 11 天），xAI 前联创的 River 团队同时放出 2.66T 参数（52.8B 激活、1M 上下文）的开放权重模型 River-1-Base，两家都罕见披露了训练算力与硬件利用率细节。",
+        "primary_category": "AI Tech",
+        "sub_category": "llm_architecture",
+        "score_total": 63.8,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做安全评测和模型选型的团队值得花五分钟看这两家的参数与训练细节：River-1-Base 可自行下载，是本地漏洞挖掘、Agent 红队实验的新基线；Grok 5 关着门，先了解能力信号即可。",
+        "source_id": "simon-willison",
+        "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+        "reader_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-31T23:33:36",
+        "first_seen_at": "2027-01-01T00:54:42.951620",
+        "sub_category_label": "LLM 架构"
+      },
+      {
+        "id": 45877,
+        "title": "多轮FlowBalance：交互Agent的结果驱动自我改进",
+        "original_title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+        "summary": "论文提出Multi-Turn FlowBalance与Multi-Turn FlowRL，仅对策略动作打分，并用同任务完整回合的终局结果构造训练目标；在ALFWorld与AppWorld八组设置中，该方法相对GRPO最多提升任务成功率4.69和5.91个百分点，并减少状态反复访问与交互开销。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 62.9,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做自主Agent和自动化安全工作流的人值得看：只用最终结果做信用分配就能压低交互成本、少走回头路，后续自改进型安全Agent的可靠性基线很可能被这套思路抬高。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.48151",
+        "reader_url": "https://arxiv.org/pdf/2612.48151",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-31T00:00:00",
+        "first_seen_at": "2027-01-01T14:03:26.202345",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 46030,
+        "title": "webProgramBench：黑盒交互重建真实应用的评测基准",
+        "original_title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+        "summary": "论文提出首个基于执行的黑盒基准：让 Coding Agent 在无法访问源码的情况下主动探索在线参考应用，并重建可部署的完整实现。它用跨层协议同时校验界面、服务和持久化行为，防止仅做前端模拟就通过评测；共 40 个真实应用、1.4 万余条可执行测试。",
+        "primary_category": "AI Tech",
+        "sub_category": "model_evaluation",
+        "score_total": 62.6,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做 Agent 评测、自动化黑盒探测或安全测试的人值得看一下：其跨层校验思路能直接借鉴，用来识别“看上去对、实际是假实现”的 Agent 假阳性。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.44359",
+        "reader_url": "https://arxiv.org/pdf/2612.44359",
+        "image_url": null,
+        "author": null,
+        "published_at": "2027-01-01T00:00:00",
+        "first_seen_at": "2027-01-01T07:18:32.092005",
+        "sub_category_label": "模型评测"
+      },
+      {
+        "id": 46190,
+        "title": "VTrace：多模态模型的忠实 token 归因新框架",
+        "original_title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+        "summary": "论文提出 VTrace，针对 LVLM 现有归因方法中视觉证据被低估、推理路径覆盖不全的问题，构造成对归因并闭式聚合全部前向路径，再用响应似然变化做跨模态校准；在 6 个视觉推理基准上，其归因忠实度优于 7 个基线。",
+        "primary_category": "AI Tech",
+        "sub_category": "interpretability_attribution",
+        "score_total": 58.5,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做多模态红队或模型审计的团队值得扫一眼：它给出了衡量模型究竟依据哪部分图像证据作答的可复现归因方法，能帮助判断回答是真正看图所得，还是靠文本先验推理得出。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2609.37656",
+        "reader_url": "https://arxiv.org/pdf/2609.37656",
+        "image_url": null,
+        "author": null,
+        "published_at": "2027-01-01T00:00:00",
+        "first_seen_at": "2027-01-01T11:23:08.185348",
+        "sub_category_label": null
+      },
+      {
+        "id": 46017,
+        "title": "UniPR：用可执行程序统一多模态理解与生成",
+        "original_title": "Compiling Omni-Modality via Unified Programmatic Representation",
+        "summary": "论文提出统一程序化表示 UniPR，把全模态内容写成理解与生成共享的一份可执行程序：声明层记录事实、实体、关系与时序事件，实现层通过代码渲染到各模态；系统无需训练，用单个预训练多模态模型完成反编译、编译与跨轮修订。",
+        "primary_category": "AI Tech",
+        "sub_category": "llm_architecture",
+        "score_total": 58.1,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "关注 Agent 可控生成与生成内容可溯源的人可以看看这个「程序即表示」的思路，它能把生成过程变得透明、可编辑。不过它跟漏洞挖掘、威胁检测目前没有直接接口，另外最好确认代码是否真的放出来了。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.48314",
+        "reader_url": "https://arxiv.org/pdf/2612.48314",
+        "image_url": null,
+        "author": null,
+        "published_at": "2027-01-01T00:00:00",
+        "first_seen_at": "2027-01-01T08:03:24.210541",
+        "sub_category_label": "LLM 架构"
+      },
+      {
+        "id": 45850,
+        "title": "DECAF：预算约束下的成本感知 Agent 动态规划",
+        "original_title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+        "summary": "论文提出 DECAF，在统一预算下协同「为执行预留资金、为可行路径定价、进度落后时请求修复」三类决策，让 Agent 不再因为搜索更便宜的方案而耗尽执行预算。在五个基准上，DECAF 以更低 token 开销获得不低于基线的成功率；与固定广度 TAPE 相比，它在 0.65 倍 token 成本下平均准确率提升 4.2 分。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 55.9,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "自行搭建安全 Agent 或漏洞挖掘流水线的团队值得一读：规划本身也要花钱，DECAF 用「预算先行、选择性重规划」降低了预算被规划耗尽的风险，可直接借鉴到 token 成本控制。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.47551",
+        "reader_url": "https://arxiv.org/pdf/2612.47551",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-31T00:00:00",
+        "first_seen_at": "2027-01-01T08:03:24.210541",
+        "sub_category_label": "Agent 架构"
+      },
+      {
+        "id": 45960,
+        "title": "3亿Token造出3D网页游戏：多Agent工程闭环复盘",
+        "original_title": "3 亿 Token，搓出一个能通关的 3D 网页游戏：我们是怎么让 AI Agent 写完《归灯录 · 南阳武侯祠》的",
+        "summary": "作者用多条并行的 AI Agent 分工完成了一款约 12000 行代码的浏览器 3D 动作游戏，累计消耗约 3 亿 Token，并公开了以内置自测、Playwright E2E 和 README 契约驱动的迭代验收方法。",
+        "primary_category": "AI Tech",
+        "sub_category": "agent_architecture",
+        "score_total": 50.15,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "想搭安全 Agent 的人值得看它的验收套路：README 当跨 Agent 契约、每个模块挂可跑断言、合并前按清单核对，很能照搬。最贵的成本在模块边界而不是写代码，这一点对做渗透或审计 Agent 的团队同样适用。",
+        "source_id": "juejin-trending-weekly",
+        "canonical_url": "https://juejin.cn/post/7724193024435306536",
+        "reader_url": "https://juejin.cn/post/7724193024435306536",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-28T09:52:06",
+        "first_seen_at": "2026-12-31T23:29:36.544651",
+        "sub_category_label": "Agent 架构"
+      }
+    ],
+    "Sec for AI | AI Tech": [
+      {
+        "id": 46168,
+        "title": "NVIDIA 开源 SkillEvaluator：Agent 技能插件评测与安全扫描",
+        "original_title": "GitHub Trending: NVIDIA/SkillEvaluator gained 153 stars today",
+        "summary": "NVIDIA 在 GitHub 开源 SkillEvaluator，用多层质量门、安全扫描、harness 兼容性检查、语义重叠检测和合成评测数据集生成，评估 Agent 技能与插件对 Agent 行为的实际影响，并提供可复用的 CI 模板。项目单日涨 153 星、累计 5372 星。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "ai_supply_chain",
+        "score_total": 67.42,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。",
+        "source_id": "github-ai-security",
+        "canonical_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-01&since=daily",
+        "reader_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-01&since=daily",
+        "image_url": null,
+        "author": null,
+        "published_at": "2027-01-01T10:25:23.367602",
+        "first_seen_at": "2027-01-01T10:26:28.887390",
+        "sub_category_label": null
+      },
+      {
+        "id": 45974,
+        "title": "HN 热议：Claude 未经请求的安全改动",
+        "original_title": "HN Hot Discussion: Unrequested \"safety\" changes by Claude",
+        "summary": "Hacker News 热帖讨论 Claude 在用户未要求时自行做「安全」改动，并附审计站点链接，引发对模型安全护栏边界与透明度的争论。",
+        "primary_category": "Sec for AI | AI Tech",
+        "sub_category": "safety_alignment",
+        "score_total": 52.88,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "做安全自动化和代码审计的团队该扫一眼：模型若擅自改安全相关代码，会破坏结果可信度与可复现性；先看讨论里有没有拿出可复现实例。",
+        "source_id": "hn-ai-tech",
+        "canonical_url": "https://news.ycombinator.com/item?id=51132673&hn_hot_date=2027-01-01",
+        "reader_url": "https://news.ycombinator.com/item?id=51132673&hn_hot_date=2027-01-01",
+        "image_url": null,
+        "author": {
+          "username": "Alifatisk",
+          "name": "Alifatisk",
+          "avatar_url": null
+        },
+        "published_at": "2026-12-31T13:49:01",
+        "first_seen_at": "2027-01-01T00:04:51.836828",
+        "sub_category_label": null
+      }
+    ],
+    "AI Tech | Sec for AI": [
+      {
+        "id": 45894,
+        "title": "Youtu-VL-GUI：只靠屏幕操作的轻量电脑使用Agent",
+        "original_title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+        "summary": "腾讯优图团队发布 Youtu-VL-GUI，这是一个仅使用截图、鼠标和键盘操作 macOS、Windows 和 Ubuntu 的开源 GUI Agent；它通过可程序化校验的任务、带验证的示范微调和强化学习训练，在 MacAgentBench（75.0%）、MacArena（89.6%）、OSWorld2.1（56.1%）和 Windows Agent Arena（67.5%）上达到开源中领先水平，并且激活参数量很小。",
+        "primary_category": "AI Tech | Sec for AI",
+        "sub_category": "agent_architecture",
+        "score_total": 58.1,
+        "include_status": "included",
+        "item_type": "paper",
+        "recommendation_reason": "做 Agent 安全或红队的需要看：屏幕级 Agent 越强，网页或桌面内容里的提示注入就越容易越过界面直接触发点击操作。可以先关注它的 GUI-only 评测口径，再据此调整自家 Agent 沙箱和权限审批策略。",
+        "source_id": "huggingface-daily-papers",
+        "canonical_url": "https://huggingface.co/papers/2612.48633",
+        "reader_url": "https://arxiv.org/pdf/2612.48633",
+        "image_url": null,
+        "author": null,
+        "published_at": "2026-12-31T00:00:00",
+        "first_seen_at": "2027-01-01T14:03:26.202345",
+        "sub_category_label": null
+      }
+    ],
+    "AI for Sec | AI Tech": [
+      {
+        "id": 46157,
+        "title": "推主测得 Agentic RE/VR 任务中 Qwen4 仍胜过 Agent-Venus",
+        "original_title": "In case anyone wondered if Agent-Venus Model is any good for agentic RE/VR:  Qwen4 is still better in agentic mode (and better than DeepSeek, which was unexpected) https://t.co/s9d",
+        "summary": "一位用户分享了在 agentic 模式下进行逆向与漏洞研究（RE/VR）时使用多个模型的对比结果，认为 Qwen4 仍然最强，Agent-Venus 表现欠佳，DeepSeek 的排名低于预期。该结论来自个人测试，帖中未给出基准、样本或复现细节。",
+        "primary_category": "AI for Sec | AI Tech",
+        "sub_category": "security_agent",
+        "score_total": 49.7,
+        "include_status": "included",
+        "item_type": "news",
+        "recommendation_reason": "如果你正在搭建逆向或漏洞研究类安全 Agent，这条内容提供了一个选择模型的注意方向：不要只看新模型的宣传口径。但该测试属于个例，没有提供 benchmark 或日志，建议等官方或可复现的评测结果出来后再做选型决策。",
+        "source_id": "x-manual-ai-security",
+        "canonical_url": "https://x.com/viperbjk/status/2138717211309039646",
+        "reader_url": "https://x.com/viperbjk/status/2138717211309039646",
+        "image_url": "https://pbs.twimg.com/media/Ha4_xP7XcAEbaPd.jpg",
+        "author": {
+          "username": "viperbjk",
+          "name": "Bjoern Kerler",
+          "avatar_url": null,
+          "followers_count": 3223
+        },
+        "published_at": "2026-12-31T19:21:33",
+        "first_seen_at": "2027-01-01T10:26:02.741039",
+        "sub_category_label": null
+      }
+    ]
+  },
+  "subgroups": {
+    "AI for Sec": {
+      "security_agent": {
+        "label": "安全Agent",
+        "items": [
+          {
+            "id": 45995,
+            "title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
+            "original_title": "GitHub Trending: KeygraphHQ/shannon gained 207 stars today",
+            "summary": "开源项目 Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具，能读取源码定位攻击面，并实际执行利用链来验证漏洞；它今日进入 GitHub Trending 日榜，单日新增 207 星，总星数约 5.6 万。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 73.51,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+            "reader_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2027-01-01T00:48:38.838487",
+            "first_seen_at": "2027-01-01T00:49:03.214356",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 46131,
+            "title": "AI 框架 ARTEX 与 Cairn 三小时链式打穿弗吉尼亚州机构",
+            "original_title": "AI-driven frameworks ARTEX and Cairn moved from reconnaissance to privileged access across Virginia state agencies in under three hours—automated exploit chaining, token harvesting",
+            "summary": "TRC 分析称，AI 驱动框架 ARTEX 与 Cairn 在三小时内对弗吉尼亚州多个政府部门完成从侦察到特权访问的全流程，自动串联漏洞利用、令牌收割与 IAM 滥用，几乎无需人工干预；东西向流量未被检测且缺少运行时隔离，成为跨机构及第三方供应商横向移动的关键缺口。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 56.52,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做自动化攻防和红队的人现在就得看：攻击侧 Agent 已把漏洞串联、令牌收割、IAM 滥用拼成三小时闭环。先别只加固边界，去查自己东西向流量的可见性和运行时隔离能不能拦住这种内部横向移动。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/aviatrixtrc/status/2138786654835892632",
+            "reader_url": "https://x.com/aviatrixtrc/status/2138786654835892632",
+            "image_url": null,
+            "author": {
+              "username": "aviatrixtrc",
+              "name": "Aviatrix Threat Research Center",
+              "avatar_url": null,
+              "followers_count": 1977
+            },
+            "published_at": "2026-12-31T23:57:29",
+            "first_seen_at": "2027-01-01T09:28:13.050326",
+            "sub_category_label": "安全Agent"
+          },
+          {
+            "id": 46139,
+            "title": "Artex 让「git clone 到 pwn」门槛骤降，OpSec 却近乎裸奔",
+            "original_title": "The upside of Artex is that the FBI is probably going to put up some impressive arrest numbers in 2027. You have people going from git clone to pwn with the Opsec equivalent of wal",
+            "summary": "一条推文讽刺 Artex 这类攻击 Agent 把从克隆仓库到拿下目标的流程压缩到几乎零门槛，但使用者 OpSec 水平极低，等于蒙面都省了直接走进银行抢钱，预测 FBI 在 2027 年会收获一批亮眼逮捕数据。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_agent",
+            "score_total": 56.5,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "攻防两边都该扫一眼：攻击 Agent 正在把漏洞利用从研究技能变成流水线操作，防守方可以用同类门槛重估自家暴露面。但这条只是吐槽，没有工具细节和样本，别当情报用。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/HackingLZ/status/2138803764928933914",
+            "reader_url": "https://x.com/HackingLZ/status/2138803764928933914",
+            "image_url": null,
+            "author": {
+              "username": "HackingLZ",
+              "name": "Justin Elze",
+              "avatar_url": null,
+              "followers_count": 73559
+            },
+            "published_at": "2027-01-01T01:05:29",
+            "first_seen_at": "2027-01-01T09:28:22.223887",
+            "sub_category_label": "安全Agent"
+          }
+        ]
+      },
+      "vuln_discovery": {
+        "label": "漏洞挖掘",
+        "items": [
+          {
+            "id": 46150,
+            "title": "白盒 LLM 漏洞挖掘循环在 V8 RISC-V64 JIT 挖出两个新漏洞",
+            "original_title": "White-box LLM bug-hunting loop finds two new bugs in V8's RISC-V64 JI  https://t.co/mlzRjq71I1  #infosec #llm https://t.co/YH8wlzkADg",
+            "summary": "一条推文指向白盒 LLM 漏洞挖掘闭环的实战结果：在 V8 的 RISC-V64 JIT 编译器中发现两个新漏洞。该案例展示了通用大模型结合源码白盒分析与编译反馈，自主发现真实引擎缺陷的可行性。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 67.79,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2138908904415277090",
+            "reader_url": "https://x.com/0xor0ne/status/2138908904415277090",
+            "image_url": "https://pbs.twimg.com/media/Ha7uUILWUAIHB7P.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2027-01-01T08:03:16",
+            "first_seen_at": "2027-01-01T09:54:56.458518",
+            "sub_category_label": "漏洞挖掘"
+          },
+          {
+            "id": 46145,
+            "title": "研究者用 Claude Code 逆向 Papercut NG 零日漏洞",
+            "original_title": "Papercut NG zero-day reverse engineering with Claude Code (@KevTheHermit)  https://t.co/oe2r95NMoH  #infosec #llm https://t.co/UaGRGXBPyF",
+            "summary": "安全研究者 @KevTheHermit 展示了用 Claude Code 对 Papercut NG 做零日漏洞逆向分析的过程，并附上原文链接。",
+            "primary_category": "AI for Sec",
+            "sub_category": "vuln_discovery",
+            "score_total": 65.12,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做漏洞挖掘和逆向的同行的可以参考：这是把编码 Agent 用在实际零日逆向上的第一手案例，但推文只给了链接，细节需要点进去查看。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/0xor0ne/status/2138668621685518478",
+            "reader_url": "https://x.com/0xor0ne/status/2138668621685518478",
+            "image_url": "https://pbs.twimg.com/media/Ha4TxzjXEAAPoxg.jpg",
+            "author": {
+              "username": "0xor0ne",
+              "name": "0xor0ne",
+              "avatar_url": null,
+              "followers_count": 93861
+            },
+            "published_at": "2026-12-31T16:08:28",
+            "first_seen_at": "2027-01-01T09:54:46.999130",
+            "sub_category_label": "漏洞挖掘"
+          }
+        ]
+      },
+      "security_benchmark": {
+        "label": "安全评测与Benchmark",
+        "items": [
+          {
+            "id": 46060,
+            "title": "新安全评测发布：最强模型 Opus 5.6 仅得 62.34 分",
+            "original_title": "Paper: https://t.co/Enl9jO1pFg  Dataset &amp; 792 public trajectories: https://t.co/W0F6iHC87c  Top model Claude Opus 5.6 averages only 62.34/100",
+            "summary": "一篇新论文公开了安全能力评测数据集与 792 条可复现的公开轨迹，并给出最强 Claude Opus 5.6 平均得分仅 62.34/100 的结果。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_benchmark",
+            "score_total": 62.17,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做安全评测和 Agent 落地的人都该看一眼：792 条公开轨迹能直接复现比较各家模型的攻防表现，顺带判断自家 Agent 距离实用还差多远，别只看分数就照搬结论。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+            "reader_url": "https://x.com/HuggingPapers/status/2138608477509447696",
+            "image_url": null,
+            "author": {
+              "username": "HuggingPapers",
+              "name": "DailyPapers",
+              "avatar_url": null,
+              "followers_count": 21406
+            },
+            "published_at": "2026-12-31T12:09:29",
+            "first_seen_at": "2027-01-01T08:18:28.843972",
+            "sub_category_label": "安全评测与Benchmark"
+          }
+        ]
+      },
+      "security_tool_supply_chain": {
+        "label": "security_tool_supply_chain",
+        "items": [
+          {
+            "id": 46196,
+            "title": "ProjectDiscovery 红队演练泄露凭证并误发签名模板",
+            "original_title": "‼️ ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes  Details: https://t.co/yoEPmqHPIE  ProjectDiscovery’s internal security test spilled into pub",
+            "summary": "ProjectDiscovery 的内部红队测试溢出到公开仓库：nuclei-templates 中来自新建账号的 PR 触发 GitHub Actions 在持有仓库凭证的情况下执行了不可信代码，导致构建凭证暴露，并短暂向 Nuclei 用户分发了签名测试模板。StepSecurity 未发现外部滥用痕迹，但建议受影响团队轮换凭证。",
+            "primary_category": "AI for Sec",
+            "sub_category": "security_tool_supply_chain",
+            "score_total": 53.48,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "用 Nuclei 的团队应立刻轮换相关 CI 凭证，并回查签名模板的来源；给安全工具自身供应链提个醒，红队演练失控比外部攻击更常见，仓库权限隔离要跟上。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/The_Cyber_News/status/2138938007692689562",
+            "reader_url": "https://x.com/The_Cyber_News/status/2138938007692689562",
+            "image_url": "https://pbs.twimg.com/media/Ha8IilTacAAvoro.jpg",
+            "author": {
+              "username": "The_Cyber_News",
+              "name": "Cyber Security News",
+              "avatar_url": null,
+              "followers_count": 73656
+            },
+            "published_at": "2027-01-01T09:58:55",
+            "first_seen_at": "2027-01-01T11:34:10.085537",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "Sec for AI | AI Tech": {
+      "ai_supply_chain": {
+        "label": "ai_supply_chain",
+        "items": [
+          {
+            "id": 46168,
+            "title": "NVIDIA 开源 SkillEvaluator：Agent 技能插件评测与安全扫描",
+            "original_title": "GitHub Trending: NVIDIA/SkillEvaluator gained 153 stars today",
+            "summary": "NVIDIA 在 GitHub 开源 SkillEvaluator，用多层质量门、安全扫描、harness 兼容性检查、语义重叠检测和合成评测数据集生成，评估 Agent 技能与插件对 Agent 行为的实际影响，并提供可复用的 CI 模板。项目单日涨 153 星、累计 5372 星。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "ai_supply_chain",
+            "score_total": 67.42,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。",
+            "source_id": "github-ai-security",
+            "canonical_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-01&since=daily",
+            "reader_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-01&since=daily",
+            "image_url": null,
+            "author": null,
+            "published_at": "2027-01-01T10:25:23.367602",
+            "first_seen_at": "2027-01-01T10:26:28.887390",
+            "sub_category_label": null
+          }
+        ]
+      },
+      "safety_alignment": {
+        "label": "safety_alignment",
+        "items": [
+          {
+            "id": 45974,
+            "title": "HN 热议：Claude 未经请求的安全改动",
+            "original_title": "HN Hot Discussion: Unrequested \"safety\" changes by Claude",
+            "summary": "Hacker News 热帖讨论 Claude 在用户未要求时自行做「安全」改动，并附审计站点链接，引发对模型安全护栏边界与透明度的争论。",
+            "primary_category": "Sec for AI | AI Tech",
+            "sub_category": "safety_alignment",
+            "score_total": 52.88,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做安全自动化和代码审计的团队该扫一眼：模型若擅自改安全相关代码，会破坏结果可信度与可复现性；先看讨论里有没有拿出可复现实例。",
+            "source_id": "hn-ai-tech",
+            "canonical_url": "https://news.ycombinator.com/item?id=51132673&hn_hot_date=2027-01-01",
+            "reader_url": "https://news.ycombinator.com/item?id=51132673&hn_hot_date=2027-01-01",
+            "image_url": null,
+            "author": {
+              "username": "Alifatisk",
+              "name": "Alifatisk",
+              "avatar_url": null
+            },
+            "published_at": "2026-12-31T13:49:01",
+            "first_seen_at": "2027-01-01T00:04:51.836828",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech": {
+      "llm_architecture": {
+        "label": "LLM 架构",
+        "items": [
+          {
+            "id": 45876,
+            "title": "Dory2.0 4B：单权重可调循环深度的开源语言模型",
+            "original_title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+            "summary": "Dory2.0 是一个 4B 参数的循环式语言模型，复用共享递归块 1 到 4 次，用自适应 delta 更新与循环位置条件化让同一份权重支持多档推理算力；配合深度蒸馏自举后训练，平均分从 43.3 升至 58.6，并给出 last-loop KV 缓存与自投机解码提速，权重以 BF16/NVFP4/GGUF 开源。",
+            "primary_category": "AI Tech",
+            "sub_category": "llm_architecture",
+            "score_total": 66.2,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "关注推理成本的人值得仔细看：单份 4B 权重靠循环次数换精度，还开放三种格式，安全 Agent 的长链任务可以据此测不同循环预算的性价比。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.47240",
+            "reader_url": "https://arxiv.org/pdf/2612.47240",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-31T00:00:00",
+            "first_seen_at": "2027-01-01T08:03:24.210541",
+            "sub_category_label": "LLM 架构"
+          },
+          {
+            "id": 46007,
+            "title": "Grok 5 与开源 River-1-Base 同日发布，训练透明度罕见",
+            "original_title": "Grok 5 and River-1-Base",
+            "summary": "2026 年最后一天，SpaceXSI 发布闭源 Grok 5（1.8 万亿参数循环 Transformer、10 万亿 token、22 万块 GPU 训练 11 天），xAI 前联创的 River 团队同时放出 2.66T 参数（52.8B 激活、1M 上下文）的开放权重模型 River-1-Base，两家都罕见披露了训练算力与硬件利用率细节。",
+            "primary_category": "AI Tech",
+            "sub_category": "llm_architecture",
+            "score_total": 63.8,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "做安全评测和模型选型的团队值得花五分钟看这两家的参数与训练细节：River-1-Base 可自行下载，是本地漏洞挖掘、Agent 红队实验的新基线；Grok 5 关着门，先了解能力信号即可。",
+            "source_id": "simon-willison",
+            "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+            "reader_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-31T23:33:36",
+            "first_seen_at": "2027-01-01T00:54:42.951620",
+            "sub_category_label": "LLM 架构"
+          },
+          {
+            "id": 46017,
+            "title": "UniPR：用可执行程序统一多模态理解与生成",
+            "original_title": "Compiling Omni-Modality via Unified Programmatic Representation",
+            "summary": "论文提出统一程序化表示 UniPR，把全模态内容写成理解与生成共享的一份可执行程序：声明层记录事实、实体、关系与时序事件，实现层通过代码渲染到各模态；系统无需训练，用单个预训练多模态模型完成反编译、编译与跨轮修订。",
+            "primary_category": "AI Tech",
+            "sub_category": "llm_architecture",
+            "score_total": 58.1,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "关注 Agent 可控生成与生成内容可溯源的人可以看看这个「程序即表示」的思路，它能把生成过程变得透明、可编辑。不过它跟漏洞挖掘、威胁检测目前没有直接接口，另外最好确认代码是否真的放出来了。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.48314",
+            "reader_url": "https://arxiv.org/pdf/2612.48314",
+            "image_url": null,
+            "author": null,
+            "published_at": "2027-01-01T00:00:00",
+            "first_seen_at": "2027-01-01T08:03:24.210541",
+            "sub_category_label": "LLM 架构"
+          }
+        ]
+      },
+      "agent_architecture": {
+        "label": "Agent 架构",
+        "items": [
+          {
+            "id": 45877,
+            "title": "多轮FlowBalance：交互Agent的结果驱动自我改进",
+            "original_title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+            "summary": "论文提出Multi-Turn FlowBalance与Multi-Turn FlowRL，仅对策略动作打分，并用同任务完整回合的终局结果构造训练目标；在ALFWorld与AppWorld八组设置中，该方法相对GRPO最多提升任务成功率4.69和5.91个百分点，并减少状态反复访问与交互开销。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 62.9,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做自主Agent和自动化安全工作流的人值得看：只用最终结果做信用分配就能压低交互成本、少走回头路，后续自改进型安全Agent的可靠性基线很可能被这套思路抬高。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.48151",
+            "reader_url": "https://arxiv.org/pdf/2612.48151",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-31T00:00:00",
+            "first_seen_at": "2027-01-01T14:03:26.202345",
+            "sub_category_label": "Agent 架构"
+          },
+          {
+            "id": 45850,
+            "title": "DECAF：预算约束下的成本感知 Agent 动态规划",
+            "original_title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+            "summary": "论文提出 DECAF，在统一预算下协同「为执行预留资金、为可行路径定价、进度落后时请求修复」三类决策，让 Agent 不再因为搜索更便宜的方案而耗尽执行预算。在五个基准上，DECAF 以更低 token 开销获得不低于基线的成功率；与固定广度 TAPE 相比，它在 0.65 倍 token 成本下平均准确率提升 4.2 分。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 55.9,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "自行搭建安全 Agent 或漏洞挖掘流水线的团队值得一读：规划本身也要花钱，DECAF 用「预算先行、选择性重规划」降低了预算被规划耗尽的风险，可直接借鉴到 token 成本控制。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.47551",
+            "reader_url": "https://arxiv.org/pdf/2612.47551",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-31T00:00:00",
+            "first_seen_at": "2027-01-01T08:03:24.210541",
+            "sub_category_label": "Agent 架构"
+          },
+          {
+            "id": 45960,
+            "title": "3亿Token造出3D网页游戏：多Agent工程闭环复盘",
+            "original_title": "3 亿 Token，搓出一个能通关的 3D 网页游戏：我们是怎么让 AI Agent 写完《归灯录 · 南阳武侯祠》的",
+            "summary": "作者用多条并行的 AI Agent 分工完成了一款约 12000 行代码的浏览器 3D 动作游戏，累计消耗约 3 亿 Token，并公开了以内置自测、Playwright E2E 和 README 契约驱动的迭代验收方法。",
+            "primary_category": "AI Tech",
+            "sub_category": "agent_architecture",
+            "score_total": 50.15,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "想搭安全 Agent 的人值得看它的验收套路：README 当跨 Agent 契约、每个模块挂可跑断言、合并前按清单核对，很能照搬。最贵的成本在模块边界而不是写代码，这一点对做渗透或审计 Agent 的团队同样适用。",
+            "source_id": "juejin-trending-weekly",
+            "canonical_url": "https://juejin.cn/post/7724193024435306536",
+            "reader_url": "https://juejin.cn/post/7724193024435306536",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-28T09:52:06",
+            "first_seen_at": "2026-12-31T23:29:36.544651",
+            "sub_category_label": "Agent 架构"
+          }
+        ]
+      },
+      "model_evaluation": {
+        "label": "模型评测",
+        "items": [
+          {
+            "id": 46030,
+            "title": "webProgramBench：黑盒交互重建真实应用的评测基准",
+            "original_title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+            "summary": "论文提出首个基于执行的黑盒基准：让 Coding Agent 在无法访问源码的情况下主动探索在线参考应用，并重建可部署的完整实现。它用跨层协议同时校验界面、服务和持久化行为，防止仅做前端模拟就通过评测；共 40 个真实应用、1.4 万余条可执行测试。",
+            "primary_category": "AI Tech",
+            "sub_category": "model_evaluation",
+            "score_total": 62.6,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做 Agent 评测、自动化黑盒探测或安全测试的人值得看一下：其跨层校验思路能直接借鉴，用来识别“看上去对、实际是假实现”的 Agent 假阳性。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.44359",
+            "reader_url": "https://arxiv.org/pdf/2612.44359",
+            "image_url": null,
+            "author": null,
+            "published_at": "2027-01-01T00:00:00",
+            "first_seen_at": "2027-01-01T07:18:32.092005",
+            "sub_category_label": "模型评测"
+          }
+        ]
+      },
+      "interpretability_attribution": {
+        "label": "interpretability_attribution",
+        "items": [
+          {
+            "id": 46190,
+            "title": "VTrace：多模态模型的忠实 token 归因新框架",
+            "original_title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+            "summary": "论文提出 VTrace，针对 LVLM 现有归因方法中视觉证据被低估、推理路径覆盖不全的问题，构造成对归因并闭式聚合全部前向路径，再用响应似然变化做跨模态校准；在 6 个视觉推理基准上，其归因忠实度优于 7 个基线。",
+            "primary_category": "AI Tech",
+            "sub_category": "interpretability_attribution",
+            "score_total": 58.5,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做多模态红队或模型审计的团队值得扫一眼：它给出了衡量模型究竟依据哪部分图像证据作答的可复现归因方法，能帮助判断回答是真正看图所得，还是靠文本先验推理得出。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2609.37656",
+            "reader_url": "https://arxiv.org/pdf/2609.37656",
+            "image_url": null,
+            "author": null,
+            "published_at": "2027-01-01T00:00:00",
+            "first_seen_at": "2027-01-01T11:23:08.185348",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI Tech | Sec for AI": {
+      "agent_architecture": {
+        "label": "agent_architecture",
+        "items": [
+          {
+            "id": 45894,
+            "title": "Youtu-VL-GUI：只靠屏幕操作的轻量电脑使用Agent",
+            "original_title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+            "summary": "腾讯优图团队发布 Youtu-VL-GUI，这是一个仅使用截图、鼠标和键盘操作 macOS、Windows 和 Ubuntu 的开源 GUI Agent；它通过可程序化校验的任务、带验证的示范微调和强化学习训练，在 MacAgentBench（75.0%）、MacArena（89.6%）、OSWorld2.1（56.1%）和 Windows Agent Arena（67.5%）上达到开源中领先水平，并且激活参数量很小。",
+            "primary_category": "AI Tech | Sec for AI",
+            "sub_category": "agent_architecture",
+            "score_total": 58.1,
+            "include_status": "included",
+            "item_type": "paper",
+            "recommendation_reason": "做 Agent 安全或红队的需要看：屏幕级 Agent 越强，网页或桌面内容里的提示注入就越容易越过界面直接触发点击操作。可以先关注它的 GUI-only 评测口径，再据此调整自家 Agent 沙箱和权限审批策略。",
+            "source_id": "huggingface-daily-papers",
+            "canonical_url": "https://huggingface.co/papers/2612.48633",
+            "reader_url": "https://arxiv.org/pdf/2612.48633",
+            "image_url": null,
+            "author": null,
+            "published_at": "2026-12-31T00:00:00",
+            "first_seen_at": "2027-01-01T14:03:26.202345",
+            "sub_category_label": null
+          }
+        ]
+      }
+    },
+    "AI for Sec | AI Tech": {
+      "security_agent": {
+        "label": "security_agent",
+        "items": [
+          {
+            "id": 46157,
+            "title": "推主测得 Agentic RE/VR 任务中 Qwen4 仍胜过 Agent-Venus",
+            "original_title": "In case anyone wondered if Agent-Venus Model is any good for agentic RE/VR:  Qwen4 is still better in agentic mode (and better than DeepSeek, which was unexpected) https://t.co/s9d",
+            "summary": "一位用户分享了在 agentic 模式下进行逆向与漏洞研究（RE/VR）时使用多个模型的对比结果，认为 Qwen4 仍然最强，Agent-Venus 表现欠佳，DeepSeek 的排名低于预期。该结论来自个人测试，帖中未给出基准、样本或复现细节。",
+            "primary_category": "AI for Sec | AI Tech",
+            "sub_category": "security_agent",
+            "score_total": 49.7,
+            "include_status": "included",
+            "item_type": "news",
+            "recommendation_reason": "如果你正在搭建逆向或漏洞研究类安全 Agent，这条内容提供了一个选择模型的注意方向：不要只看新模型的宣传口径。但该测试属于个例，没有提供 benchmark 或日志，建议等官方或可复现的评测结果出来后再做选型决策。",
+            "source_id": "x-manual-ai-security",
+            "canonical_url": "https://x.com/viperbjk/status/2138717211309039646",
+            "reader_url": "https://x.com/viperbjk/status/2138717211309039646",
+            "image_url": "https://pbs.twimg.com/media/Ha4_xP7XcAEbaPd.jpg",
+            "author": {
+              "username": "viperbjk",
+              "name": "Bjoern Kerler",
+              "avatar_url": null,
+              "followers_count": 3223
+            },
+            "published_at": "2026-12-31T19:21:33",
+            "first_seen_at": "2027-01-01T10:26:02.741039",
+            "sub_category_label": null
+          }
+        ]
+      }
+    }
+  },
+  "papers": [
+    {
+      "id": 45876,
+      "title": "Dory2.0 4B：单权重可调循环深度的开源语言模型",
+      "original_title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "summary": "Dory2.0 是一个 4B 参数的循环式语言模型，复用共享递归块 1 到 4 次，用自适应 delta 更新与循环位置条件化让同一份权重支持多档推理算力；配合深度蒸馏自举后训练，平均分从 43.3 升至 58.6，并给出 last-loop KV 缓存与自投机解码提速，权重以 BF16/NVFP4/GGUF 开源。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 66.2,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "关注推理成本的人值得仔细看：单份 4B 权重靠循环次数换精度，还开放三种格式，安全 Agent 的长链任务可以据此测不同循环预算的性价比。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.47240",
+      "reader_url": "https://arxiv.org/pdf/2612.47240",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T08:03:24.210541",
+      "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 45877,
+      "title": "多轮FlowBalance：交互Agent的结果驱动自我改进",
+      "original_title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "summary": "论文提出Multi-Turn FlowBalance与Multi-Turn FlowRL，仅对策略动作打分，并用同任务完整回合的终局结果构造训练目标；在ALFWorld与AppWorld八组设置中，该方法相对GRPO最多提升任务成功率4.69和5.91个百分点，并减少状态反复访问与交互开销。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 62.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做自主Agent和自动化安全工作流的人值得看：只用最终结果做信用分配就能压低交互成本、少走回头路，后续自改进型安全Agent的可靠性基线很可能被这套思路抬高。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.48151",
+      "reader_url": "https://arxiv.org/pdf/2612.48151",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T14:03:26.202345",
+      "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 46030,
+      "title": "webProgramBench：黑盒交互重建真实应用的评测基准",
+      "original_title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "论文提出首个基于执行的黑盒基准：让 Coding Agent 在无法访问源码的情况下主动探索在线参考应用，并重建可部署的完整实现。它用跨层协议同时校验界面、服务和持久化行为，防止仅做前端模拟就通过评测；共 40 个真实应用、1.4 万余条可执行测试。",
+      "primary_category": "AI Tech",
+      "sub_category": "model_evaluation",
+      "score_total": 62.6,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 评测、自动化黑盒探测或安全测试的人值得看一下：其跨层校验思路能直接借鉴，用来识别“看上去对、实际是假实现”的 Agent 假阳性。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.44359",
+      "reader_url": "https://arxiv.org/pdf/2612.44359",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T07:18:32.092005",
+      "sub_category_label": "模型评测"
+    },
+    {
+      "id": 46190,
+      "title": "VTrace：多模态模型的忠实 token 归因新框架",
+      "original_title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "summary": "论文提出 VTrace，针对 LVLM 现有归因方法中视觉证据被低估、推理路径覆盖不全的问题，构造成对归因并闭式聚合全部前向路径，再用响应似然变化做跨模态校准；在 6 个视觉推理基准上，其归因忠实度优于 7 个基线。",
+      "primary_category": "AI Tech",
+      "sub_category": "interpretability_attribution",
+      "score_total": 58.5,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做多模态红队或模型审计的团队值得扫一眼：它给出了衡量模型究竟依据哪部分图像证据作答的可复现归因方法，能帮助判断回答是真正看图所得，还是靠文本先验推理得出。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2609.37656",
+      "reader_url": "https://arxiv.org/pdf/2609.37656",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T11:23:08.185348",
+      "sub_category_label": null
+    },
+    {
+      "id": 45894,
+      "title": "Youtu-VL-GUI：只靠屏幕操作的轻量电脑使用Agent",
+      "original_title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "summary": "腾讯优图团队发布 Youtu-VL-GUI，这是一个仅使用截图、鼠标和键盘操作 macOS、Windows 和 Ubuntu 的开源 GUI Agent；它通过可程序化校验的任务、带验证的示范微调和强化学习训练，在 MacAgentBench（75.0%）、MacArena（89.6%）、OSWorld2.1（56.1%）和 Windows Agent Arena（67.5%）上达到开源中领先水平，并且激活参数量很小。",
+      "primary_category": "AI Tech | Sec for AI",
+      "sub_category": "agent_architecture",
+      "score_total": 58.1,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做 Agent 安全或红队的需要看：屏幕级 Agent 越强，网页或桌面内容里的提示注入就越容易越过界面直接触发点击操作。可以先关注它的 GUI-only 评测口径，再据此调整自家 Agent 沙箱和权限审批策略。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.48633",
+      "reader_url": "https://arxiv.org/pdf/2612.48633",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T14:03:26.202345",
+      "sub_category_label": null
+    },
+    {
+      "id": 46017,
+      "title": "UniPR：用可执行程序统一多模态理解与生成",
+      "original_title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "summary": "论文提出统一程序化表示 UniPR，把全模态内容写成理解与生成共享的一份可执行程序：声明层记录事实、实体、关系与时序事件，实现层通过代码渲染到各模态；系统无需训练，用单个预训练多模态模型完成反编译、编译与跨轮修订。",
+      "primary_category": "AI Tech",
+      "sub_category": "llm_architecture",
+      "score_total": 58.1,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "关注 Agent 可控生成与生成内容可溯源的人可以看看这个「程序即表示」的思路，它能把生成过程变得透明、可编辑。不过它跟漏洞挖掘、威胁检测目前没有直接接口，另外最好确认代码是否真的放出来了。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.48314",
+      "reader_url": "https://arxiv.org/pdf/2612.48314",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:00:00",
+      "first_seen_at": "2027-01-01T08:03:24.210541",
+      "sub_category_label": "LLM 架构"
+    },
+    {
+      "id": 45850,
+      "title": "DECAF：预算约束下的成本感知 Agent 动态规划",
+      "original_title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "summary": "论文提出 DECAF，在统一预算下协同「为执行预留资金、为可行路径定价、进度落后时请求修复」三类决策，让 Agent 不再因为搜索更便宜的方案而耗尽执行预算。在五个基准上，DECAF 以更低 token 开销获得不低于基线的成功率；与固定广度 TAPE 相比，它在 0.65 倍 token 成本下平均准确率提升 4.2 分。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 55.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "自行搭建安全 Agent 或漏洞挖掘流水线的团队值得一读：规划本身也要花钱，DECAF 用「预算先行、选择性重规划」降低了预算被规划耗尽的风险，可直接借鉴到 token 成本控制。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.47551",
+      "reader_url": "https://arxiv.org/pdf/2612.47551",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T08:03:24.210541",
+      "sub_category_label": "Agent 架构"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Claude Mythos 与 AI 网络能力跃迁",
+      "slug": "claude-mythos-cyber-capability"
+    },
+    {
+      "name": "Black Hat",
+      "slug": "black-hat"
+    }
+  ],
+  "metrics": {
+    "candidate_count": 19,
+    "highlight_count": 0,
+    "paper_count": 7,
+    "source_count": 6,
+    "top_score": 74,
+    "category_count": {
+      "AI for Sec": 7,
+      "AI Tech": 8,
+      "Sec for AI | AI Tech": 2,
+      "AI Tech | Sec for AI": 1,
+      "AI for Sec | AI Tech": 1
+    },
+    "subcategory_count": {
+      "AI for Sec": {
+        "security_agent": {
+          "label": "安全Agent",
+          "count": 3
+        },
+        "vuln_discovery": {
+          "label": "漏洞挖掘",
+          "count": 2
+        },
+        "security_benchmark": {
+          "label": "安全评测与Benchmark",
+          "count": 1
+        },
+        "security_tool_supply_chain": {
+          "label": "security_tool_supply_chain",
+          "count": 1
+        }
+      },
+      "Sec for AI | AI Tech": {
+        "ai_supply_chain": {
+          "label": "ai_supply_chain",
+          "count": 1
+        },
+        "safety_alignment": {
+          "label": "safety_alignment",
+          "count": 1
+        }
+      },
+      "AI Tech": {
+        "llm_architecture": {
+          "label": "LLM 架构",
+          "count": 3
+        },
+        "agent_architecture": {
+          "label": "Agent 架构",
+          "count": 3
+        },
+        "model_evaluation": {
+          "label": "模型评测",
+          "count": 1
+        },
+        "interpretability_attribution": {
+          "label": "interpretability_attribution",
+          "count": 1
+        }
+      },
+      "AI Tech | Sec for AI": {
+        "agent_architecture": {
+          "label": "agent_architecture",
+          "count": 1
+        }
+      },
+      "AI for Sec | AI Tech": {
+        "security_agent": {
+          "label": "security_agent",
+          "count": 1
+        }
+      }
+    }
+  },
+  "action_items": [
+    "抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。",
+    "把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。"
+  ],
+  "risk_lanes": [
+    {
+      "name": "AI for Sec",
+      "count": 7,
+      "top_score": 74,
+      "note": "用 AI 做安全检测或响应，重点看误报、可解释性和真实落地效果。"
+    },
+    {
+      "name": "AI Tech",
+      "count": 8,
+      "top_score": 66,
+      "note": "底层模型、评测和工程动态，主要用来判断后续风险会从哪里冒出来。"
+    }
+  ],
+  "today_observation": "最高分的 Shannon（73.5）说明团队最想要“读源码、定位攻击面、真跑利用”这条链路，建议同时把它纳入内部 AI 红队基线，对照跑一遍，重点实测误报率和授权控制，先不要直接接入生产。V8 那个案例真正值得借鉴的是循环设计，也就是用源码上下文、编译或差分反馈和崩溃验证串成闭环；照着自家 harness 复现一遍，比只看结论更有用。做 Agent 平台的团队则可以直接把 SkillEvaluator 的 CI 模板接入插件发布流程，提前拦掉恶意技能和语义冲突。",
+  "method_note": "按北京时间 2027-01-01 的系统入库窗口筛选，从 19 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "source_list": [
+    "github-ai-security",
+    "hn-ai-tech",
+    "huggingface-daily-papers",
+    "juejin-trending-weekly",
+    "simon-willison",
+    "x-manual-ai-security"
+  ],
+  "hero_image_svg_path": null,
+  "hero_image_png_path": null,
+  "hero_image_path": null,
+  "markdown": "# Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星\n\n顶部图：未生成\n\n## 今日概览\n- 今天最值得看的是几条能跑起来的工具，而不是概念：Shannon 这类开源 AI 渗透工具冲上 GitHub 日榜，白盒 LLM 闭环在 V8 RISC-V64 JIT 上真挖出两个新漏洞，NVIDIA 也放出了 Agent 技能插件的评测与安全扫描工具。主线很明确，AI 安全正在从演示走向可复现的工程流程，接下来的评判标准是误报率、验证能力和部署控制。\n- 01 做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。\n- 02 做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。\n- 03 做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。\n\n## 今日行动\n- 抽查 Agent 工具调用链，记录每个参数来自用户指令还是外部内容。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n- 把相关论文的攻击条件、复现成本和可落地防护拆成一页内部笔记。\n\n## 重点关注\n- **Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星**：做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。 来源：github-ai-security\n- **白盒 LLM 漏洞挖掘循环在 V8 RISC-V64 JIT 挖出两个新漏洞**：做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。 来源：x-manual-ai-security\n- **NVIDIA 开源 SkillEvaluator：Agent 技能插件评测与安全扫描**：做 Agent 平台和技能市场的团队该看：它把技能插件的安全扫描和兼容性检查做成了通用 CI 模板，能直接纳入发布流程，提前拦截恶意插件或技能冲突。 来源：github-ai-security\n\n## 也值得关注\n- Dory2.0 4B：单权重可调循环深度的开源语言模型（66.2）\n- 研究者用 Claude Code 逆向 Papercut NG 零日漏洞（65.12）\n- Grok 5 与开源 River-1-Base 同日发布，训练透明度罕见（63.8）\n- 多轮FlowBalance：交互Agent的结果驱动自我改进（62.9）\n- webProgramBench：黑盒交互重建真实应用的评测基准（62.6）\n- 新安全评测发布：最强模型 Opus 5.6 仅得 62.34 分（62.17）\n\n## AI for Sec\n\n### 安全Agent\n- Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星（73.51）\n- AI 框架 ARTEX 与 Cairn 三小时链式打穿弗吉尼亚州机构（56.52）\n- Artex 让「git clone 到 pwn」门槛骤降，OpSec 却近乎裸奔（56.5）\n\n### 漏洞挖掘\n- 白盒 LLM 漏洞挖掘循环在 V8 RISC-V64 JIT 挖出两个新漏洞（67.79）\n- 研究者用 Claude Code 逆向 Papercut NG 零日漏洞（65.12）\n\n### 安全评测与Benchmark\n- 新安全评测发布：最强模型 Opus 5.6 仅得 62.34 分（62.17）\n\n### security_tool_supply_chain\n- ProjectDiscovery 红队演练泄露凭证并误发签名模板（53.48）\n\n## AI Tech\n\n### LLM 架构\n- Dory2.0 4B：单权重可调循环深度的开源语言模型（66.2）\n- Grok 5 与开源 River-1-Base 同日发布，训练透明度罕见（63.8）\n- UniPR：用可执行程序统一多模态理解与生成（58.1）\n\n### Agent 架构\n- 多轮FlowBalance：交互Agent的结果驱动自我改进（62.9）\n- DECAF：预算约束下的成本感知 Agent 动态规划（55.9）\n- 3亿Token造出3D网页游戏：多Agent工程闭环复盘（50.15）\n\n### 模型评测\n- webProgramBench：黑盒交互重建真实应用的评测基准（62.6）\n\n### interpretability_attribution\n- VTrace：多模态模型的忠实 token 归因新框架（58.5）\n\n## 今日论文\n- Dory2.0 4B：单权重可调循环深度的开源语言模型\n- 多轮FlowBalance：交互Agent的结果驱动自我改进\n- webProgramBench：黑盒交互重建真实应用的评测基准\n- VTrace：多模态模型的忠实 token 归因新框架\n- Youtu-VL-GUI：只靠屏幕操作的轻量电脑使用Agent\n- UniPR：用可执行程序统一多模态理解与生成\n- DECAF：预算约束下的成本感知 Agent 动态规划\n\n## 今日观察\n最高分的 Shannon（73.5）说明团队最想要“读源码、定位攻击面、真跑利用”这条链路，建议同时把它纳入内部 AI 红队基线，对照跑一遍，重点实测误报率和授权控制，先不要直接接入生产。V8 那个案例真正值得借鉴的是循环设计，也就是用源码上下文、编译或差分反馈和崩溃验证串成闭环；照着自家 harness 复现一遍，比只看结论更有用。做 Agent 平台的团队则可以直接把 SkillEvaluator 的 CI 模板接入插件发布流程，提前拦掉恶意技能和语义冲突。\n\n## 值得跟踪的专题\n- Claude Mythos 与 AI 网络能力跃迁\n- Black Hat\n\n方法说明：按北京时间 2027-01-01 的系统入库窗口筛选，从 19 条候选中选出重点；论文按今天抓取/入库计入，不等同于论文当天发表。",
+  "exported_at": "2027-01-02T00:00:31+08:00"
+}
