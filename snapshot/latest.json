@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T21:07:51+08:00",
+  "updated_at": "2027-01-01T22:08:34+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 7,
   "items": [
     {
       "id": 46150,
@@ -93,6 +93,26 @@
       "published_at": "2026-12-31T16:08:28",
       "first_seen_at": "2027-01-01T09:54:46.999130",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45877,
+      "title": "多轮FlowBalance：交互Agent的结果驱动自我改进",
+      "original_title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "summary": "论文提出Multi-Turn FlowBalance与Multi-Turn FlowRL，仅对策略动作打分，并用同任务完整回合的终局结果构造训练目标；在ALFWorld与AppWorld八组设置中，该方法相对GRPO最多提升任务成功率4.69和5.91个百分点，并减少状态反复访问与交互开销。",
+      "primary_category": "AI Tech",
+      "sub_category": "agent_architecture",
+      "score_total": 62.9,
+      "include_status": "included",
+      "item_type": "paper",
+      "recommendation_reason": "做自主Agent和自动化安全工作流的人值得看：只用最终结果做信用分配就能压低交互成本、少走回头路，后续自改进型安全Agent的可靠性基线很可能被这套思路抬高。",
+      "source_id": "huggingface-daily-papers",
+      "canonical_url": "https://huggingface.co/papers/2612.48151",
+      "reader_url": "https://arxiv.org/pdf/2612.48151",
+      "image_url": null,
+      "author": null,
+      "published_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2027-01-01T14:03:26.202345",
+      "sub_category_label": "Agent 架构"
     },
     {
       "id": 46030,
