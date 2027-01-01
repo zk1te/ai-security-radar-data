@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:36:12+08:00",
+  "updated_at": "2027-01-01T09:06:16+08:00",
   "window_hours": 12,
   "min_score": 60.0,
   "item_count": 7,
@@ -47,6 +47,26 @@
       "published_at": "2026-12-30T00:00:00",
       "first_seen_at": "2026-12-31T14:02:49.970609",
       "sub_category_label": null
+    },
+    {
+      "id": 45995,
+      "title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
+      "original_title": "GitHub Trending: KeygraphHQ/shannon gained 207 stars today",
+      "summary": "开源项目 Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具，能读取源码定位攻击面，并实际执行利用链来验证漏洞；它今日进入 GitHub Trending 日榜，单日新增 207 星，总星数约 5.6 万。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 73.51,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做自动化渗透和代码审计的团队值得看一眼：它把「读源码→定位攻击面→真跑利用」串成一条链，开源又高星，适合作为内部 AI 红队流程的参考基线，但实际误报率和授权边界需自己实测。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+      "reader_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-01&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-01T00:48:38.838487",
+      "first_seen_at": "2027-01-01T00:49:03.214356",
+      "sub_category_label": "安全Agent"
     },
     {
       "id": 45720,
@@ -142,31 +162,6 @@
       "published_at": "2026-12-29T08:03:06",
       "first_seen_at": "2026-12-31T15:01:20.922931",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 45928,
-      "title": "macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据",
-      "original_title": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.  New #macOS malware RPG Stealer also steals passwords, crypto",
-      "summary": "恶意 macOS 软件伪装成 Chrome 更新，在屏幕不出现明显提示的情况下窃取登录会话、密码与加密钱包数据，并专门收集 Claude Code、Codex、GitHub Copilot 的凭据。",
-      "primary_category": "Sec for AI | AI for Sec",
-      "sub_category": "ai_supply_chain",
-      "score_total": 67.75,
-      "include_status": "included",
-      "item_type": "news",
-      "recommendation_reason": "这次偷的是 Claude Code、Codex、Copilot 的登录凭据，等于直接攻击开发者本机的 AI 工具链。正在推广 Coding Agent 的团队应该立刻检查端点是否已被这类假 Chrome 更新投递，以及凭据存储位置。",
-      "source_id": "x-manual-ai-security",
-      "canonical_url": "https://x.com/TheHackersNews/status/2138239804445999354",
-      "reader_url": "https://x.com/TheHackersNews/status/2138239804445999354",
-      "image_url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg",
-      "author": {
-        "username": "TheHackersNews",
-        "name": "The Hacker News",
-        "avatar_url": null,
-        "followers_count": 2351119
-      },
-      "published_at": "2026-12-30T11:44:30",
-      "first_seen_at": "2026-12-31T15:01:35.861622",
-      "sub_category_label": null
     }
   ]
 }
