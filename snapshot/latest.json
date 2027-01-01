@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T09:06:16+08:00",
+  "updated_at": "2027-01-01T10:06:35+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 7,
+  "item_count": 6,
   "items": [
     {
       "id": 45992,
@@ -29,26 +29,6 @@
       "sub_category_label": "安全Agent"
     },
     {
-      "id": 45746,
-      "title": "智能体靠图片暗通消息：VLM隐写通信可行性研究",
-      "original_title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-      "summary": "论文测试了多个 VLM 智能体能否在没有预共享编码的情况下，通过生成的 SVG 图像秘密传递短语或随机串，并评估接收方与第三方模型的恢复和检测能力。结果显示，最强的接收模型能从其他模型隐藏的自由编码消息中还原 54.5%；提供发送方说明后，恢复率再提升 22.6 到 48.4 个百分点。",
-      "primary_category": "Sec for AI | AI Tech",
-      "sub_category": "agent_security",
-      "score_total": 77.3,
-      "include_status": "highlight",
-      "item_type": "paper",
-      "recommendation_reason": "多智能体系统上线前，值得一看：图像里真能被塞进人看不见的通道，模型甚至能自己设计编码。安全团队可以用它评估智能体间隐写外传的风险，并快速验证内容过滤能否被绕过。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.46990",
-      "reader_url": "https://arxiv.org/pdf/2612.46990",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-30T00:00:00",
-      "first_seen_at": "2026-12-31T14:02:49.970609",
-      "sub_category_label": null
-    },
-    {
       "id": 45995,
       "title": "Shannon AI 渗透测试工具登 GitHub 日榜，单日涨 207 星",
       "original_title": "GitHub Trending: KeygraphHQ/shannon gained 207 stars today",
@@ -67,26 +47,6 @@
       "published_at": "2027-01-01T00:48:38.838487",
       "first_seen_at": "2027-01-01T00:49:03.214356",
       "sub_category_label": "安全Agent"
-    },
-    {
-      "id": 45720,
-      "title": "ForenEvolve：智能体驱动的AI生成图像检测程序演化框架",
-      "original_title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
-      "summary": "论文提出 ForenEvolve，让语言模型智能体在实验前写下假设与预期结果，并在冻结取证特征、训练图像变换、低秩骨干适配三层搜索空间中逐代演化检测程序，再把每代结果写回实验谱系作为后续依据。最终检测器在 12 个公开基准上平均平衡准确率达到 94.34%，比最强已发表方法高 9.12 个百分点，其中 9 个基准排名第一。",
-      "primary_category": "AI for Sec",
-      "sub_category": "ai_generated_content_detection",
-      "score_total": 72.4,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做深伪或合成内容检测的团队值得关注：它把「猜假设—测多源与多处理条件—留存证据」固定成自动化闭环，避免只靠单点调参对生成器过拟合。可借鉴假设与谱系记录机制，直接用来重构自己检测器的评测流程。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.47029",
-      "reader_url": "https://arxiv.org/pdf/2612.47029",
-      "image_url": null,
-      "author": null,
-      "published_at": "2026-12-30T00:00:00",
-      "first_seen_at": "2026-12-31T14:02:49.970609",
-      "sub_category_label": null
     },
     {
       "id": 45918,
@@ -162,6 +122,31 @@
       "published_at": "2026-12-29T08:03:06",
       "first_seen_at": "2026-12-31T15:01:20.922931",
       "sub_category_label": "漏洞挖掘"
+    },
+    {
+      "id": 45928,
+      "title": "macOS 恶意软件 RPG Stealer 窃取 AI 编码工具凭据",
+      "original_title": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.  New #macOS malware RPG Stealer also steals passwords, crypto",
+      "summary": "恶意 macOS 软件伪装成 Chrome 更新，在屏幕不出现明显提示的情况下窃取登录会话、密码与加密钱包数据，并专门收集 Claude Code、Codex、GitHub Copilot 的凭据。",
+      "primary_category": "Sec for AI | AI for Sec",
+      "sub_category": "ai_supply_chain",
+      "score_total": 67.75,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "这次偷的是 Claude Code、Codex、Copilot 的登录凭据，等于直接攻击开发者本机的 AI 工具链。正在推广 Coding Agent 的团队应该立刻检查端点是否已被这类假 Chrome 更新投递，以及凭据存储位置。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+      "reader_url": "https://x.com/TheHackersNews/status/2138239804445999354",
+      "image_url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg",
+      "author": {
+        "username": "TheHackersNews",
+        "name": "The Hacker News",
+        "avatar_url": null,
+        "followers_count": 2351119
+      },
+      "published_at": "2026-12-30T11:44:30",
+      "first_seen_at": "2026-12-31T15:01:35.861622",
+      "sub_category_label": null
     }
   ]
 }
