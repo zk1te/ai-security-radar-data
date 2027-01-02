@@ -1,9 +1,29 @@
 {
-  "updated_at": "2027-01-02T07:39:49+08:00",
+  "updated_at": "2027-01-02T08:10:15+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 2,
+  "item_count": 5,
   "items": [
+    {
+      "id": 46249,
+      "title": "Shannon：Web/API 自主渗透 Agent 单日涨星 444",
+      "original_title": "GitHub Trending: KeygraphHQ/shannon gained 444 stars today",
+      "summary": "GitHub Trending 上的 Shannon 是一个面向 Web 应用与 API 的 AI 渗透测试 Agent：它会分析源码、找出攻击向量，并实际执行利用来验证漏洞，今天新增 444 星，总星数约 5.6 万。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 75.65,
+      "include_status": "highlight",
+      "item_type": "news",
+      "recommendation_reason": "负责应用安全和 DevSecOps 的同学应该收藏：这类能读源码并真正执行利用的自主渗透 Agent，正好说明了「AI 自动验证漏洞」的技术路线。可以先在内部测试环境运行它，观察它的误报和命中质量，再决定是否把它纳入 CI。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-02&since=daily",
+      "reader_url": "https://github.com/KeygraphHQ/shannon?github_trending_date=2027-01-02&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-02T00:05:33.640349",
+      "first_seen_at": "2027-01-02T00:06:05.376961",
+      "sub_category_label": "安全Agent"
+    },
     {
       "id": 46245,
       "title": "检索诱导抑制：无训练缓解LLM旧事实干扰",
@@ -25,6 +45,26 @@
       "sub_category_label": "LLM 架构"
     },
     {
+      "id": 46259,
+      "title": "开源自主红队攻击 Agent Decepticon 周增千余星",
+      "original_title": "GitHub Trending: BitterSecurity/Decepticon gained 0 stars today",
+      "summary": "GitHub 周趋势仓库 BitterSecurity/Decepticon 自述为面向红队测试的自主攻击 Agent，当前约 3.42 万星，较上次快照新增 1022 星，Python 实现。",
+      "primary_category": "AI for Sec",
+      "sub_category": "security_agent",
+      "score_total": 64.4,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "红队的自主攻击 Agent 能攒到 3 万多星，说明自动化渗透工具在社区里已经不是玩具。想把自主漏洞挖掘落地的团队可以先拉进隔离环境拆一遍，别直接接生产网。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2027-01-02&since=weekly",
+      "reader_url": "https://github.com/BitterSecurity/Decepticon?github_trending_date=2027-01-02&since=weekly",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-02T00:05:36.184908",
+      "first_seen_at": "2027-01-02T00:06:21.042569",
+      "sub_category_label": "安全Agent"
+    },
+    {
       "id": 45877,
       "title": "多轮FlowBalance：交互Agent的结果驱动自我改进",
       "original_title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
@@ -43,6 +83,26 @@
       "published_at": "2026-12-31T00:00:00",
       "first_seen_at": "2027-01-01T14:03:26.202345",
       "sub_category_label": "Agent 架构"
+    },
+    {
+      "id": 46254,
+      "title": "NVIDIA 开源 Agent 技能评测与安全扫描框架 SkillEvaluator",
+      "original_title": "GitHub Trending: NVIDIA/SkillEvaluator gained 177 stars today",
+      "summary": "NVIDIA 的 SkillEvaluator 登上 GitHub 日榜，用分层框架对 AI Agent 的 skills/plugins 做质量门禁、安全扫描、harness 兼容性检查、语义重叠检测，并可生成合成评测集、评估 skill 对 Agent 真实行为的影响；另提供可直接复用的 CI 模板。",
+      "primary_category": "Sec for AI | AI Tech",
+      "sub_category": "ai_supply_chain",
+      "score_total": 62.47,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 Agent 平台或内部技能市场的团队现在就该看：它把技能包的供应链扫描和行为回归评测一并纳入 CI，能直接拿来卡住第三方 skill 的审核。",
+      "source_id": "github-ai-security",
+      "canonical_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-02&since=daily",
+      "reader_url": "https://github.com/NVIDIA/SkillEvaluator?github_trending_date=2027-01-02&since=daily",
+      "image_url": null,
+      "author": null,
+      "published_at": "2027-01-02T00:05:34.194684",
+      "first_seen_at": "2027-01-02T00:06:12.659368",
+      "sub_category_label": null
     }
   ]
 }
