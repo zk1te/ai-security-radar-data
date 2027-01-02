@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T10:10:47+08:00",
+  "updated_at": "2027-01-02T18:12:16+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 5,
+  "item_count": 6,
   "items": [
     {
       "id": 46249,
@@ -23,6 +23,31 @@
       "published_at": "2027-01-02T00:05:33.640349",
       "first_seen_at": "2027-01-02T00:06:05.376961",
       "sub_category_label": "安全Agent"
+    },
+    {
+      "id": 46150,
+      "title": "白盒 LLM 漏洞挖掘循环在 V8 RISC-V64 JIT 挖出两个新漏洞",
+      "original_title": "White-box LLM bug-hunting loop finds two new bugs in V8's RISC-V64 JI  https://t.co/mlzRjq71I1  #infosec #llm https://t.co/YH8wlzkADg",
+      "summary": "一条推文指向白盒 LLM 漏洞挖掘闭环的实战结果：在 V8 的 RISC-V64 JIT 编译器中发现两个新漏洞。该案例展示了通用大模型结合源码白盒分析与编译反馈，自主发现真实引擎缺陷的可行性。",
+      "primary_category": "AI for Sec",
+      "sub_category": "vuln_discovery",
+      "score_total": 74.99,
+      "include_status": "included",
+      "item_type": "news",
+      "recommendation_reason": "做 AI 漏洞挖掘的团队值得一看：这是白盒 LLM 闭环在真实 JIT 编译器上挖出真漏洞的案例，不是演示玩具。建议重点研究它的循环设计（源码上下文＋编译/差分反馈＋崩溃验证），照着复现一遍，检验自家 harness 能否跑通。",
+      "source_id": "x-manual-ai-security",
+      "canonical_url": "https://x.com/0xor0ne/status/2138908904415277090",
+      "reader_url": "https://x.com/0xor0ne/status/2138908904415277090",
+      "image_url": "https://pbs.twimg.com/media/Ha7uUILWUAIHB7P.jpg",
+      "author": {
+        "username": "0xor0ne",
+        "name": "0xor0ne",
+        "avatar_url": null,
+        "followers_count": 93861
+      },
+      "published_at": "2027-01-01T08:03:16",
+      "first_seen_at": "2027-01-02T10:09:45.576035",
+      "sub_category_label": "漏洞挖掘"
     },
     {
       "id": 46245,
