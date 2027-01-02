@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T18:12:16+08:00",
+  "updated_at": "2027-01-02T19:42:22+08:00",
   "window_hours": 12,
   "min_score": 60.0,
-  "item_count": 6,
+  "item_count": 5,
   "items": [
     {
       "id": 46249,
@@ -48,26 +48,6 @@
       "published_at": "2027-01-01T08:03:16",
       "first_seen_at": "2027-01-02T10:09:45.576035",
       "sub_category_label": "漏洞挖掘"
-    },
-    {
-      "id": 46245,
-      "title": "检索诱导抑制：无训练缓解LLM旧事实干扰",
-      "original_title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
-      "summary": "论文提出检索诱导抑制（RII），在推理阶段记录处理新旧事实冲突时相关注意力头的关注对象，之后压低对已过时事实的注意力，无需训练和标签即可显著提升模型回答更新后事实的准确率，并开源了代码。",
-      "primary_category": "AI Tech",
-      "sub_category": "llm_architecture",
-      "score_total": 66.7,
-      "include_status": "included",
-      "item_type": "paper",
-      "recommendation_reason": "做RAG和知识库更新的团队值得一看：当上下文中的事实被反复改写时，模型往往仍会优先给出旧值；RII 无需重新训练即可缓解这一问题，但它也可能同时压低未被改写的有效事实，因此在采用前需要检查过度抑制带来的误伤。",
-      "source_id": "huggingface-daily-papers",
-      "canonical_url": "https://huggingface.co/papers/2612.48018",
-      "reader_url": "https://arxiv.org/pdf/2612.48018",
-      "image_url": null,
-      "author": null,
-      "published_at": "2027-01-01T00:00:00",
-      "first_seen_at": "2027-01-01T23:28:38.383905",
-      "sub_category_label": "LLM 架构"
     },
     {
       "id": 46259,
